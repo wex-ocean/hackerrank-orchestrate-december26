@@ -1,0 +1,175 @@
+{
+  "case_id": "case_413",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-09",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "case_413",
+    "delivery_2241",
+    "delivery_2242",
+    "delivery_2243",
+    "delivery_2244",
+    "outcome-report_4708",
+    "outcome-report_4709",
+    "outcome-report_4710",
+    "outcome-report_4711",
+    "outcome-report_4712",
+    "outcome-report_4713",
+    "outcome-report_4714",
+    "outcome-report_4715",
+    "outcome-report_4716",
+    "scope_1283",
+    "scope_1284",
+    "scope_1285",
+    "secondary-report_2269",
+    "secondary-report_2270",
+    "secondary-report_2271"
+  ],
+  "candidate_count": 4,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5004,
+      "output_tokens": 570
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_413",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1283"
+        },
+        "spend_usd": 872.28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "spend_usd": 923.49,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 333
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1284"
+        },
+        "spend_usd": 923.49,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 448
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1285"
+        },
+        "spend_usd": 1087.65,
+        "qualifying_outcomes": 288,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 819
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_4709",
+        "detail": "Confirmed outcomes for ad_127."
+      },
+      {
+        "source_id": "secondary-report_2269",
+        "detail": "Substitution rate for ad_127."
+      }
+    ],
+    "rationale": "Ad_127 is the most efficient candidate with a cost per outcome of 4.66 USD and a substitution rate of 8.11%, which is within the 10% limit. The full 160 USD budget is allocated to ad_127. No further testing is proposed at this time."
+  }
+}

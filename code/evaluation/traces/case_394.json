@@ -1,0 +1,318 @@
+{
+  "case_id": "case_394",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_394",
+    "ad-limit_777",
+    "ad-limit_778",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "case_394",
+    "delivery_1687",
+    "delivery_1688",
+    "delivery_1689",
+    "delivery_1690",
+    "delivery_1691",
+    "delivery_1692",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_3545",
+    "outcome-report_3546",
+    "outcome-report_3547",
+    "outcome-report_3548",
+    "outcome-report_3549",
+    "outcome-report_3551",
+    "outcome-report_3553",
+    "outcome-report_3554",
+    "outcome-report_3555",
+    "outcome-report_3556",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "outcome-report_5220",
+    "outcome-report_5221",
+    "scope_895",
+    "scope_896",
+    "scope_897",
+    "secondary-report_1756",
+    "secondary-report_1757",
+    "secondary-report_1758",
+    "secondary-report_1759",
+    "secondary-report_1760",
+    "secondary-report_1761",
+    "secondary-report_586",
+    "secondary-report_587",
+    "video-segment_513",
+    "video-segment_514",
+    "video-segment_515",
+    "video-segment_516",
+    "video-segment_517",
+    "video-segment_518"
+  ],
+  "candidate_count": 6,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_192",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_193",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4849,
+      "output_tokens": 487
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_394",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_895"
+        },
+        "spend_usd": 312.12,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 321
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_895"
+        },
+        "spend_usd": 312.12,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 156
+        }
+      },
+      {
+        "ad_variant_id": "ad_192",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 21.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 38,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 535
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_897"
+        },
+        "spend_usd": 589.56,
+        "qualifying_outcomes": 124,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_897"
+        },
+        "spend_usd": 832.32,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.37,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 380
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_193",
+        "element": "video_segment",
+        "proposed_change": "Focus on the 00:03.2–00:07.1 segment for future creative iterations.",
+        "reference": "00:03.2–00:07.1",
+        "reason": "Highest cta_clicks_per_100_starts (0.94) in the winning ad.",
+        "source_id": "video-segment_514"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_394",
+        "arms": [
+          "ad_193",
+          "ad_192"
+        ],
+        "varied": [
+          "presentation",
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer"
+        ],
+        "finding": "ad_193 outperformed ad_192 with a lower cost per outcome ($15.62 vs $21.19).",
+        "decision_rule": "Primary metric improvement."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_193 (Current)",
+          "ad_193 (Optimized segment focus)"
+        ],
+        "varied": [
+          "video_pacing"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "CTA"
+        ],
+        "decision_rule": "Improve cost per outcome while maintaining seven_day_uninstall_rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_394",
+        "detail": "Comparison of ad_193 and ad_192."
+      },
+      {
+        "source_id": "video-segment_514",
+        "detail": "Highest performing segment in ad_193."
+      }
+    ],
+    "rationale": "The $130 budget is allocated to ad_193, which outperformed ad_192 in the analyzed test. A follow-up test is proposed to optimize the video pacing based on the high-performing segment 00:03.2–00:07.1."
+  }
+}

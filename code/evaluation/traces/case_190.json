@@ -1,0 +1,220 @@
+{
+  "case_id": "case_190",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-26",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_190",
+    "delivery_2068",
+    "delivery_2069",
+    "delivery_2070",
+    "delivery_2071",
+    "delivery_740",
+    "delivery_741",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_4345",
+    "outcome-report_4346",
+    "outcome-report_4347",
+    "outcome-report_4348",
+    "outcome-report_4349",
+    "outcome-report_4350",
+    "outcome-report_4351",
+    "outcome-report_4352",
+    "scope_1158",
+    "scope_1159",
+    "scope_1160",
+    "secondary-report_2122",
+    "secondary-report_2123",
+    "secondary-report_2124",
+    "secondary-report_602",
+    "secondary-report_603"
+  ],
+  "candidate_count": 4,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_105",
+      "media_path": "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_102",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4621,
+      "output_tokens": 469
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_190",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1158"
+        },
+        "spend_usd": 621.28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1159"
+        },
+        "spend_usd": 657.76,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 230
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1160"
+        },
+        "spend_usd": 774.72,
+        "qualifying_outcomes": 232,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 495
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "Creative Concept",
+        "proposed_change": "Incorporate a festive, seasonal prop-based flat-lay style similar to the Gong cha Vietnam Mint Series ad (ad_105).",
+        "reason": "The Gong cha ad (ad_105) successfully used seasonal props to drive engagement, which could improve the current CHAGEE ad's performance.",
+        "source_id": "ad_105"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current CHAGEE Ad",
+          "Proposed Seasonal Prop Ad"
+        ],
+        "varied": [
+          "Visual style (flat-lay with seasonal props)"
+        ],
+        "held_fixed": [
+          "Offer",
+          "Audience",
+          "Placement"
+        ],
+        "decision_rule": "Improve cost per fulfilled order while maintaining a pickup cancellation rate <= 8%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "secondary-report_2122",
+        "detail": "Confirmed 4.35% cancellation rate for ad_102."
+      },
+      {
+        "source_id": "ad_105",
+        "detail": "Peer ad from Gong cha Vietnam using seasonal props."
+      }
+    ],
+    "rationale": "Ad_102 is the most efficient eligible ad for scope_1159 with a cost per outcome of 4.33 USD and a cancellation rate of 4.35% (<= 8% limit). The full budget of 135.0 USD is allocated to ad_102. A creative test is proposed using seasonal props inspired by the Gong cha peer ad."
+  }
+}

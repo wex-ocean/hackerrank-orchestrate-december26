@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+*.zip
+log.txt
+dataset/
+output.csv
+agent-trace/
+submission-stage/
+code/evaluation/dry_sample_output.csv
+code/evaluation/live_sample_output.csv

@@ -1,0 +1,175 @@
+{
+  "case_id": "case_107",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_107",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_107",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_573",
+    "delivery_574",
+    "delivery_575",
+    "delivery_576",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_1201",
+    "outcome-report_1202",
+    "outcome-report_1203",
+    "outcome-report_1204",
+    "outcome-report_1205",
+    "outcome-report_1206",
+    "outcome-report_1207",
+    "outcome-report_1208",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_160",
+    "scope_161",
+    "secondary-report_590",
+    "secondary-report_591",
+    "secondary-report_664",
+    "secondary-report_665",
+    "secondary-report_666",
+    "secondary-report_667"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_156",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_41",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4530,
+      "output_tokens": 196
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_107",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 936
+        }
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "spend_usd": 582.48,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 552
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_161"
+        },
+        "spend_usd": 312.72,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 8.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 465
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_107",
+        "detail": "Request case_107 as of 2026-03-27 with budget $160."
+      }
+    ],
+    "rationale": "Ad_156 outperformed the control ad_41 in the A/B test (3.47 USD vs 7.28 USD cost per outcome) while maintaining a return rate of 8.55%. The full $160.00 is allocated to ad_156 for the California booking. The gain is carried forward based on the successful performance of the caption addition."
+  }
+}

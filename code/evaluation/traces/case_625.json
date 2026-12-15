@@ -1,0 +1,196 @@
+{
+  "case_id": "case_625",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_692",
+    "ad-limit_695",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "case_625",
+    "delivery_2211",
+    "delivery_2366",
+    "delivery_2367",
+    "delivery_2368",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "outcome-report_4967",
+    "outcome-report_4968",
+    "outcome-report_4969",
+    "outcome-report_4970",
+    "outcome-report_4971",
+    "outcome-report_4972",
+    "scope_1375",
+    "scope_1376",
+    "secondary-report_2377",
+    "secondary-report_2378",
+    "secondary-report_2379",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4479,
+      "output_tokens": 442
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_625",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "allocation_usd": 128
+      }
+    ],
+    "unallocated_budget_usd": 27,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "spend_usd": 376.3,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 250
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1375"
+        },
+        "spend_usd": 376.3,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 29,
+          "denominator": 203
+        }
+      },
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_1376"
+        },
+        "spend_usd": 425.55,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 85,
+          "denominator": 530
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "artwork",
+        "proposed_change": "Include a clear visual of the Kangoo E-Tech Electric trim in the primary ad image.",
+        "reason": "The current artwork does not explicitly establish the required E-Tech Electric trim as per the signed conditions."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current artwork",
+          "Artwork with E-Tech Electric trim"
+        ],
+        "varied": [
+          "artwork"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "CTA",
+          "offer"
+        ],
+        "decision_rule": "Improve cost per attended test drive while maintaining dealer no-show rate <= 18%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_692",
+        "detail": "Limits ad_76 to 128 USD and requires E-Tech Electric trim in artwork."
+      },
+      {
+        "source_id": "secondary-report_2378",
+        "detail": "Confirms ad_76 meets the 18% no-show rate limit."
+      }
+    ],
+    "rationale": "Ad_76 is the only eligible unit with remaining capacity (128 USD). Ad_75 is ineligible due to its 155 USD cap being fully utilized. The proposed comparison addresses the requirement to show the specific trim in the artwork."
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "case_id": "case_210",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_90",
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "case_210",
+    "delivery_964",
+    "delivery_965",
+    "delivery_966",
+    "outcome-report_1972",
+    "outcome-report_1973",
+    "outcome-report_1974",
+    "outcome-report_1975",
+    "outcome-report_1977",
+    "outcome-report_1978",
+    "outcome-report_1979",
+    "scope_427",
+    "scope_428",
+    "secondary-report_1033",
+    "secondary-report_1034",
+    "secondary-report_1035"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_135",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_136",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3308,
+      "output_tokens": 444
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_210",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "spend_usd": 587.85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 640
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_427"
+        },
+        "spend_usd": 698.05,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 430
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_428"
+        },
+        "spend_usd": 293.9,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 29.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 295
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "element": "video_content",
+        "proposed_change": "Simplify the visual demonstration of the agent change process to focus on the specific UI steps required for the exercise.",
+        "reason": "The current ad_135 launch was disappointing; simplifying the visual flow may improve engagement."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_135",
+          "ad_135_variant"
+        ],
+        "varied": [
+          "video_content"
+        ],
+        "held_fixed": [
+          "cta",
+          "scope"
+        ],
+        "decision_rule": "Improve cost per first verified agent-change review while maintaining first_exercise_test_failure_rate <= 12.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_90",
+        "detail": "Limits ad_136 spend to $62.00."
+      },
+      {
+        "source_id": "outcome-report_1975",
+        "detail": "ad_135 has pending outcomes; follow-up test recommended."
+      }
+    ],
+    "rationale": "Allocated $62 to ad_136, respecting the current ad limit. ad_135 is currently pending outcomes, so a follow-up creative test is proposed to address the disappointing launch performance. $63 remains unallocated."
+  }
+}

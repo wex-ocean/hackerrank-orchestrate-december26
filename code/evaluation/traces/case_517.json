@@ -1,0 +1,170 @@
+{
+  "case_id": "case_517",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-17",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "case_517",
+    "delivery_2301",
+    "delivery_2302",
+    "delivery_2303",
+    "delivery_2304",
+    "outcome-report_4832",
+    "outcome-report_4833",
+    "outcome-report_4834",
+    "outcome-report_4835",
+    "outcome-report_4836",
+    "outcome-report_4837",
+    "outcome-report_4838",
+    "outcome-report_4839",
+    "outcome-report_4840",
+    "scope_1327",
+    "scope_1328",
+    "scope_1329",
+    "secondary-report_2320",
+    "secondary-report_2321",
+    "secondary-report_2322"
+  ],
+  "candidate_count": 4,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3586,
+      "output_tokens": 318
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_517",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1327"
+        },
+        "spend_usd": 622.08,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 297
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 396
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1329"
+        },
+        "spend_usd": 775.71,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 963
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "secondary-report_2320",
+        "detail": "ad_33 meets the secondary metric limit with a 6.06% return rate."
+      }
+    ],
+    "rationale": "Ad_33 is the most efficient candidate in the eligible Mumbai scope with a cost per outcome of $3.66 and a return rate of 6.06%, which is within the 10% limit. The full $150 budget is allocated to this ad."
+  }
+}

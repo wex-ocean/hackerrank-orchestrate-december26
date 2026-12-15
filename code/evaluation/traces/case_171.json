@@ -1,0 +1,160 @@
+{
+  "case_id": "case_171",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-18",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_171",
+    "delivery_2058",
+    "delivery_2059",
+    "delivery_2060",
+    "outcome-report_4324",
+    "outcome-report_4325",
+    "outcome-report_4326",
+    "outcome-report_4327",
+    "outcome-report_4328",
+    "outcome-report_4329",
+    "scope_1151",
+    "scope_1152",
+    "secondary-report_2113",
+    "secondary-report_2114",
+    "secondary-report_2115"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_67",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4233,
+      "output_tokens": 473
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_171",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1151"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1151"
+        },
+        "spend_usd": 546.98,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 420
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1151"
+        },
+        "spend_usd": 546.98,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 350
+        }
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_1152"
+        },
+        "spend_usd": 649.53,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 847
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "element": "video_sequence",
+        "proposed_change": "Ensure retailer availability information appears before the festive montage.",
+        "reason": "Prioritizing availability information helps manage stock-related expectations for festive shoppers.",
+        "source_id": "ad_67"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_4325",
+        "detail": "Confirmed 119 outcomes for ad_67."
+      },
+      {
+        "source_id": "secondary-report_2113",
+        "detail": "Confirmed 5.0% cancellation rate for ad_67, meeting the 8% limit."
+      }
+    ],
+    "rationale": "Ad_67 is the most efficient candidate with a cost per outcome of 4.60 USD and a 5.0% cancellation rate. We allocate the full 145.0 USD budget to ad_67 and recommend updating the video sequence to prioritize retailer availability."
+  }
+}

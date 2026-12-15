@@ -1,0 +1,221 @@
+{
+  "case_id": "case_397",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_397",
+    "ad-limit_873",
+    "ad-limit_874",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "case_397",
+    "delivery_2232",
+    "delivery_2233",
+    "delivery_2234",
+    "outcome-report_4690",
+    "outcome-report_4692",
+    "outcome-report_4694",
+    "outcome-report_4695",
+    "outcome-report_5252",
+    "outcome-report_5253",
+    "scope_1277",
+    "scope_1278",
+    "secondary-report_2260",
+    "secondary-report_2261",
+    "secondary-report_2262",
+    "video-segment_609",
+    "video-segment_610",
+    "video-segment_611",
+    "video-segment_612",
+    "video-segment_613",
+    "video-segment_614"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_208",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_209",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3177,
+      "output_tokens": 464
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_397",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1277"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1277"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 101,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_209",
+        "scope": {
+          "scope_id": "scope_1277"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_130",
+        "scope": {
+          "scope_id": "scope_1278"
+        },
+        "spend_usd": 677.04,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 973
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_209",
+        "element": "Opening shot",
+        "proposed_change": "Replace the current opening with the Affogato product close-up from 00:01–00:02.2 to match the higher engagement rate of 0.82 cta_clicks_per_100_starts.",
+        "reference": "00:01–00:02.2",
+        "reason": "The segment 00:01–00:02.2 in ad_209 outperformed all other segments in both variants.",
+        "source_id": "video-segment_613"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_397",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_variant"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery_dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "ad_208 (arm_01) achieved a lower cost per outcome (7.84 USD) compared to ad_209 (10.55 USD) while maintaining a compliant substitution rate.",
+        "decision_rule": "Continue with ad_208 as the primary driver."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_208",
+          "ad_209_modified"
+        ],
+        "varied": [
+          "opening_segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "decision_rule": "Improve primary cost per outcome while keeping substitution rate below 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_5252",
+        "detail": "Confirmed 101 outcomes for ad_208."
+      },
+      {
+        "source_id": "secondary-report_2260",
+        "detail": "Substitution rate 6.52% meets limit."
+      },
+      {
+        "source_id": "video-segment_613",
+        "detail": "Highest engagement segment identified."
+      }
+    ],
+    "rationale": "ad_208 is the top performer with a cost per outcome of 7.84 USD and a compliant substitution rate of 6.52%. The full budget of 160 USD is allocated to ad_208. A follow-up test is proposed to optimize the opening of ad_209 using the highest-performing segment identified in the video reports."
+  }
+}

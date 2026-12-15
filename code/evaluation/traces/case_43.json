@@ -1,0 +1,130 @@
+{
+  "case_id": "case_43",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_71",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_43",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "delivery_820",
+    "delivery_821",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_1639",
+    "outcome-report_1640",
+    "outcome-report_1641",
+    "outcome-report_1643",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_333",
+    "secondary-report_590",
+    "secondary-report_591",
+    "secondary-report_889",
+    "secondary-report_890"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3954,
+      "output_tokens": 199
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_43",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "spend_usd": 82.98,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 56
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "spend_usd": 82.98,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 81
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_43",
+        "detail": "Request case_43 as of 2026-03-24 with budget $160."
+      }
+    ],
+    "rationale": "Ad_41 is selected for the $160 allocation as it demonstrates a significantly lower cost per outcome ($4.15) compared to ad_42 ($7.54). Both candidates meet the 10% return rate limit, and ad_41 has sufficient confirmed outcomes to justify the full funding."
+  }
+}

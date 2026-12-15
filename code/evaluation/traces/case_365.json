@@ -1,0 +1,118 @@
+{
+  "case_id": "case_365",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-06",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_297",
+    "ad-limit_298",
+    "ad-limit_299",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "case_365",
+    "delivery_1662",
+    "delivery_1663",
+    "outcome-report_3494",
+    "outcome-report_3495",
+    "outcome-report_3496",
+    "outcome-report_3497",
+    "scope_877",
+    "scope_878",
+    "secondary-report_1731",
+    "secondary-report_1732"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3548,
+      "output_tokens": 194
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_365",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_877"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_877"
+        },
+        "spend_usd": 1609.58,
+        "qualifying_outcomes": 336,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 658
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_878"
+        },
+        "spend_usd": 1609.58,
+        "qualifying_outcomes": 252,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 110,
+          "denominator": 1450
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_365",
+        "detail": "Request case_365 as of 2026-05-06 with budget $160."
+      }
+    ],
+    "rationale": "Ad 127 in scope 877 is the most efficient option with a cost per outcome of 4.79 USD and a substitution rate of 6.38%, meeting the 10% limit. Ad 128 in scope 878 is capped at 80 USD and has a higher cost per outcome of 6.39 USD."
+  }
+}

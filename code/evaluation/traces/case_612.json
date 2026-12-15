@@ -1,0 +1,224 @@
+{
+  "case_id": "case_612",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_612",
+    "ad-limit_801",
+    "ad-limit_802",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "case_612",
+    "delivery_2360",
+    "delivery_2361",
+    "delivery_2362",
+    "outcome-report_4955",
+    "outcome-report_4957",
+    "outcome-report_4959",
+    "outcome-report_4960",
+    "outcome-report_5228",
+    "outcome-report_5229",
+    "scope_1371",
+    "scope_1372",
+    "secondary-report_2371",
+    "secondary-report_2372",
+    "secondary-report_2373",
+    "video-segment_537",
+    "video-segment_538",
+    "video-segment_539",
+    "video-segment_540",
+    "video-segment_541",
+    "video-segment_542"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_196",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_197",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4932,
+      "output_tokens": 568
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_612",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_196",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 31.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 340
+        }
+      },
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1371"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 23.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 372
+        }
+      },
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_1372"
+        },
+        "spend_usd": 327.6,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 369
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "element": "opening_shot",
+        "proposed_change": "Use the 00:08.6–00:10.3 segment showing the full promotional offer stating $25 mo per line for 4 lines with multiple hands holding phones.",
+        "reference": "00:08.6–00:10.3",
+        "reason": "This segment achieved the highest engagement (0.67 cta_clicks_per_100_starts) compared to other segments in the winning ad.",
+        "source_id": "video-segment_538"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_612",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation",
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery_dates",
+          "qualifying_cohort",
+          "offer",
+          "destination"
+        ],
+        "finding": "Ad 197 (Arm 01) outperformed Ad 196 (Arm 02) with a cost per outcome of 23.07 USD vs 31.57 USD, while maintaining a lower transfer failure rate (6.45% vs 7.35%).",
+        "decision_rule": "Primary metric improvement and secondary limit compliance."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current_ad_197",
+          "new_opening_shot_ad_197"
+        ],
+        "varied": [
+          "opening_shot"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "decision_rule": "Improve cost per outcome below 23.07 USD while keeping transfer failure rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_5229",
+        "detail": "Confirmed 26 outcomes for ad_197."
+      },
+      {
+        "source_id": "secondary-report_2372",
+        "detail": "Confirmed 6.45% failure rate for ad_197."
+      },
+      {
+        "source_id": "video-segment_538",
+        "detail": "Highest engagement segment for ad_197."
+      }
+    ],
+    "rationale": "Ad 197 is the clear winner with a cost per outcome of 23.07 USD and a 6.45% transfer failure rate, both meeting campaign requirements. I have allocated the full 145.0 USD to this ad. A follow-up test is proposed to optimize the opening shot using the highest-performing segment identified in the analysis."
+  }
+}

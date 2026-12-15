@@ -1,0 +1,150 @@
+{
+  "case_id": "case_267",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-21",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "case_267",
+    "delivery_2119",
+    "delivery_2120",
+    "delivery_2121",
+    "outcome-report_4450",
+    "outcome-report_4451",
+    "outcome-report_4452",
+    "outcome-report_4453",
+    "outcome-report_4454",
+    "outcome-report_4455",
+    "scope_1194",
+    "scope_1195",
+    "secondary-report_2167",
+    "secondary-report_2168",
+    "secondary-report_2169"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3238,
+      "output_tokens": 398
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_267",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 180
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 147
+        }
+      },
+      {
+        "ad_variant_id": "ad_49",
+        "scope": {
+          "scope_id": "scope_1195"
+        },
+        "spend_usd": 197.22,
+        "qualifying_outcomes": 63,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 13,
+          "denominator": 221
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "ad_copy",
+        "proposed_change": "Explicitly mention the target audience (infrastructure architects) in the ad copy to align with the sizing guide message requirement.",
+        "reason": "Placement approval requires the creative to use cost and capacity sizing guide messaging."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_267",
+        "detail": "Request case_267 as of 2026-08-21 with budget $120."
+      }
+    ],
+    "rationale": "Ad_46 is funded to its $120 cap in the Northeast. Ad_47 is recommended for an edit to include specific sizing guide messaging to meet placement approval requirements. No further budget is available."
+  }
+}

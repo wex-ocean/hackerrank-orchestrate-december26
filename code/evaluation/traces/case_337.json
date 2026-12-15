@@ -1,0 +1,194 @@
+{
+  "case_id": "case_337",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_337",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "case_337",
+    "delivery_549",
+    "delivery_550",
+    "delivery_551",
+    "outcome-report_1153",
+    "outcome-report_1154",
+    "outcome-report_1155",
+    "outcome-report_1156",
+    "outcome-report_1157",
+    "outcome-report_1158",
+    "scope_144",
+    "scope_145",
+    "secondary-report_639",
+    "secondary-report_640",
+    "secondary-report_641"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_149",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_24",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3937,
+      "output_tokens": 356
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_337",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_149",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_149",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "spend_usd": 525.42,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 620
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_144"
+        },
+        "spend_usd": 525.42,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 470
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_145"
+        },
+        "spend_usd": 446.58,
+        "qualifying_outcomes": 186,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 576
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "Ad Copy Opening",
+        "proposed_change": "Use the opening line: 'Find out who owns each API before your next platform review.'",
+        "reason": "This edit, introduced in ad_149, improved cost per outcome to $3.37 from $7.30 in the control (ad_24).",
+        "source_id": "ab-test_337"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_337",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy_opening"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery_dates",
+          "media_asset",
+          "offer",
+          "body_copy",
+          "CTA",
+          "spend"
+        ],
+        "finding": "The treatment (ad_149) achieved a $3.37 cost per outcome vs $7.30 for the control (ad_24), with both meeting the 8% delivery failure limit.",
+        "decision_rule": "Primary metric improvement confirmed."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_337",
+        "detail": "A/B test confirms the effectiveness of the new opening line in ad_149."
+      },
+      {
+        "source_id": "outcome-report_1156",
+        "detail": "Confirmed 156 outcomes for ad_149."
+      }
+    ],
+    "rationale": "The creative edit in ad_149 significantly outperformed the control ad_24. We allocate the full $140 budget to ad_149 to maximize unique confirmed guide downloads."
+  }
+}

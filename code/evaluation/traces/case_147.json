@@ -1,0 +1,143 @@
+{
+  "case_id": "case_147",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "case_147",
+    "delivery_909",
+    "delivery_910",
+    "delivery_911",
+    "outcome-report_1847",
+    "outcome-report_1848",
+    "outcome-report_1849",
+    "outcome-report_1850",
+    "outcome-report_1851",
+    "outcome-report_1852",
+    "scope_391",
+    "scope_392",
+    "secondary-report_978",
+    "secondary-report_979",
+    "secondary-report_980"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3579,
+      "output_tokens": 241
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_147",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "spend_usd": 307.44,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 21.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": false,
+          "numerator": 42,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_391"
+        },
+        "spend_usd": 307.44,
+        "qualifying_outcomes": 56,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 100
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_392"
+        },
+        "spend_usd": 384.28,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 19,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_147",
+        "detail": "Request case_147 as of 2026-01-17 with budget $130."
+      }
+    ],
+    "rationale": "Ad 55 is selected as it is the only candidate in scope 391 that meets the secondary metric limit of 20% (18.0% vs 21.0% for ad 54). Ad 54 is excluded for failing the no-show rate limit. Evidence is based on outcome-report_1850 and secondary-report_979."
+  }
+}

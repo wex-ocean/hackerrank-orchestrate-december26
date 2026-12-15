@@ -1,0 +1,149 @@
+{
+  "case_id": "case_431",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "case_431",
+    "delivery_1151",
+    "delivery_1152",
+    "delivery_1153",
+    "outcome-report_2401",
+    "outcome-report_2403",
+    "outcome-report_2404",
+    "outcome-report_2405",
+    "outcome-report_2406",
+    "outcome-report_2407",
+    "scope_550",
+    "scope_551",
+    "secondary-report_1220",
+    "secondary-report_1221",
+    "secondary-report_1222",
+    "secondary-report_2503",
+    "secondary-report_2504"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4047,
+      "output_tokens": 396
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_431",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_550"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_550"
+        },
+        "spend_usd": 518.95,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 85.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 84,
+          "meets_limit": true,
+          "numerator": 108,
+          "denominator": 126
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_550"
+        },
+        "spend_usd": 518.95,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": 78.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 84,
+          "meets_limit": false,
+          "numerator": 96,
+          "denominator": 122
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_551"
+        },
+        "spend_usd": 518.95,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "intended_audience_share_of_delivered_guides",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 84,
+          "meets_limit": null
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "secondary-report_2503",
+        "detail": "Ad_24 meets secondary limit (85.71% >= 84.0%)."
+      },
+      {
+        "source_id": "secondary-report_2504",
+        "detail": "Ad_25 failed secondary limit (78.69% < 84.0%)."
+      }
+    ],
+    "rationale": "Ad_24 is the only ad that meets the 84% audience share requirement. We have allocated the full 140.0 USD budget to ad_24 in the US scope."
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "case_id": "case_180",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_180",
+    "delivery_940",
+    "delivery_941",
+    "delivery_942",
+    "outcome-report_1918",
+    "outcome-report_1919",
+    "outcome-report_1920",
+    "outcome-report_1921",
+    "outcome-report_1922",
+    "outcome-report_1923",
+    "scope_411",
+    "scope_412",
+    "secondary-report_1009",
+    "secondary-report_1010",
+    "secondary-report_1011"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3851,
+      "output_tokens": 214
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_180",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "spend_usd": 1048.08,
+        "qualifying_outcomes": 209,
+        "primary": {
+          "name": "net_value",
+          "value": 4385.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 650
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "spend_usd": 1048.08,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": 2955.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 1100
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_412"
+        },
+        "spend_usd": 1310.1,
+        "qualifying_outcomes": 275,
+        "primary": {
+          "name": "net_value",
+          "value": 5839.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 800
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_180",
+        "detail": "Request case_180 as of 2026-12-20 with budget $125."
+      }
+    ],
+    "rationale": "Ad 50 in scope 411 is the most efficient candidate with a net value per dollar of 4.18, meeting the secondary limit of 8.0% (actual 8.0%). Ad 51 is less efficient at 2.82 net value per dollar. Evidence is based on confirmed reports as of 2026-12-20."
+  }
+}

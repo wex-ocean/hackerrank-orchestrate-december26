@@ -1,0 +1,209 @@
+{
+  "case_id": "case_442",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-02",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_19",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "case_442",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "delivery_759",
+    "delivery_760",
+    "delivery_761",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_1517",
+    "outcome-report_1518",
+    "outcome-report_1519",
+    "outcome-report_1520",
+    "outcome-report_1521",
+    "outcome-report_1522",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_293",
+    "scope_294",
+    "secondary-report_587",
+    "secondary-report_828",
+    "secondary-report_829",
+    "secondary-report_830",
+    "video-segment_447",
+    "video-segment_448"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 2,
+  "media_inspections": [
+    {
+      "ad_id": "ad_13",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3731,
+      "output_tokens": 574
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_442",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "spend_usd": 105.0,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 30.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 12.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 7,
+          "denominator": 58
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_293"
+        },
+        "spend_usd": 105.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 23.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 50
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_294"
+        },
+        "spend_usd": 105.0,
+        "qualifying_outcomes": 18,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 18.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 48
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "video_opening",
+        "proposed_change": "Use the segment 00:03–00:04 showing the app pickup time selection UI.",
+        "reference": "00:03–00:04",
+        "reason": "This segment has the highest engagement with 5.31 CTA clicks per 100 starts.",
+        "source_id": "video-segment_448"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Seattle_video",
+          "Boston_text"
+        ],
+        "varied": [
+          "market",
+          "creative_format"
+        ],
+        "held_fixed": [
+          "offer"
+        ],
+        "decision_rule": "Maximize total outcomes while keeping uninstall rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "secondary-report_828",
+        "detail": "8.0% uninstall rate for ad_13 in Seattle."
+      },
+      {
+        "source_id": "secondary-report_829",
+        "detail": "8.33% uninstall rate for ad_12 in Boston."
+      },
+      {
+        "source_id": "video-segment_448",
+        "detail": "Highest engagement segment for ad_13."
+      }
+    ],
+    "rationale": "We book the Seattle video (ad_13) and Boston text (ad_12) standalone options for 60 USD each, totaling 120 USD. Both options meet the 10% secondary uninstall limit (8.0% and 8.33% respectively). The Seattle video creative is optimized by using the 00:03–00:04 segment."
+  }
+}

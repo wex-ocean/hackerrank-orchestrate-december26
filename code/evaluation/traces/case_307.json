@@ -1,0 +1,165 @@
+{
+  "case_id": "case_307",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_716",
+    "ad-limit_718",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_307",
+    "delivery_1045",
+    "delivery_1046",
+    "delivery_1047",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_2160",
+    "outcome-report_2161",
+    "outcome-report_2162",
+    "outcome-report_2163",
+    "outcome-report_2165",
+    "outcome-report_2166",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "scope_480",
+    "scope_481",
+    "secondary-report_1114",
+    "secondary-report_1115",
+    "secondary-report_1116",
+    "secondary-report_590",
+    "secondary-report_591"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3648,
+      "output_tokens": 441
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_307",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 85,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "spend_usd": 1041.5,
+        "qualifying_outcomes": 190,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 190.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 81,
+          "denominator": 1062
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_480"
+        },
+        "spend_usd": 1041.5,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 130.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 810
+        }
+      },
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_481"
+        },
+        "spend_usd": 1041.5,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 240.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 741
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_716",
+        "detail": "Indivisible booking of $75 for ad_41."
+      },
+      {
+        "source_id": "outcome-report_2161",
+        "detail": "Confirms 190 outcomes for ad_41."
+      }
+    ],
+    "rationale": "Ad_41 is funded at its fixed block price of $75. Ad_42 is excluded because the remaining budget of $85 is insufficient for its $151 fixed block price. Ad_41 is projected to deliver 190 outcomes based on historical performance."
+  }
+}

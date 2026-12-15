@@ -1,0 +1,207 @@
+{
+  "case_id": "case_86",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_86",
+    "ad-limit_867",
+    "ad-limit_868",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "case_86",
+    "delivery_1995",
+    "delivery_1996",
+    "delivery_1997",
+    "outcome-report_4191",
+    "outcome-report_4193",
+    "outcome-report_4195",
+    "outcome-report_4196",
+    "outcome-report_5250",
+    "outcome-report_5251",
+    "scope_1106",
+    "scope_1107",
+    "secondary-report_2059",
+    "secondary-report_2060",
+    "secondary-report_2061",
+    "video-segment_603",
+    "video-segment_604",
+    "video-segment_605",
+    "video-segment_606",
+    "video-segment_607",
+    "video-segment_608"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_208",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_209",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3916,
+      "output_tokens": 426
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_86",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 101,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 368
+        }
+      },
+      {
+        "ad_variant_id": "ad_209",
+        "scope": {
+          "scope_id": "scope_1106"
+        },
+        "spend_usd": 791.44,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_130",
+        "scope": {
+          "scope_id": "scope_1107"
+        },
+        "spend_usd": 835.44,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 1112
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_208",
+        "element": "video_opening",
+        "proposed_change": "Focus on the 00:02.2–00:03.1 segment which achieved the highest CTA clicks per 100 starts (0.67).",
+        "reference": "00:02.2–00:03.1",
+        "source_id": "video-segment_608"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_86",
+        "arms": [
+          "ad_209",
+          "ad_208"
+        ],
+        "varied": [
+          "video_length"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer"
+        ],
+        "finding": "Ad_208 (15s) outperformed ad_209 (6s) with a lower cost_per_outcome ($7.84 vs $10.55) and met the secondary limit."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_208 (current)",
+          "ad_208 (optimized opening)"
+        ],
+        "varied": [
+          "video_opening"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer"
+        ],
+        "decision_rule": "Improve cost_per_outcome while maintaining featured_bar_substitution_rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_86",
+        "detail": "Request case_86 as of 2026-05-07 with budget $160."
+      }
+    ],
+    "rationale": "Ad_208 is the winning variant from the A/B test and is funded. The analysis shows the 15s format is more efficient than the 6s format. A follow-up test is proposed to optimize the video opening based on the highest performing segment."
+  }
+}

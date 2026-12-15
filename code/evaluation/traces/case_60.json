@@ -1,0 +1,144 @@
+{
+  "case_id": "case_60",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-23",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_60",
+    "delivery_834",
+    "delivery_835",
+    "delivery_836",
+    "outcome-report_1672",
+    "outcome-report_1673",
+    "outcome-report_1674",
+    "outcome-report_1675",
+    "outcome-report_1676",
+    "outcome-report_1677",
+    "scope_342",
+    "scope_343",
+    "scope_344",
+    "secondary-report_903",
+    "secondary-report_904",
+    "secondary-report_905"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3149,
+      "output_tokens": 402
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_60",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_342"
+        },
+        "spend_usd": 373.48,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 11.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 44,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_343"
+        },
+        "spend_usd": 373.48,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_344"
+        },
+        "spend_usd": 466.84,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 300
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "secondary-report_904",
+        "detail": "Confirmed secondary metric for ad_71."
+      }
+    ],
+    "rationale": "Ad_72 in Parbhani failed the secondary metric limit (11% > 10%). Ad_71 in Nashik meets all criteria and is eligible for the $150 allocation."
+  }
+}

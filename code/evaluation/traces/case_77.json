@@ -1,0 +1,186 @@
+{
+  "case_id": "case_77",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_77",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "case_77",
+    "delivery_584",
+    "delivery_585",
+    "delivery_586",
+    "outcome-report_1223",
+    "outcome-report_1224",
+    "outcome-report_1225",
+    "outcome-report_1226",
+    "outcome-report_1227",
+    "outcome-report_1228",
+    "scope_167",
+    "scope_168",
+    "secondary-report_675",
+    "secondary-report_676",
+    "secondary-report_677"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_158",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_46",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5013,
+      "output_tokens": 526
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_77",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_158",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "spend_usd": 720.12,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 672
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_167"
+        },
+        "spend_usd": 720.12,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_168"
+        },
+        "spend_usd": 612.12,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 594
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_158",
+        "element": "ad_copy",
+        "proposed_change": "Start here if you are planning AI factory infrastructure. Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "reason": "The treatment (Ad 158) significantly outperformed the control (Ad 46) in cost per outcome (4.45 USD vs 9.23 USD)."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_77",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening_line",
+          "cta"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "media_asset"
+        ],
+        "finding": "Treatment (Ad 158) achieved 4.45 USD cost per outcome vs 9.23 USD for control (Ad 46).",
+        "decision_rule": "Primary metric improvement."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1226",
+        "detail": "Ad 158 confirmed 162 outcomes."
+      },
+      {
+        "source_id": "secondary-report_676",
+        "detail": "Ad 158 meets the 8% failure rate limit with 7.14%."
+      }
+    ],
+    "rationale": "Ad 158 is selected as the winner of the analyzed A/B test, delivering a cost per outcome of 4.45 USD compared to 9.23 USD for the control. It meets the secondary metric limit of 8% failure rate (7.14%). The full budget of 120 USD is allocated to Ad 158."
+  }
+}

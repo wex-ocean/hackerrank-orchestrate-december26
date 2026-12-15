@@ -1,0 +1,142 @@
+{
+  "case_id": "case_155",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-19",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_155",
+    "delivery_920",
+    "delivery_921",
+    "delivery_922",
+    "outcome-report_1871",
+    "outcome-report_1872",
+    "outcome-report_1873",
+    "outcome-report_1874",
+    "outcome-report_1876",
+    "outcome-report_1877",
+    "scope_398",
+    "scope_399",
+    "secondary-report_989",
+    "secondary-report_990",
+    "secondary-report_991"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3081,
+      "output_tokens": 365
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_155",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_398"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_398"
+        },
+        "spend_usd": 856.88,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": 5863.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 488
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_398"
+        },
+        "spend_usd": 856.88,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 3847.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 190
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_399"
+        },
+        "spend_usd": 856.88,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "net_value",
+          "value": 7543.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 384
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_155",
+        "detail": "Request case_155 as of 2026-06-19 with budget $155."
+      }
+    ],
+    "rationale": "Allocated the full 155 USD to ad_123 in New York, as it demonstrates a superior net value per dollar (6.84) compared to ad_124 (4.49) and meets the return rate limit of 8%."
+  }
+}

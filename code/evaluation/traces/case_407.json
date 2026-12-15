@@ -1,0 +1,165 @@
+{
+  "case_id": "case_407",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_407",
+    "delivery_2235",
+    "delivery_2236",
+    "delivery_2237",
+    "outcome-report_4696",
+    "outcome-report_4697",
+    "outcome-report_4698",
+    "outcome-report_4699",
+    "outcome-report_4700",
+    "outcome-report_4701",
+    "scope_1279",
+    "scope_1280",
+    "secondary-report_2263",
+    "secondary-report_2264",
+    "secondary-report_2265"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3075,
+      "output_tokens": 421
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_407",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1279"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1279"
+        },
+        "spend_usd": 686.49,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "net_value",
+          "value": 1315.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 364
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1279"
+        },
+        "spend_usd": 686.49,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "net_value",
+          "value": 1315.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 427
+        }
+      },
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_1280"
+        },
+        "spend_usd": 758.31,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "net_value",
+          "value": 2335.69,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 805
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "element": "delivery_promise_callout",
+        "proposed_change": "Add 'Order by Dec 20 for holiday delivery' text overlay.",
+        "reason": "Address late gift shopper urgency."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "standard_ad_51",
+          "ad_51_with_delivery_promise"
+        ],
+        "varied": [
+          "text_overlay"
+        ],
+        "held_fixed": [
+          "creative_visuals"
+        ],
+        "decision_rule": "Improve net_value while maintaining late_gift_delivery_rate <= 8.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "scope_1279",
+        "detail": "Scope max spend is 125.0 USD."
+      }
+    ],
+    "rationale": "Ad_50 is funded at 125 USD. Ad_51 is recommended for a delivery promise test to assist late gift shoppers. Ad_53 is ineligible as it is outside the approved scope."
+  }
+}

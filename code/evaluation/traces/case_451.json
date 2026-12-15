@@ -1,0 +1,171 @@
+{
+  "case_id": "case_451",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_451",
+    "delivery_2256",
+    "delivery_2257",
+    "delivery_2258",
+    "outcome-report_4740",
+    "outcome-report_4741",
+    "outcome-report_4742",
+    "outcome-report_4743",
+    "outcome-report_4744",
+    "outcome-report_4745",
+    "scope_1294",
+    "scope_1295",
+    "secondary-report_2281",
+    "secondary-report_2282",
+    "secondary-report_2283"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3657,
+      "output_tokens": 457
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_451",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 416
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1294"
+        },
+        "spend_usd": 719.12,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "net_value",
+          "value": 1568.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 488
+        }
+      },
+      {
+        "ad_variant_id": "ad_53",
+        "scope": {
+          "scope_id": "scope_1295"
+        },
+        "spend_usd": 794.32,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "net_value",
+          "value": 2741.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 805
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Include a specific delivery promise callout for late gift shoppers.",
+        "reason": "The current ad meets the 8% limit for late gift delivery rates, but a specific callout could further improve conversion for late shoppers.",
+        "source_id": "ad_50"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current_copy",
+          "delivery_promise_copy"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media",
+          "CTA"
+        ],
+        "decision_rule": "Improve net contribution while keeping late_gift_delivery_rate <= 8%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_4741",
+        "detail": "Ad 50 achieved 88 outcomes."
+      },
+      {
+        "source_id": "secondary-report_2281",
+        "detail": "Ad 50 late gift delivery rate is 5.77%, meeting the 8% limit."
+      }
+    ],
+    "rationale": "Ad 50 is the only eligible ad in the Northeast scope that meets the secondary metric limit of 8% (at 5.77%). The full 125.0 USD budget is allocated to Ad 50. A proposed test for a delivery promise callout is included to address the late gift shopper question."
+  }
+}

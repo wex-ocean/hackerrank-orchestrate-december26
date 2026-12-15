@@ -1,0 +1,121 @@
+{
+  "case_id": "case_574",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_447",
+    "ad-limit_448",
+    "ad-limit_449",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "case_574",
+    "delivery_1875",
+    "delivery_1876",
+    "outcome-report_3941",
+    "outcome-report_3942",
+    "outcome-report_3943",
+    "outcome-report_3944",
+    "scope_1027",
+    "scope_1028",
+    "secondary-report_1944",
+    "secondary-report_1945"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3883,
+      "output_tokens": 384
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_574",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1027"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1027"
+        },
+        "spend_usd": 618.48,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 280
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1028"
+        },
+        "spend_usd": 618.48,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 560
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_447",
+        "detail": "Confirms 150 USD capacity for Mumbai."
+      },
+      {
+        "source_id": "secondary-report_1944",
+        "detail": "Ad 33 return rate is 5.71%, well within the 10% limit."
+      }
+    ],
+    "rationale": "Ad 33 is funded for the Mumbai scope up to its 150 USD limit, as it maintains a strong return rate of 5.71% and has confirmed outcomes. Ad 34 is not funded as the Mumbai scope is prioritized for the available budget."
+  }
+}

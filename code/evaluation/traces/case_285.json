@@ -1,0 +1,168 @@
+{
+  "case_id": "case_285",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_285",
+    "delivery_2144",
+    "delivery_2145",
+    "delivery_2146",
+    "delivery_2147",
+    "outcome-report_4502",
+    "outcome-report_4503",
+    "outcome-report_4504",
+    "outcome-report_4505",
+    "outcome-report_4506",
+    "outcome-report_4507",
+    "outcome-report_4508",
+    "outcome-report_4509",
+    "scope_1212",
+    "scope_1213",
+    "scope_1214",
+    "secondary-report_2188",
+    "secondary-report_2189",
+    "secondary-report_2190"
+  ],
+  "candidate_count": 4,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3289,
+      "output_tokens": 199
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_285",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1213"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1212"
+        },
+        "spend_usd": 772.2,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1213"
+        },
+        "spend_usd": 817.8,
+        "qualifying_outcomes": 190,
+        "primary": {
+          "name": "net_value",
+          "value": 7162.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 374
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1213"
+        },
+        "spend_usd": 817.8,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "net_value",
+          "value": 5482.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 441
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1214"
+        },
+        "spend_usd": 963.0,
+        "qualifying_outcomes": 290,
+        "primary": {
+          "name": "net_value",
+          "value": 11217.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 856
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_285",
+        "detail": "Request case_285 as of 2026-06-21 with budget $155."
+      }
+    ],
+    "rationale": "The past campaign delivery_2147 is not a usable benchmark as it lacks outcome data. Based on confirmed performance as of 2026-06-21, ad_123 in scope_1213 is the most efficient choice for net contribution, meeting the return rate limit of 8.0% with a 4.55% rate. All budget is allocated to this high-performing scope."
+  }
+}

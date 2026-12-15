@@ -1,0 +1,170 @@
+{
+  "case_id": "case_521",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "case_521",
+    "delivery_1224",
+    "delivery_1225",
+    "delivery_1226",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_2561",
+    "outcome-report_2562",
+    "outcome-report_2563",
+    "outcome-report_2564",
+    "outcome-report_2565",
+    "outcome-report_2566",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_598",
+    "scope_599",
+    "secondary-report_1293",
+    "secondary-report_1294",
+    "secondary-report_1295",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_75",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5571,
+      "output_tokens": 212
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_521",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "spend_usd": 484.15,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 90,
+          "denominator": 500
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "spend_usd": 484.15,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 68,
+          "denominator": 425
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_599"
+        },
+        "spend_usd": 605.15,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 85,
+          "denominator": 500
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_521",
+        "detail": "Request case_521 as of 2026-04-26 with budget $155."
+      }
+    ],
+    "rationale": "Ad 75 is selected as it has a lower cost per outcome ($4.40) compared to ad 76 ($5.70) and meets the secondary metric limit of 18%. Ad 75 is eligible for the full $155 budget. Evidence is based on outcome-report_2562 and secondary-report_1293."
+  }
+}

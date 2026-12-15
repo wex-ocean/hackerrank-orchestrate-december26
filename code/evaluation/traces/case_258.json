@@ -1,0 +1,190 @@
+{
+  "case_id": "case_258",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-22",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_232",
+    "ad-limit_233",
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "case_258",
+    "delivery_1548",
+    "delivery_1549",
+    "delivery_1550",
+    "delivery_2057",
+    "delivery_2159",
+    "delivery_742",
+    "delivery_743",
+    "delivery_744",
+    "delivery_745",
+    "outcome-report_1085",
+    "outcome-report_1086",
+    "outcome-report_1087",
+    "outcome-report_1088",
+    "outcome-report_1089",
+    "outcome-report_1090",
+    "outcome-report_1091",
+    "outcome-report_1092",
+    "outcome-report_3254",
+    "outcome-report_3255",
+    "outcome-report_3256",
+    "outcome-report_3257",
+    "outcome-report_3258",
+    "outcome-report_3259",
+    "outcome-report_3260",
+    "outcome-report_4322",
+    "outcome-report_4323",
+    "outcome-report_4535",
+    "outcome-report_4536",
+    "scope_802",
+    "scope_803",
+    "secondary-report_1617",
+    "secondary-report_1618",
+    "secondary-report_1619",
+    "secondary-report_604",
+    "secondary-report_605",
+    "secondary-report_606",
+    "secondary-report_607"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_108",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3556,
+      "output_tokens": 424
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_258",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_802"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_803"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 35,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_802"
+        },
+        "spend_usd": 483.2,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_802"
+        },
+        "spend_usd": 483.2,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 330
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_803"
+        },
+        "spend_usd": 513.4,
+        "qualifying_outcomes": 35,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 330
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_3257",
+        "detail": "Ad_108 confirmed 80 outcomes in US Eastern."
+      },
+      {
+        "source_id": "outcome-report_3259",
+        "detail": "Ad_108 confirmed 35 outcomes in US Pacific."
+      }
+    ],
+    "rationale": "Ad_108 is the top performer and is funded up to the approved caps in both US Eastern ($70.00) and US Pacific ($35.00) scopes. Ad_107 is not funded as it underperforms ad_108 in cost per outcome."
+  }
+}

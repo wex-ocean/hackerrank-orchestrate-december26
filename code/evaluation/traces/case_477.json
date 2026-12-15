@@ -1,0 +1,166 @@
+{
+  "case_id": "case_477",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_719",
+    "ad-limit_721",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "case_477",
+    "delivery_1178",
+    "delivery_1179",
+    "delivery_1180",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_2461",
+    "outcome-report_2462",
+    "outcome-report_2463",
+    "outcome-report_2464",
+    "outcome-report_2466",
+    "outcome-report_2467",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_568",
+    "scope_569",
+    "secondary-report_1247",
+    "secondary-report_1248",
+    "secondary-report_1249",
+    "secondary-report_586",
+    "secondary-report_587"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4956,
+      "output_tokens": 429
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_477",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "allocation_usd": 57
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "spend_usd": 1183.49,
+        "qualifying_outcomes": 187,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 187.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 770
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "spend_usd": 1183.49,
+        "qualifying_outcomes": 253,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 253.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 99,
+          "denominator": 1254
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_569"
+        },
+        "spend_usd": 1183.49,
+        "qualifying_outcomes": 308,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 308.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 968
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_721",
+        "detail": "Indivisible booking for Ad 13 at $57."
+      },
+      {
+        "source_id": "outcome-report_2462",
+        "detail": "Historical outcomes for Ad 13."
+      }
+    ],
+    "rationale": "Ad 13 is selected as it provides a higher projected outcome count (253) compared to Ad 12 (187) while remaining within the uninstall ceiling. The $57 block is fully funded, leaving $73 unallocated from the $130 budget."
+  }
+}

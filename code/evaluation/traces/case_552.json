@@ -1,0 +1,157 @@
+{
+  "case_id": "case_552",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_424",
+    "ad-limit_425",
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "case_552",
+    "delivery_1858",
+    "delivery_1859",
+    "delivery_1860",
+    "outcome-report_3904",
+    "outcome-report_3905",
+    "outcome-report_3906",
+    "outcome-report_3907",
+    "outcome-report_3908",
+    "outcome-report_3909",
+    "outcome-report_3910",
+    "scope_1013",
+    "scope_1014",
+    "secondary-report_1927",
+    "secondary-report_1928",
+    "secondary-report_1929"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3396,
+      "output_tokens": 398
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_552",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1013"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1014"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 35,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1013"
+        },
+        "spend_usd": 1118.74,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 546
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1013"
+        },
+        "spend_usd": 1118.74,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 1150
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1014"
+        },
+        "spend_usd": 1188.6,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 742
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_3905",
+        "detail": "Confirmed 210 outcomes for ad_63 in scope_1013."
+      },
+      {
+        "source_id": "outcome-report_3909",
+        "detail": "Confirmed 84 outcomes for ad_64 in scope_1014."
+      }
+    ],
+    "rationale": "Allocations are based on the maximum spend limits for each scope. Ad_63 is funded at 70 USD for scope_1013, and ad_64 is funded at 35 USD for scope_1014. Both candidates meet the secondary metric limit of 5%."
+  }
+}

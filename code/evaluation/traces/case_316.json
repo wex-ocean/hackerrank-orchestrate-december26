@@ -1,0 +1,176 @@
+{
+  "case_id": "case_316",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-21",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "case_316",
+    "delivery_1604",
+    "delivery_1605",
+    "delivery_1606",
+    "delivery_1607",
+    "outcome-report_3372",
+    "outcome-report_3373",
+    "outcome-report_3374",
+    "outcome-report_3375",
+    "outcome-report_3376",
+    "outcome-report_3377",
+    "outcome-report_3378",
+    "outcome-report_3379",
+    "scope_840",
+    "scope_841",
+    "scope_842",
+    "scope_843",
+    "secondary-report_1673",
+    "secondary-report_1674",
+    "secondary-report_1675",
+    "secondary-report_1676"
+  ],
+  "candidate_count": 4,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3763,
+      "output_tokens": 349
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_316",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_843"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_840"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 115,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_841"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 450
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_842"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 468
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_843"
+        },
+        "spend_usd": 269.55,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 500
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_316",
+        "detail": "Request case_316 as of 2026-02-21 with budget $140."
+      }
+    ],
+    "rationale": "Ad 25 in scope_843 (Canada) is the most efficient eligible option with a cost per outcome of $2.57 and a failure rate of 5.0%, meeting the 8% limit. The US desktop scope (scope_841) is less efficient at $3.59 per outcome. The breakdown by region and device is critical for identifying the most efficient delivery cohort."
+  }
+}

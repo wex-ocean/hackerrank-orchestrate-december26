@@ -1,0 +1,196 @@
+{
+  "case_id": "case_482",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_113",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_482",
+    "delivery_1187",
+    "delivery_1188",
+    "delivery_1189",
+    "delivery_740",
+    "delivery_741",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_2480",
+    "outcome-report_2481",
+    "outcome-report_2482",
+    "outcome-report_2484",
+    "outcome-report_2485",
+    "outcome-report_2486",
+    "outcome-report_2487",
+    "scope_574",
+    "scope_575",
+    "secondary-report_1256",
+    "secondary-report_1257",
+    "secondary-report_1258",
+    "secondary-report_602",
+    "secondary-report_603"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_101",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_102",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3523,
+      "output_tokens": 367
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_482",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "spend_usd": 540.0,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 303
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "spend_usd": 454.72,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 324
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_575"
+        },
+        "spend_usd": 227.36,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 28.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 276
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Add a clear call-to-action (CTA) button and a specific limited-time offer to the existing tiramisu tea creative to drive initial conversions.",
+        "reason": "Ad_102 has zero outcomes despite spend, and ad_101 is currently capped at 67 USD. A creative refresh is needed to improve performance."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_102_original",
+          "ad_102_with_cta_and_offer"
+        ],
+        "varied": [
+          "CTA",
+          "Offer"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Platform",
+          "Media asset"
+        ],
+        "decision_rule": "Improve cost per fulfilled order while maintaining a paid pickup cancellation rate <= 8.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_2484",
+        "detail": "Ad_102 has zero fulfilled orders as of 2026-07-21."
+      },
+      {
+        "source_id": "ad-limit_113",
+        "detail": "Ad_101 is capped at 67 USD."
+      }
+    ],
+    "rationale": "Ad_101 is the only performing ad in the eligible scope, so we allocate the remaining 67 USD capacity. Ad_102 has zero outcomes, meeting the condition for a creative test. We propose a test for ad_102 to introduce a CTA and offer to drive conversions."
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "case_id": "case_331",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "case_331",
+    "delivery_1984",
+    "delivery_2184",
+    "delivery_2185",
+    "delivery_2186",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4587",
+    "outcome-report_4588",
+    "outcome-report_4589",
+    "outcome-report_4590",
+    "outcome-report_4591",
+    "outcome-report_4592",
+    "outcome-report_4593",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_1243",
+    "scope_1244",
+    "secondary-report_2221",
+    "secondary-report_2222",
+    "secondary-report_2223",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_88",
+      "media_path": "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_91",
+      "media_path": "media/meesho/first-order-offer-953573607005202.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_85",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4029,
+      "output_tokens": 462
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_331",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "spend_usd": 778.61,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 224
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1243"
+        },
+        "spend_usd": 778.61,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 406
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1244"
+        },
+        "spend_usd": 917.0,
+        "qualifying_outcomes": 217,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 819
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_91",
+        "element": "Incentive Messaging",
+        "proposed_change": "Incorporate 'Free Delivery' and 'Cash-on-delivery' badges directly into the ad creative visual to match the high-performing peer ad (ad_91) which achieved 154 outcomes.",
+        "reference": "delivery_2187",
+        "reason": "Peer ad_91 demonstrates that bundling clear service incentives (Free Delivery, COD) drives higher engagement and conversion compared to the current static product-only creative.",
+        "source_id": "delivery_2187"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_85 (Current)",
+          "ad_85_modified (With Incentive Badges)"
+        ],
+        "varied": [
+          "Incentive Messaging"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Product"
+        ],
+        "decision_rule": "Improvement in cost per first-order outcome while maintaining delivery failure rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "delivery_2187",
+        "detail": "Peer ad_91 achieved 44 outcomes in Hyderabad with clear incentive messaging."
+      },
+      {
+        "source_id": "outcome-report_4588",
+        "detail": "ad_85 confirmed 147 outcomes with 6.25% failure rate."
+      }
+    ],
+    "rationale": "Allocated the full $120 budget to ad_85 in Hyderabad as it meets the secondary metric limit (6.25% <= 10%). Meesho ad_91 serves as a benchmark for incentive-based creative; I recommend testing incentive badges on our creative to improve conversion."
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "case_id": "case_195",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_506",
+    "ad-limit_507",
+    "ad-limit_508",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "case_195",
+    "delivery_2387",
+    "delivery_2388",
+    "delivery_2389",
+    "outcome-report_5009",
+    "outcome-report_5010",
+    "outcome-report_5011",
+    "outcome-report_5012",
+    "outcome-report_5013",
+    "outcome-report_5014",
+    "scope_1390",
+    "scope_1391",
+    "secondary-report_2398",
+    "secondary-report_2399",
+    "secondary-report_2400"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_127",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_128",
+      "media_path": "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5410,
+      "output_tokens": 564
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_195",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1390"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1391"
+        },
+        "allocation_usd": 90
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1390"
+        },
+        "spend_usd": 1593.44,
+        "qualifying_outcomes": 320,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 143,
+          "denominator": 1793
+        }
+      },
+      {
+        "ad_variant_id": "ad_129",
+        "scope": {
+          "scope_id": "scope_1390"
+        },
+        "spend_usd": 1593.44,
+        "qualifying_outcomes": 448,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 194,
+          "denominator": 1261
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1391"
+        },
+        "spend_usd": 1593.44,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 136,
+          "denominator": 1785
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "element": "first_flavor_shot",
+        "proposed_change": "Isolate the Affogato Creme Bar in the opening shot to test if a single-flavor focus improves qualified orders.",
+        "reason": "The current ad shows both flavors; isolating one may reduce decision friction."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "dual_flavor_control",
+          "single_flavor_treatment"
+        ],
+        "varied": [
+          "product_focus"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "CTA"
+        ],
+        "decision_rule": "Improve cost per outcome while maintaining substitution rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_506",
+        "detail": "60 USD limit for ad_127."
+      },
+      {
+        "source_id": "ad-limit_507",
+        "detail": "90 USD limit for ad_128."
+      }
+    ],
+    "rationale": "Budget is allocated based on existing ad limits: 60 USD for ad_127 in the Northeast and 90 USD for ad_128 in the Midwest. The proposed creative test is currently awaiting approval and should not impact today's spend. The remaining 10 USD is unallocated."
+  }
+}

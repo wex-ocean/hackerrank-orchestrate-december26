@@ -1,0 +1,155 @@
+{
+  "case_id": "case_59",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_737",
+    "ad-limit_739",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_59",
+    "delivery_740",
+    "delivery_741",
+    "delivery_831",
+    "delivery_832",
+    "delivery_833",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_1665",
+    "outcome-report_1666",
+    "outcome-report_1667",
+    "outcome-report_1668",
+    "outcome-report_1670",
+    "outcome-report_1671",
+    "scope_340",
+    "scope_341",
+    "secondary-report_602",
+    "secondary-report_603",
+    "secondary-report_900",
+    "secondary-report_901",
+    "secondary-report_902"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 4,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4679,
+      "output_tokens": 229
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_59",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 160,
+        "primary": {
+          "name": "net_value",
+          "value": 46.65,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 970
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_340"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 220,
+        "primary": {
+          "name": "net_value",
+          "value": 26.0,
+          "unit": "USD",
+          "status": "projected"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 47,
+          "denominator": 799
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_341"
+        },
+        "spend_usd": 1024.2,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 930
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_59",
+        "detail": "Request case_59 as of 2026-07-24 with budget $135."
+      }
+    ],
+    "rationale": "Ad 101 projects a net value of $46.65, while Ad 102 projects $26.00. Both meet the cancellation rate limit of 8.0%. Ad 101 is the superior economic choice for the $135 reservation, yielding higher projected net value after accounting for the $0.55 incentive cost per order. Evidence from outcome-report_1668 and secondary-report_901 confirms eligibility and performance metrics as of 2026-07-24."
+  }
+}

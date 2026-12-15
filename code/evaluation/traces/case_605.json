@@ -1,0 +1,152 @@
+{
+  "case_id": "case_605",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_466",
+    "ad-limit_467",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_605",
+    "delivery_1917",
+    "delivery_1918",
+    "delivery_1919",
+    "outcome-report_4029",
+    "outcome-report_4030",
+    "outcome-report_4031",
+    "outcome-report_4032",
+    "outcome-report_4033",
+    "outcome-report_4034",
+    "outcome-report_4035",
+    "scope_1053",
+    "scope_1054",
+    "secondary-report_1986",
+    "secondary-report_1987",
+    "secondary-report_1988"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3506,
+      "output_tokens": 206
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_605",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1054"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 38,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "spend_usd": 1060.36,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 602
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1053"
+        },
+        "spend_usd": 1060.36,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 770
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1054"
+        },
+        "spend_usd": 1126.58,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 952
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_605",
+        "detail": "Request case_605 as of 2026-12-17 with budget $145."
+      }
+    ],
+    "rationale": "Ad 68 is the top-performing creative across both eligible scopes, with a cost per outcome of 4.73 USD in Greater London and 11.50 USD in the West Midlands. We have allocated the full remaining capacity of 72 USD for scope_1053 and 35 USD for scope_1054, respecting all ad limits and secondary metric constraints."
+  }
+}

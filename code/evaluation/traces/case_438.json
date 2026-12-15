@@ -1,0 +1,172 @@
+{
+  "case_id": "case_438",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_438",
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_438",
+    "delivery_602",
+    "delivery_603",
+    "delivery_604",
+    "outcome-report_1259",
+    "outcome-report_1260",
+    "outcome-report_1261",
+    "outcome-report_1262",
+    "outcome-report_1263",
+    "outcome-report_1264",
+    "scope_179",
+    "scope_180",
+    "secondary-report_694",
+    "secondary-report_695",
+    "secondary-report_696"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3731,
+      "output_tokens": 575
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_438",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_163",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.81,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 666
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_179"
+        },
+        "spend_usd": 597.9,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.24,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 534
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_180"
+        },
+        "spend_usd": 508.2,
+        "qualifying_outcomes": 186,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 11.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 594
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_438",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening_line",
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "delivery_dates",
+          "media_asset",
+          "offer",
+          "body_copy"
+        ],
+        "finding": "Treatment (ad_163) achieved 3.83 USD cost per outcome vs 8.30 USD for control (ad_58). Both met secondary limit.",
+        "decision_rule": "Treatment (ad_163) is the clear winner on primary metric."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1262",
+        "detail": "Confirmed 156 outcomes for ad_163."
+      },
+      {
+        "source_id": "secondary-report_695",
+        "detail": "Confirmed 10.81% failure rate for ad_163."
+      }
+    ],
+    "rationale": "Ad_163 significantly outperformed ad_58 with a cost per outcome of 3.83 USD versus 8.30 USD, while maintaining a 10.81% failure rate, which is within the 12% limit. The creative edit (opening line and CTA change) is credited for this improvement and should be maintained."
+  }
+}

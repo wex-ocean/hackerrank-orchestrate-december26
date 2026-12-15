@@ -1,0 +1,230 @@
+{
+  "case_id": "case_602",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_602",
+    "delivery_1905",
+    "delivery_1906",
+    "delivery_1907",
+    "delivery_1908",
+    "delivery_1909",
+    "delivery_1910",
+    "outcome-report_4005",
+    "outcome-report_4006",
+    "outcome-report_4007",
+    "outcome-report_4008",
+    "outcome-report_4009",
+    "outcome-report_4010",
+    "outcome-report_4011",
+    "outcome-report_4012",
+    "outcome-report_4013",
+    "outcome-report_4014",
+    "outcome-report_4015",
+    "outcome-report_4016",
+    "scope_1047",
+    "scope_1048",
+    "scope_1049",
+    "secondary-report_1974",
+    "secondary-report_1975",
+    "secondary-report_1976",
+    "secondary-report_1977",
+    "secondary-report_1978",
+    "secondary-report_1979"
+  ],
+  "candidate_count": 6,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3507,
+      "output_tokens": 206
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_602",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 205
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1047"
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.49,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 584
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1048"
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 764
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1048"
+        },
+        "spend_usd": 384.1,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 140
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1049"
+        },
+        "spend_usd": 1024.25,
+        "qualifying_outcomes": 125,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 865
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1049"
+        },
+        "spend_usd": 725.5,
+        "qualifying_outcomes": 170,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 780
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_602",
+        "detail": "Request case_602 as of 2026-08-28 with budget $120."
+      }
+    ],
+    "rationale": "Ad 131 in scope_1047 is the most efficient eligible delivery with a cost per outcome of 3.49 USD and a failure rate of 4.88%, well within the 10% limit. Other scopes are ineligible. The breakdown by region and device is critical as only Texas mobile users are currently eligible for this sandbox campaign."
+  }
+}

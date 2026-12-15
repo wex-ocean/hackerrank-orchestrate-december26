@@ -1,0 +1,149 @@
+{
+  "case_id": "case_231",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "case_231",
+    "delivery_980",
+    "delivery_981",
+    "delivery_982",
+    "outcome-report_2009",
+    "outcome-report_2010",
+    "outcome-report_2011",
+    "outcome-report_2012",
+    "outcome-report_2013",
+    "outcome-report_2014",
+    "scope_438",
+    "scope_439",
+    "secondary-report_1049",
+    "secondary-report_1050",
+    "secondary-report_1051"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4002,
+      "output_tokens": 563
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_231",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "spend_usd": 251.19,
+        "qualifying_outcomes": 63,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 18,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_438"
+        },
+        "spend_usd": 251.19,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_439"
+        },
+        "spend_usd": 313.98,
+        "qualifying_outcomes": 81,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 300
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_2012",
+        "detail": "Confirmed 48 outcomes for ad_25."
+      },
+      {
+        "source_id": "secondary-report_1050",
+        "detail": "Failed delivery rate 6.0% meets limit."
+      }
+    ],
+    "rationale": "Ad_24 is ineligible due to a 9% failed guide delivery rate, which exceeds the 8% limit. Ad_25 is the only eligible candidate with a 6% failure rate and a confirmed cost per outcome of $5.23. The full $140 budget is allocated to ad_25."
+  }
+}

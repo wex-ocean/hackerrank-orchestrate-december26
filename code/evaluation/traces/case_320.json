@@ -1,0 +1,213 @@
+{
+  "case_id": "case_320",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_538",
+    "ad-limit_539",
+    "ad-limit_540",
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "case_320",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_2410",
+    "delivery_2411",
+    "delivery_2412",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "outcome-report_5055",
+    "outcome-report_5056",
+    "outcome-report_5057",
+    "outcome-report_5058",
+    "outcome-report_5059",
+    "outcome-report_5060",
+    "scope_1407",
+    "scope_1408",
+    "secondary-report_2421",
+    "secondary-report_2422",
+    "secondary-report_2423"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_117",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_118",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3948,
+      "output_tokens": 361
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_320",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "allocation_usd": 55
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "allocation_usd": 85
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 155
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 14.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 65,
+          "denominator": 435
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 225
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "opening_shot",
+        "proposed_change": "Adjust the opening shot to focus on the ear fit while maintaining the current lifestyle use case.",
+        "reason": "The draft creative question asks to test if showing the ear fit improves performance."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_117",
+          "ad_117_fit_focused"
+        ],
+        "varied": [
+          "opening_shot"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "cta"
+        ],
+        "decision_rule": "Improve primary cost_per_outcome while maintaining eligible_soundgear_clips_return_rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_538",
+        "detail": "ad_117 effective cap is 55.0 USD."
+      },
+      {
+        "source_id": "ad-limit_539",
+        "detail": "ad_118 effective cap is 85.0 USD."
+      }
+    ],
+    "rationale": "Ad 121 is excluded for failing the return rate limit (14.94% > 10%). Ad 117 and 118 meet all criteria and are funded to their respective caps of 55 USD and 85 USD, leaving 10 USD unallocated."
+  }
+}

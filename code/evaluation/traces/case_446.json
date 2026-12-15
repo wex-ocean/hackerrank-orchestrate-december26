@@ -1,0 +1,161 @@
+{
+  "case_id": "case_446",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_64",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_446",
+    "delivery_740",
+    "delivery_741",
+    "delivery_804",
+    "delivery_805",
+    "delivery_806",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_1607",
+    "outcome-report_1608",
+    "outcome-report_1609",
+    "outcome-report_1610",
+    "outcome-report_1611",
+    "outcome-report_1612",
+    "scope_323",
+    "scope_324",
+    "secondary-report_602",
+    "secondary-report_603",
+    "secondary-report_873",
+    "secondary-report_874",
+    "secondary-report_875"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4059,
+      "output_tokens": 230
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_446",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "allocation_usd": 51
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_324"
+        },
+        "allocation_usd": 71
+      }
+    ],
+    "unallocated_budget_usd": 54,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 56
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_323"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_324"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 45
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_446",
+        "detail": "Request case_446 as of 2026-07-22 with budget $176."
+      }
+    ],
+    "rationale": "Ad 102 in Los Angeles (scope 323) is funded to its $51 cap as it meets the secondary metric limit (4.17% vs 8.0% limit), whereas ad 101 failed the limit in this scope. Ad 101 in Orange County (scope 324) is funded to its $71 cap as it meets the limit (6.67%). A proposed test of the product crop is designed for the remaining $54 budget, split into two $27 arms."
+  }
+}

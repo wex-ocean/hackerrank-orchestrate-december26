@@ -1,0 +1,206 @@
+{
+  "case_id": "case_241",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_241",
+    "ad-limit_879",
+    "ad-limit_880",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "case_241",
+    "delivery_2107",
+    "delivery_2108",
+    "delivery_2109",
+    "outcome-report_4426",
+    "outcome-report_4428",
+    "outcome-report_4430",
+    "outcome-report_4431",
+    "outcome-report_5254",
+    "outcome-report_5255",
+    "scope_1186",
+    "scope_1187",
+    "secondary-report_2155",
+    "secondary-report_2156",
+    "secondary-report_2157"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_210",
+      "media_path": "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_211",
+      "media_path": "media/postman/api-platform-guide-908447204974668.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3272,
+      "output_tokens": 278
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_241",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 92,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 289
+        }
+      },
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_26",
+        "scope": {
+          "scope_id": "scope_1187"
+        },
+        "spend_usd": 602.98,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 931
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "Ad Copy",
+        "proposed_change": "Add a specific callout to the 'General Engineering' edition in the opening line to differentiate from the Financial Services edition."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_241",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "advertised PDF edition",
+          "destination"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery dates"
+        ],
+        "finding": "Ad 210 (General Edition) achieved a lower cost per outcome ($6.07) compared to Ad 211 ($8.21), both meeting the 8% delivery failure limit."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "General Edition Ad",
+          "General Edition Ad with new opening line"
+        ],
+        "varied": [
+          "Ad Copy opening line"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA"
+        ],
+        "decision_rule": "Improve cost per outcome below $6.00 while maintaining failed guide delivery rate <= 8%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_241",
+        "detail": "Comparison of Ad 210 and Ad 211 performance."
+      },
+      {
+        "source_id": "ad-limit_880",
+        "detail": "Trafficking handoff confirming use of general engineering PDF."
+      }
+    ],
+    "rationale": "Ad 210 is the top performer with a $6.07 cost per outcome and meets the secondary metric limit. The completed A/B test confirms the general edition outperforms the financial services edition for this audience. I have proposed a follow-up test to refine the ad copy while keeping the successful general edition creative fixed."
+  }
+}

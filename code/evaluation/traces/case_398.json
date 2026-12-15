@@ -1,0 +1,119 @@
+{
+  "case_id": "case_398",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-07",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_321",
+    "ad-limit_322",
+    "ad-limit_323",
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "case_398",
+    "delivery_1696",
+    "delivery_1697",
+    "outcome-report_3564",
+    "outcome-report_3565",
+    "outcome-report_3566",
+    "outcome-report_3567",
+    "scope_900",
+    "scope_901",
+    "secondary-report_1765",
+    "secondary-report_1766"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3177,
+      "output_tokens": 464
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_398",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_900"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_900"
+        },
+        "spend_usd": 446.95,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.06,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.72,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 504
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_901"
+        },
+        "spend_usd": 446.95,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.34,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 377
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_398",
+        "detail": "Request case_398 as of 2026-10-07 with budget $125."
+      }
+    ],
+    "rationale": "ad_135 is eligible and meets the secondary metric limit of 12% with a 9.72% failure rate. The full budget of 125 USD is allocated to ad_135 based on its confirmed performance and capacity limit."
+  }
+}

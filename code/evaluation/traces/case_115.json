@@ -1,0 +1,132 @@
+{
+  "case_id": "case_115",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_155",
+    "ad-limit_156",
+    "ad-limit_157",
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "case_115",
+    "delivery_1391",
+    "delivery_1392",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_2929",
+    "outcome-report_2930",
+    "outcome-report_2931",
+    "outcome-report_2932",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_704",
+    "scope_705",
+    "secondary-report_1460",
+    "secondary-report_1461",
+    "secondary-report_584",
+    "secondary-report_585"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3765,
+      "output_tokens": 270
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_115",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_704"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_704"
+        },
+        "spend_usd": 801.44,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 128.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 408
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_705"
+        },
+        "spend_usd": 801.44,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 80.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 553
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_115",
+        "detail": "Request case_115 as of 2026-12-17 with budget $125."
+      }
+    ],
+    "rationale": "Ad 09 is the only eligible candidate for the Twin Cities scope with an active operational limit of $125. Ad 11 in Chicago is capped at $62 and is not prioritized for the remaining budget due to the specific local pickup promise constraints."
+  }
+}

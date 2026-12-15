@@ -1,0 +1,113 @@
+{
+  "case_id": "case_238",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-14",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_95",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "case_238",
+    "delivery_989",
+    "delivery_990",
+    "outcome-report_2031",
+    "outcome-report_2032",
+    "outcome-report_2033",
+    "outcome-report_2035",
+    "scope_444",
+    "secondary-report_1058",
+    "secondary-report_1059"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4328,
+      "output_tokens": 195
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_238",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_444"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_444"
+        },
+        "spend_usd": 120.13,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 69
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_444"
+        },
+        "spend_usd": 120.13,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 88
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_238",
+        "detail": "Request case_238 as of 2026-10-14 with budget $130."
+      }
+    ],
+    "rationale": "Ad 97 is the most efficient performer with a cost per outcome of 6.01 USD and a 7.25% uninstall rate. Ad 98 is capped at 65.0 USD and has a higher cost per outcome of 10.92 USD. Ad 97 has 20 confirmed outcomes, exceeding the 9-outcome requirement for funding."
+  }
+}

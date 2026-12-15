@@ -1,0 +1,168 @@
+{
+  "case_id": "case_448",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "case_448",
+    "delivery_2252",
+    "delivery_2253",
+    "delivery_2254",
+    "delivery_2255",
+    "outcome-report_4732",
+    "outcome-report_4733",
+    "outcome-report_4734",
+    "outcome-report_4735",
+    "outcome-report_4736",
+    "outcome-report_4737",
+    "outcome-report_4738",
+    "outcome-report_4739",
+    "scope_1291",
+    "scope_1292",
+    "scope_1293",
+    "secondary-report_2278",
+    "secondary-report_2279",
+    "secondary-report_2280"
+  ],
+  "candidate_count": 4,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4058,
+      "output_tokens": 230
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_448",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1292"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1291"
+        },
+        "spend_usd": 777.2,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1292"
+        },
+        "spend_usd": 822.9,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 470
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1292"
+        },
+        "spend_usd": 822.9,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 357
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1293"
+        },
+        "spend_usd": 969.2,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 800
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_448",
+        "detail": "Request case_448 as of 2026-10-18 with budget $130."
+      }
+    ],
+    "rationale": "Ad 97 in scope 1292 is the most efficient eligible candidate ($5.88 cost per outcome) and meets the secondary metric limit of 10.0% (actual 8.51%). Delivery 2255 is unavailable for benchmarking as it lacks outcome data. The full $130 budget is allocated to ad 97."
+  }
+}

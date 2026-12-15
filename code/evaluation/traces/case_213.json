@@ -1,0 +1,236 @@
+{
+  "case_id": "case_213",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-10",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_213",
+    "delivery_1499",
+    "delivery_1500",
+    "delivery_1501",
+    "delivery_1502",
+    "delivery_1503",
+    "delivery_1504",
+    "outcome-report_3153",
+    "outcome-report_3154",
+    "outcome-report_3155",
+    "outcome-report_3156",
+    "outcome-report_3157",
+    "outcome-report_3158",
+    "outcome-report_3159",
+    "outcome-report_3160",
+    "outcome-report_3161",
+    "outcome-report_3162",
+    "outcome-report_3163",
+    "outcome-report_3164",
+    "scope_774",
+    "scope_775",
+    "scope_776",
+    "secondary-report_1568",
+    "secondary-report_1569",
+    "secondary-report_1570",
+    "secondary-report_1571",
+    "secondary-report_1572",
+    "secondary-report_1573"
+  ],
+  "candidate_count": 6,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4775,
+      "output_tokens": 333
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_213",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_774"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_774"
+        },
+        "spend_usd": 209.01,
+        "qualifying_outcomes": 57,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 309
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_774"
+        },
+        "spend_usd": 209.01,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 171
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_775"
+        },
+        "spend_usd": 209.01,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 192
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_775"
+        },
+        "spend_usd": 209.01,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 243
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_776"
+        },
+        "spend_usd": 557.37,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 336
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_776"
+        },
+        "spend_usd": 394.8,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 474
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_3154",
+        "detail": "Ad_58 in scope_774 achieved 57 outcomes at 3.67 USD cost."
+      },
+      {
+        "source_id": "secondary-report_1568",
+        "detail": "Ad_58 failure rate 9.71% meets 12% limit."
+      }
+    ],
+    "rationale": "Ad_58 in scope_774 is the most efficient eligible candidate with a cost per outcome of 3.67 USD. The full budget of 135.0 USD is allocated to this scope."
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "case_id": "case_586",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_728",
+    "ad-limit_730",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "case_586",
+    "delivery_1287",
+    "delivery_1288",
+    "delivery_1289",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_2704",
+    "outcome-report_2706",
+    "outcome-report_2707",
+    "outcome-report_2708",
+    "outcome-report_2709",
+    "outcome-report_2710",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_638",
+    "scope_639",
+    "secondary-report_1356",
+    "secondary-report_1357",
+    "secondary-report_1358",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3973,
+      "output_tokens": 203
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_586",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "allocation_usd": 73
+      }
+    ],
+    "unallocated_budget_usd": 82,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 96.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 65,
+          "denominator": 415
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_638"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 120.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 392
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_639"
+        },
+        "spend_usd": 454.8,
+        "qualifying_outcomes": 186,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 186.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 546
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_586",
+        "detail": "Request case_586 as of 2026-04-24 with budget $155."
+      }
+    ],
+    "rationale": "Ad 76 is the only eligible candidate that meets the no-show rate limit (15.31% <= 18%) and provides a higher qualifying outcome density (0.2638 outcomes/USD) compared to Ad 75. Ad 75 is excluded from funding because its indivisible block price of $139 exceeds the remaining budget capacity after accounting for the $73 reservation. No further allocations are possible as the remaining budget cannot satisfy the full block requirements of available candidates."
+  }
+}

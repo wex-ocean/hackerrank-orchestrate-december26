@@ -1,0 +1,194 @@
+{
+  "case_id": "case_232",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_93",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_232",
+    "delivery_740",
+    "delivery_741",
+    "delivery_983",
+    "delivery_984",
+    "delivery_985",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_2015",
+    "outcome-report_2016",
+    "outcome-report_2017",
+    "outcome-report_2018",
+    "outcome-report_2020",
+    "outcome-report_2021",
+    "outcome-report_2022",
+    "scope_440",
+    "scope_441",
+    "secondary-report_1052",
+    "secondary-report_1053",
+    "secondary-report_1054",
+    "secondary-report_602",
+    "secondary-report_603"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_101",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_102",
+      "media_path": "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4002,
+      "output_tokens": 563
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_232",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "spend_usd": 480.52,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 202
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "spend_usd": 404.64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 198
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_441"
+        },
+        "spend_usd": 202.32,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 25.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 230
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "creative_visual",
+        "proposed_change": "Update the flat-lay composition to feature a more direct call-to-action or promotional offer.",
+        "reason": "Current performance is pending; a refresh may improve conversion if the current cohort fails to meet targets.",
+        "source_id": "outcome-report_2018"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_102_original",
+          "ad_102_revised"
+        ],
+        "varied": [
+          "visual_composition"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement"
+        ],
+        "decision_rule": "Improvement in cost per outcome while maintaining cancellation rate <= 8%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_2017",
+        "detail": "Confirmed 48 outcomes for ad_101."
+      },
+      {
+        "source_id": "secondary-report_1053",
+        "detail": "Cancellation rate 5.94% meets limit."
+      }
+    ],
+    "rationale": "Ad_101 is the only candidate with confirmed outcomes and a cancellation rate of 5.94%, meeting the 8% limit. I have allocated $67 to ad_101, respecting its effective cap. Ad_102 outcomes are pending until 2026-07-25, so no further budget is allocated to it today. A creative test for ad_102 is proposed as requested."
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "case_id": "case_512",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_398",
+    "ad-limit_399",
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "case_512",
+    "delivery_1809",
+    "delivery_1810",
+    "delivery_1811",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_3799",
+    "outcome-report_3800",
+    "outcome-report_3801",
+    "outcome-report_3802",
+    "outcome-report_3803",
+    "outcome-report_3804",
+    "outcome-report_3805",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_980",
+    "scope_981",
+    "secondary-report_1878",
+    "secondary-report_1879",
+    "secondary-report_1880",
+    "secondary-report_584",
+    "secondary-report_585"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3820,
+      "output_tokens": 202
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_512",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_981"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "spend_usd": 1310.68,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 747
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "spend_usd": 1310.68,
+        "qualifying_outcomes": 238,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 238.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 864
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_981"
+        },
+        "spend_usd": 1392.58,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 112.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 812
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_512",
+        "detail": "Request case_512 as of 2026-12-17 with budget $125."
+      }
+    ],
+    "rationale": "Ad 11 outperforms Ad 09 in the Twin Cities scope (238 vs 154 outcomes) and meets the 6% late fulfillment limit. We allocate the full $62 capacity for scope_980 and $35 for scope_981 to Ad 11. The remaining $28 is unallocated as no other eligible candidates or capacity exist."
+  }
+}

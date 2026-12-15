@@ -1,0 +1,189 @@
+{
+  "case_id": "case_313",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_530",
+    "ad-limit_531",
+    "ad-limit_532",
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "case_313",
+    "delivery_2404",
+    "delivery_2405",
+    "delivery_2406",
+    "outcome-report_5043",
+    "outcome-report_5044",
+    "outcome-report_5045",
+    "outcome-report_5046",
+    "outcome-report_5047",
+    "outcome-report_5048",
+    "scope_1403",
+    "scope_1404",
+    "secondary-report_2415",
+    "secondary-report_2416",
+    "secondary-report_2417"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_81",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_82",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 2739,
+      "output_tokens": 231
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_313",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "allocation_usd": 95
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1404"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "spend_usd": 1321.46,
+        "qualifying_outcomes": 322,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 630
+        }
+      },
+      {
+        "ad_variant_id": "ad_84",
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "spend_usd": 1321.46,
+        "qualifying_outcomes": 434,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 14.95,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 192,
+          "denominator": 1284
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1404"
+        },
+        "spend_usd": 1321.46,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 75,
+          "denominator": 950
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ZIP availability check placement",
+        "proposed_change": "Move the ZIP availability check to appear before the basket example in the ad flow."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ZIP check before basket",
+          "ZIP check after basket"
+        ],
+        "varied": [
+          "UI flow order"
+        ],
+        "held_fixed": [
+          "Ad copy",
+          "CTA",
+          "Targeting"
+        ],
+        "decision_rule": "Improve cost per fulfilled first grocery order while maintaining substitution rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_313",
+        "detail": "Request case_313 as of 2026-07-01 with budget $160."
+      }
+    ],
+    "rationale": "Ad_84 is excluded due to failing the secondary substitution rate limit (14.95% > 10%). Ad_81 is funded to its $95 limit and ad_82 is funded with the remaining $65. The proposed creative test should not affect current spend until results are analyzed."
+  }
+}

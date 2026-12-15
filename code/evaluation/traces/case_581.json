@@ -1,0 +1,148 @@
+{
+  "case_id": "case_581",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-18",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_581",
+    "delivery_2325",
+    "delivery_2326",
+    "delivery_2327",
+    "outcome-report_4882",
+    "outcome-report_4883",
+    "outcome-report_4884",
+    "outcome-report_4885",
+    "outcome-report_4886",
+    "outcome-report_4887",
+    "scope_1344",
+    "scope_1345",
+    "secondary-report_2341",
+    "secondary-report_2342",
+    "secondary-report_2343"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_67",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3962,
+      "output_tokens": 208
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_581",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "spend_usd": 609.76,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1344"
+        },
+        "spend_usd": 609.76,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_1345"
+        },
+        "spend_usd": 724.16,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 968
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_581",
+        "detail": "Request case_581 as of 2026-12-18 with budget $145."
+      }
+    ],
+    "rationale": "Ad 67 is funded as it meets the secondary metric limit (5.0% cancellation rate) and aligns with the required festive multipack creative. Ad 68 is excluded due to higher cancellation rates. The creative recommendation is to keep the current festive montage as it is already performing well within the 8% limit."
+  }
+}

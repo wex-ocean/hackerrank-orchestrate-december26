@@ -1,0 +1,116 @@
+{
+  "case_id": "case_557",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_429",
+    "ad-limit_430",
+    "ad-limit_431",
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_557",
+    "delivery_1864",
+    "delivery_1865",
+    "outcome-report_3918",
+    "outcome-report_3919",
+    "outcome-report_3920",
+    "outcome-report_3921",
+    "scope_1017",
+    "scope_1018",
+    "secondary-report_1933",
+    "secondary-report_1934"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 2647,
+      "output_tokens": 215
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_557",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1018"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1017"
+        },
+        "spend_usd": 1175.07,
+        "qualifying_outcomes": 286,
+        "primary": {
+          "name": "net_value",
+          "value": 6260.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 675
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1018"
+        },
+        "spend_usd": 1175.07,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "net_value",
+          "value": 4232.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 31,
+          "denominator": 558
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_557",
+        "detail": "Request case_557 as of 2026-12-17 with budget $125."
+      }
+    ],
+    "rationale": "Ad 50 in the Northeast has an effective cap of $0 due to stock limitations. Ad 51 in the Midwest is performing well and we have allocated its full remaining capacity of $62, leaving $63 unallocated."
+  }
+}

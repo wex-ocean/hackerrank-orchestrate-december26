@@ -1,0 +1,197 @@
+{
+  "case_id": "case_433",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_698",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "case_433",
+    "delivery_715",
+    "delivery_716",
+    "delivery_717",
+    "delivery_718",
+    "outcome-report_1485",
+    "outcome-report_1486",
+    "outcome-report_1487",
+    "outcome-report_1488",
+    "outcome-report_1489",
+    "outcome-report_1490",
+    "outcome-report_1491",
+    "outcome-report_1492",
+    "scope_253",
+    "scope_254",
+    "scope_255",
+    "scope_256",
+    "secondary-report_813",
+    "secondary-report_814",
+    "secondary-report_815"
+  ],
+  "candidate_count": 4,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3906,
+      "output_tokens": 390
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_433",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_253"
+        },
+        "allocation_usd": 110
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_253"
+        },
+        "spend_usd": 90.0,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_254"
+        },
+        "spend_usd": 90.0,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.92,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 14
+        }
+      },
+      {
+        "ad_variant_id": "ad_27",
+        "scope": {
+          "scope_id": "scope_255"
+        },
+        "spend_usd": 214.0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_256"
+        },
+        "spend_usd": 75.0,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 3.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 31
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "first_line_copy",
+        "proposed_change": "Develop a new first line specifically targeting platform engineering leads to improve engagement."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_24_current",
+          "ad_24_new_first_line"
+        ],
+        "varied": [
+          "first_line_copy"
+        ],
+        "held_fixed": [
+          "scope_253",
+          "general_pdf_guide",
+          "cta"
+        ],
+        "decision_rule": "Improve cost per unique confirmed guide download while maintaining failed_guide_delivery_rate <= 8.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_698",
+        "detail": "Scope 253 max spend is 110.0 USD."
+      }
+    ],
+    "rationale": "Ad_24 is allocated its maximum capacity of 110.0 USD in scope 253. A new creative test is proposed for the platform engineering lead audience as requested, keeping the general PDF and CTA fixed."
+  }
+}

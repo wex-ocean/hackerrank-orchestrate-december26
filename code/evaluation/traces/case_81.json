@@ -1,0 +1,113 @@
+{
+  "case_id": "case_81",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_75",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_81",
+    "delivery_853",
+    "delivery_854",
+    "outcome-report_1716",
+    "outcome-report_1717",
+    "outcome-report_1718",
+    "outcome-report_1720",
+    "scope_355",
+    "secondary-report_922",
+    "secondary-report_923"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3917,
+      "output_tokens": 426
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_81",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "spend_usd": 96.14,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "net_value",
+          "value": 785.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 72
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_355"
+        },
+        "spend_usd": 96.14,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "net_value",
+          "value": 407.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 103
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_81",
+        "detail": "Request case_81 as of 2026-06-17 with budget $155."
+      }
+    ],
+    "rationale": "Ad_123 is the only eligible candidate meeting the secondary metric limit (5.56% return rate <= 8.0%) and has confirmed outcomes (21) exceeding the 10-outcome threshold. Ad_124 is restricted by a $77.00 effective cap and underperforms in net value per dollar compared to ad_123. The full $155.00 is allocated to ad_123 to maximize net contribution."
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "case_id": "case_90",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "case_90",
+    "delivery_1358",
+    "delivery_1359",
+    "delivery_1360",
+    "delivery_1361",
+    "delivery_1362",
+    "delivery_1363",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_2860",
+    "outcome-report_2861",
+    "outcome-report_2862",
+    "outcome-report_2863",
+    "outcome-report_2864",
+    "outcome-report_2865",
+    "outcome-report_2866",
+    "outcome-report_2867",
+    "outcome-report_2868",
+    "outcome-report_2869",
+    "outcome-report_2870",
+    "outcome-report_2871",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_683",
+    "scope_684",
+    "scope_685",
+    "secondary-report_1427",
+    "secondary-report_1428",
+    "secondary-report_1429",
+    "secondary-report_1430",
+    "secondary-report_1431",
+    "secondary-report_1432",
+    "secondary-report_584",
+    "secondary-report_585"
+  ],
+  "candidate_count": 6,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4068,
+      "output_tokens": 323
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_90",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_683"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_683"
+        },
+        "spend_usd": 188.62,
+        "qualifying_outcomes": 38,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 38.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 244
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_683"
+        },
+        "spend_usd": 188.62,
+        "qualifying_outcomes": 22,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 22.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 238
+        }
+      },
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_684"
+        },
+        "spend_usd": 188.62,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 20.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 288
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_684"
+        },
+        "spend_usd": 188.62,
+        "qualifying_outcomes": 46,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 46.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 240
+        }
+      },
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_685"
+        },
+        "spend_usd": 502.98,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 44.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 184
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_685"
+        },
+        "spend_usd": 356.26,
+        "qualifying_outcomes": 62,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 62.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 116
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_90",
+        "detail": "Request case_90 as of 2026-12-19 with budget $125."
+      }
+    ],
+    "rationale": "Ad 09 in the Twin Cities mobile scope is the most efficient eligible candidate with 0.201 outcomes per dollar and a 3.28% rejection rate. Other scopes are ineligible. The breakdown by device and region confirms Twin Cities mobile as the highest performing segment."
+  }
+}

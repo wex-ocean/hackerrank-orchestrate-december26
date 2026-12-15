@@ -1,0 +1,164 @@
+{
+  "case_id": "case_523",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_602",
+    "ad-limit_603",
+    "ad-limit_604",
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "case_523",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_2447",
+    "delivery_2448",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "outcome-report_5129",
+    "outcome-report_5130",
+    "outcome-report_5131",
+    "outcome-report_5132",
+    "scope_1439",
+    "scope_1440",
+    "secondary-report_2458",
+    "secondary-report_2459",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_85",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_86",
+      "media_path": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5571,
+      "output_tokens": 212
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_523",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1439"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1440"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1439"
+        },
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 140,
+          "denominator": 1757
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1440"
+        },
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 770
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_523",
+        "detail": "Request case_523 as of 2026-11-17 with budget $120."
+      }
+    ],
+    "rationale": "The total budget of $120 is fully allocated to the existing ad limits for ad 85 ($70) and ad 86 ($50). Both ads meet the secondary metric limit of 10%. A proposed test for PIN-code messaging is included to address the creative question. Evidence is based on outcome-report_5130, outcome-report_5132, secondary-report_2458, and secondary-report_2459."
+  }
+}

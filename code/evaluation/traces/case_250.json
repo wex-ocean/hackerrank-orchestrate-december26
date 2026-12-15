@@ -1,0 +1,179 @@
+{
+  "case_id": "case_250",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-16",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_250",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "case_250",
+    "delivery_596",
+    "delivery_597",
+    "delivery_598",
+    "outcome-report_1247",
+    "outcome-report_1248",
+    "outcome-report_1249",
+    "outcome-report_1250",
+    "outcome-report_1251",
+    "outcome-report_1252",
+    "scope_175",
+    "scope_176",
+    "secondary-report_688",
+    "secondary-report_689",
+    "secondary-report_690"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_161",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_54",
+      "media_path": "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4716,
+      "output_tokens": 557
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_250",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "spend_usd": 291.06,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 110
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_175"
+        },
+        "spend_usd": 291.06,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 208
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_176"
+        },
+        "spend_usd": 247.41,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 19.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 174
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_250",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "caption_opening",
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "media_asset"
+        ],
+        "finding": "Ad_161 (arm_02) significantly outperformed ad_54 (arm_01) with a cost per outcome of 3.88 USD vs 8.82 USD.",
+        "decision_rule": "Primary metric improvement."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1250",
+        "detail": "Ad_161 confirmed outcomes."
+      },
+      {
+        "source_id": "secondary-report_689",
+        "detail": "Ad_161 no-show rate 19.09%."
+      }
+    ],
+    "rationale": "Ad_161 is the clear winner with a cost per outcome of 3.88 USD. I have allocated the full 130 USD budget to ad_161."
+  }
+}

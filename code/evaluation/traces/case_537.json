@@ -1,0 +1,157 @@
+{
+  "case_id": "case_537",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-14",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_414",
+    "ad-limit_415",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "case_537",
+    "delivery_1829",
+    "delivery_1830",
+    "delivery_1831",
+    "outcome-report_3843",
+    "outcome-report_3844",
+    "outcome-report_3845",
+    "outcome-report_3846",
+    "outcome-report_3847",
+    "outcome-report_3848",
+    "outcome-report_3849",
+    "scope_996",
+    "scope_997",
+    "secondary-report_1898",
+    "secondary-report_1899",
+    "secondary-report_1900"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4417,
+      "output_tokens": 448
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_537",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_997"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 30,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "spend_usd": 480.15,
+        "qualifying_outcomes": 35,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 46,
+          "denominator": 256
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_996"
+        },
+        "spend_usd": 480.15,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 15.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 135
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_997"
+        },
+        "spend_usd": 510.15,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 25.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 51,
+          "denominator": 288
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_415",
+        "detail": "Limits ad_55 spend in Northeast to 65.0 USD."
+      },
+      {
+        "source_id": "outcome-report_3846",
+        "detail": "Confirms 65 outcomes for ad_55 in Northeast."
+      }
+    ],
+    "rationale": "Allocated 65 USD to ad_55 in the Northeast and 35 USD to ad_55 in the West Coast, as ad_55 significantly outperforms ad_54 (7.39 USD CPA vs 13.72 USD CPA). Remaining budget of 30 USD is unallocated due to scope-specific spend limits."
+  }
+}

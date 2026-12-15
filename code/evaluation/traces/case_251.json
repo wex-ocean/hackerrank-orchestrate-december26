@@ -1,0 +1,208 @@
+{
+  "case_id": "case_251",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_251",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "case_251",
+    "delivery_687",
+    "delivery_688",
+    "delivery_689",
+    "outcome-report_1429",
+    "outcome-report_1430",
+    "outcome-report_1431",
+    "outcome-report_1432",
+    "outcome-report_1433",
+    "outcome-report_1434",
+    "scope_235",
+    "scope_236",
+    "secondary-report_784",
+    "secondary-report_785",
+    "secondary-report_786"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_127",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_183",
+      "media_path": "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3722,
+      "output_tokens": 306
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_251",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_183",
+        "scope": {
+          "scope_id": "scope_235"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_235"
+        },
+        "spend_usd": 596.4,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 455
+        }
+      },
+      {
+        "ad_variant_id": "ad_183",
+        "scope": {
+          "scope_id": "scope_235"
+        },
+        "spend_usd": 596.4,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 399
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_236"
+        },
+        "spend_usd": 506.94,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.59,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 9.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 595
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Add the opening line 'Look for the Affogato Creme Bar in your retailer’s current stock.' to the existing ad copy.",
+        "reason": "The treatment ad (ad_183) outperformed the control (ad_127) in cost per outcome ($3.70 vs $6.09) while maintaining a compliant substitution rate.",
+        "source_id": "ab-test_251"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_251",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy_opening_line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery_dates",
+          "media_asset",
+          "offer",
+          "CTA",
+          "spend"
+        ],
+        "finding": "Treatment ad_183 achieved a lower cost per outcome ($3.70) compared to control ad_127 ($6.09). Both met the substitution rate limit of 10%.",
+        "decision_rule": "Fund the winning variant ad_183."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_183_current",
+          "ad_183_new_opening"
+        ],
+        "varied": [
+          "opening_line"
+        ],
+        "held_fixed": [
+          "media_asset",
+          "CTA"
+        ],
+        "decision_rule": "Improve cost per outcome below $3.70 while keeping substitution rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_251",
+        "detail": "Confirmed performance improvement of ad_183 over ad_127."
+      },
+      {
+        "source_id": "secondary-report_785",
+        "detail": "Substitution rate for ad_183 is 8.77%, meeting the 10% limit."
+      }
+    ],
+    "rationale": "Ad_183 is the clear winner with a cost per outcome of $3.70 compared to $6.09 for ad_127. The substitution rate of 8.77% is well within the 10% limit. The team can apply the creative edit before the next flight as requested."
+  }
+}

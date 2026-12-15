@@ -1,0 +1,218 @@
+{
+  "case_id": "case_246",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_246",
+    "ad-limit_855",
+    "ad-limit_856",
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "case_246",
+    "delivery_2113",
+    "delivery_2114",
+    "delivery_2115",
+    "outcome-report_4438",
+    "outcome-report_4440",
+    "outcome-report_4442",
+    "outcome-report_4443",
+    "outcome-report_5246",
+    "outcome-report_5247",
+    "scope_1190",
+    "scope_1191",
+    "secondary-report_2161",
+    "secondary-report_2162",
+    "secondary-report_2163",
+    "video-segment_591",
+    "video-segment_592",
+    "video-segment_593",
+    "video-segment_594",
+    "video-segment_595",
+    "video-segment_596"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_206",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_207",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4717,
+      "output_tokens": 558
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_246",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 31,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 402
+        }
+      },
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 414
+        }
+      },
+      {
+        "ad_variant_id": "ad_137",
+        "scope": {
+          "scope_id": "scope_1191"
+        },
+        "spend_usd": 561.84,
+        "qualifying_outcomes": 102,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 582
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_207",
+        "element": "CTA",
+        "proposed_change": "Change CTA from 'Sign Up' to 'Open the starter exercise' to match the high-performing ad_206 cue.",
+        "reference": "video-segment_592",
+        "reason": "Ad_207 outperformed ad_206 in cost per outcome, but ad_206 had a slightly higher CTA click rate in the 00:01.0–00:02.1 segment.",
+        "source_id": "video-segment_592"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_246",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA",
+          "presentation"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery_dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "Ad_207 (arm_01) achieved a lower cost per outcome (11.27 USD) compared to ad_206 (15.26 USD).",
+        "decision_rule": "Primary metric improvement and secondary limit compliance."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_207_original",
+          "ad_207_cta_edit"
+        ],
+        "varied": [
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "decision_rule": "Improve cost per outcome below 11.27 USD while maintaining failure rate <= 12%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_5247",
+        "detail": "Ad_207 confirmed outcomes."
+      },
+      {
+        "source_id": "secondary-report_2162",
+        "detail": "Ad_207 failure rate 8.7%."
+      }
+    ],
+    "rationale": "Ad_207 is the winner with a cost per outcome of 11.27 USD. I have allocated the full 125 USD budget to ad_207. A follow-up test is proposed to optimize the CTA."
+  }
+}

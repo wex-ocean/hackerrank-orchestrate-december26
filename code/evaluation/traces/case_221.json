@@ -1,0 +1,172 @@
+{
+  "case_id": "case_221",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_518",
+    "ad-limit_519",
+    "ad-limit_520",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "case_221",
+    "delivery_2395",
+    "delivery_2396",
+    "outcome-report_5025",
+    "outcome-report_5026",
+    "outcome-report_5027",
+    "outcome-report_5028",
+    "scope_1396",
+    "scope_1397",
+    "secondary-report_2406",
+    "secondary-report_2407"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_139",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_140",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4534,
+      "output_tokens": 548
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_221",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1396"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1397"
+        },
+        "allocation_usd": 55
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1396"
+        },
+        "spend_usd": 717.0,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 765
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1397"
+        },
+        "spend_usd": 717.0,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 280
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "element": "result_verification_cue",
+        "proposed_change": "Add a clear visual indicator or text prompt confirming the workflow output matches the expected result.",
+        "reason": "To test if explicit verification cues improve completion rates as requested in the draft creative question."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "control",
+          "verification_cue"
+        ],
+        "varied": [
+          "result_verification_cue"
+        ],
+        "held_fixed": [
+          "workflow_steps",
+          "cta"
+        ],
+        "decision_rule": "Improve workflow_verification_failure_rate <= 12.0% and increase primary metric efficiency."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_5026",
+        "detail": "Confirmed 120 outcomes for ad_139."
+      },
+      {
+        "source_id": "secondary-report_2406",
+        "detail": "Confirmed 9.15% failure rate for ad_139."
+      },
+      {
+        "source_id": "outcome-report_5028",
+        "detail": "Confirmed 90 outcomes for ad_140."
+      },
+      {
+        "source_id": "secondary-report_2407",
+        "detail": "Confirmed 8.93% failure rate for ad_140."
+      }
+    ],
+    "rationale": "The budget is allocated according to the effective caps of 75 USD for ad_139 and 55 USD for ad_140, totaling 130 USD. Both variants meet the secondary metric limit of 12%. A follow-up A/B test is proposed to evaluate the impact of a result verification cue on workflow completion."
+  }
+}

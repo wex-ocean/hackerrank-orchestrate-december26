@@ -1,0 +1,144 @@
+{
+  "case_id": "case_604",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_604",
+    "delivery_1295",
+    "delivery_1296",
+    "delivery_1297",
+    "outcome-report_2722",
+    "outcome-report_2724",
+    "outcome-report_2725",
+    "outcome-report_2726",
+    "outcome-report_2727",
+    "outcome-report_2728",
+    "scope_643",
+    "scope_644",
+    "scope_645",
+    "secondary-report_1364",
+    "secondary-report_1365",
+    "secondary-report_1366"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3506,
+      "output_tokens": 206
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_604",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_643"
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 200
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_644"
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 225
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_645"
+        },
+        "spend_usd": 165.21,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 297
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_604",
+        "detail": "Request case_604 as of 2026-05-21 with budget $150."
+      }
+    ],
+    "rationale": "Ad 71 in scope_644 is the most efficient eligible candidate with a cost per outcome of 3.93 USD and an invalid campaign code rate of 6.67%, which is below the 10% limit. Scope_643 is also eligible but less efficient at 5.51 USD per outcome. The regional breakdown between Parbhani and Nashik is the primary driver of performance differences."
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "case_id": "case_414",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_61",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "case_414",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "delivery_801",
+    "delivery_802",
+    "delivery_803",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_1601",
+    "outcome-report_1602",
+    "outcome-report_1603",
+    "outcome-report_1604",
+    "outcome-report_1605",
+    "outcome-report_1606",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_321",
+    "scope_322",
+    "secondary-report_870",
+    "secondary-report_871",
+    "secondary-report_872"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5004,
+      "output_tokens": 569
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_414",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "allocation_usd": 73
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_322"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 41,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_321"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_322"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 49
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "cta",
+        "proposed_change": "Update CTA to 'See available sizes' on all California rollout creative.",
+        "reason": "The current test shows ad_93 (with this CTA) has a lower cost per outcome (2.79 USD) than ad_92 (3.54 USD), though it currently exceeds the return rate limit.",
+        "source_id": "ad_93"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_93_control",
+          "ad_93_size_cue_early"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "cta",
+          "media_asset"
+        ],
+        "decision_rule": "Improve return rate below 10% while maintaining cost per outcome."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1601",
+        "detail": "Performance of ad_92."
+      },
+      {
+        "source_id": "outcome-report_1605",
+        "detail": "Performance of ad_93."
+      }
+    ],
+    "rationale": "Allocations are set to the effective caps for California (73 USD) and New York (70 USD). Ad_92 is used for California due to its compliance with the return rate limit. A test is proposed for California to address the high return rate of ad_93 while leveraging its superior cost efficiency."
+  }
+}

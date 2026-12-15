@@ -1,0 +1,142 @@
+{
+  "case_id": "case_629",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-23",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_484",
+    "ad-limit_485",
+    "ad-limit_486",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "case_629",
+    "delivery_1955",
+    "delivery_1956",
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_4108",
+    "outcome-report_4109",
+    "outcome-report_4110",
+    "outcome-report_4111",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_1077",
+    "scope_1078",
+    "secondary-report_2024",
+    "secondary-report_2025",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4478,
+      "output_tokens": 441
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_629",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1077"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 384
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1078"
+        },
+        "spend_usd": 290.96,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 292
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_486",
+        "detail": "Confirms ad_76 has 77 USD capacity."
+      },
+      {
+        "source_id": "secondary-report_2025",
+        "detail": "Confirms ad_76 meets the 18% no-show rate limit."
+      }
+    ],
+    "rationale": "Ad_76 is the only eligible unit with remaining capacity (77 USD). Ad_75 has no remaining capacity (0 USD). The unallocated budget of 78 USD remains as no other eligible capacity is available."
+  }
+}

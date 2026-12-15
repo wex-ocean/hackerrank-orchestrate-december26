@@ -1,0 +1,199 @@
+{
+  "case_id": "case_432",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_112",
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "case_432",
+    "delivery_1154",
+    "delivery_1155",
+    "delivery_1156",
+    "delivery_2050",
+    "delivery_2096",
+    "delivery_726",
+    "delivery_727",
+    "outcome-report_1053",
+    "outcome-report_1054",
+    "outcome-report_1055",
+    "outcome-report_1056",
+    "outcome-report_2408",
+    "outcome-report_2409",
+    "outcome-report_2410",
+    "outcome-report_2411",
+    "outcome-report_2413",
+    "outcome-report_2414",
+    "outcome-report_2415",
+    "outcome-report_4307",
+    "outcome-report_4308",
+    "outcome-report_4403",
+    "outcome-report_4404",
+    "scope_552",
+    "scope_553",
+    "secondary-report_1223",
+    "secondary-report_1224",
+    "secondary-report_1225",
+    "secondary-report_588",
+    "secondary-report_589"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_21",
+      "media_path": "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_23",
+      "media_path": "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3906,
+      "output_tokens": 390
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_432",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_552"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_552"
+        },
+        "spend_usd": 342.35,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 670
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_552"
+        },
+        "spend_usd": 406.6,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 495
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_553"
+        },
+        "spend_usd": 171.2,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 305
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "creative_test",
+        "proposed_change": "Conduct a follow-up creative test for ad_21 to evaluate performance against ad_23, as ad_21 currently has zero confirmed gift claims."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_21",
+          "ad_23"
+        ],
+        "varied": [
+          "creative_asset"
+        ],
+        "held_fixed": [
+          "scope_552",
+          "audience",
+          "platform"
+        ],
+        "decision_rule": "Improve cost per confirmed free-gift claim while maintaining rejected_eligible_area_claim_rate <= 8.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_2411",
+        "detail": "Confirmed zero claims for ad_21."
+      },
+      {
+        "source_id": "ad-limit_112",
+        "detail": "Effective cap for ad_23 is 67.0 USD."
+      }
+    ],
+    "rationale": "Ad_23 is allocated its full effective cap of 67.0 USD based on confirmed performance. Ad_21 is not funded as its outcome status is pending and it has zero confirmed claims, meeting the condition for a follow-up test."
+  }
+}

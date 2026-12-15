@@ -1,0 +1,178 @@
+{
+  "case_id": "case_294",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_294",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "case_294",
+    "delivery_558",
+    "delivery_559",
+    "delivery_560",
+    "outcome-report_1171",
+    "outcome-report_1172",
+    "outcome-report_1173",
+    "outcome-report_1174",
+    "outcome-report_1175",
+    "outcome-report_1176",
+    "scope_150",
+    "scope_151",
+    "secondary-report_648",
+    "secondary-report_649",
+    "secondary-report_650"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_152",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_28",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3746,
+      "output_tokens": 313
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_294",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_152",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_152",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "spend_usd": 621.54,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 381
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_150"
+        },
+        "spend_usd": 621.54,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 245
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_151"
+        },
+        "spend_usd": 528.3,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 564
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_294",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening_copy",
+          "cta"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "delivery_dates",
+          "media_asset",
+          "offer"
+        ],
+        "finding": "Arm B (ad_152) achieved a lower cost per outcome ($3.84) compared to Arm A (ad_28, $7.97) while maintaining a compliant transfer failure rate of 8.66%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_294",
+        "detail": "Request case_294 as of 2026-03-14 with budget $145."
+      }
+    ],
+    "rationale": "Ad_152 is the clear winner based on the analyzed A/B test, delivering outcomes at $3.84 per household compared to $7.97 for the control. The full $145 budget is allocated to ad_152 in scope_150."
+  }
+}

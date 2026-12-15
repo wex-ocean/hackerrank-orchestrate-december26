@@ -1,0 +1,232 @@
+{
+  "case_id": "case_297",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-08",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "case_297",
+    "delivery_1592",
+    "delivery_1593",
+    "delivery_1594",
+    "delivery_1595",
+    "delivery_1596",
+    "delivery_1597",
+    "outcome-report_3348",
+    "outcome-report_3349",
+    "outcome-report_3350",
+    "outcome-report_3351",
+    "outcome-report_3352",
+    "outcome-report_3353",
+    "outcome-report_3354",
+    "outcome-report_3355",
+    "outcome-report_3356",
+    "outcome-report_3357",
+    "outcome-report_3358",
+    "outcome-report_3359",
+    "scope_831",
+    "scope_832",
+    "scope_833",
+    "secondary-report_1661",
+    "secondary-report_1662",
+    "secondary-report_1663",
+    "secondary-report_1664",
+    "secondary-report_1665",
+    "secondary-report_1666"
+  ],
+  "candidate_count": 6,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4791,
+      "output_tokens": 312
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_297",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_831"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_831"
+        },
+        "spend_usd": 1494.22,
+        "qualifying_outcomes": 238,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.21,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 154,
+          "denominator": 1876
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_831"
+        },
+        "spend_usd": 1494.22,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1176
+        }
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_832"
+        },
+        "spend_usd": 1494.22,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 1008
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_832"
+        },
+        "spend_usd": 1494.22,
+        "qualifying_outcomes": 294,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 98,
+          "denominator": 1176
+        }
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_833"
+        },
+        "spend_usd": 3984.82,
+        "qualifying_outcomes": 280,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 98,
+          "denominator": 1316
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_833"
+        },
+        "spend_usd": 2822.68,
+        "qualifying_outcomes": 406,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 5.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 518
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_297",
+        "detail": "Request case_297 as of 2026-05-08 with budget $160."
+      }
+    ],
+    "rationale": "Ad 127 in scope 831 is the most efficient delivery channel with a confirmed cost per outcome of 6.28 USD and a substitution rate of 8.21%, which meets the 10% limit. Ad 128 in the same scope has a significantly higher cost per outcome of 11.86 USD. All other scopes are ineligible or have zero spend capacity."
+  }
+}

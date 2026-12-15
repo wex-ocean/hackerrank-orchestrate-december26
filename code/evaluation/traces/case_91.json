@@ -1,0 +1,175 @@
+{
+  "case_id": "case_91",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_49",
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_91",
+    "delivery_789",
+    "delivery_790",
+    "delivery_791",
+    "outcome-report_1577",
+    "outcome-report_1578",
+    "outcome-report_1579",
+    "outcome-report_1580",
+    "outcome-report_1581",
+    "outcome-report_1582",
+    "scope_313",
+    "scope_314",
+    "secondary-report_858",
+    "secondary-report_859",
+    "secondary-report_860"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4068,
+      "output_tokens": 323
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_91",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "allocation_usd": 83
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "allocation_usd": 64
+      }
+    ],
+    "unallocated_budget_usd": 27,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 14.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": false,
+          "numerator": 9,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "workspace_prompt_text",
+        "proposed_change": "Test a simplified 'Publish your first cross-post' prompt against the current 'Schedule a test post' copy."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "control_prompt",
+          "test_prompt"
+        ],
+        "varied": [
+          "prompt_text"
+        ],
+        "held_fixed": [
+          "audience",
+          "channel"
+        ],
+        "decision_rule": "Improve cost per outcome while maintaining two_channel_publication_failure_rate <= 12%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_91",
+        "detail": "Request case_91 as of 2026-04-07 with budget $174."
+      }
+    ],
+    "rationale": "Allocated $83 to ad_58 (US Eastern) and $64 to ad_61 (US Pacific) per caps. The $27 balance is insufficient for the $48 minimum cost (2 arms at $24 each) required for a valid A/B test, so the test cannot be funded."
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "case_id": "case_151",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_151",
+    "delivery_914",
+    "delivery_915",
+    "delivery_916",
+    "outcome-report_1858",
+    "outcome-report_1859",
+    "outcome-report_1860",
+    "outcome-report_1861",
+    "outcome-report_1862",
+    "outcome-report_1863",
+    "scope_394",
+    "scope_395",
+    "secondary-report_983",
+    "secondary-report_984",
+    "secondary-report_985"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 2719,
+      "output_tokens": 198
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_151",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_394"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_394"
+        },
+        "spend_usd": 541.24,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 4162.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 36,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_394"
+        },
+        "spend_usd": 541.24,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "net_value",
+          "value": 2692.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_395"
+        },
+        "spend_usd": 676.55,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": 5791.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 600
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_151",
+        "detail": "Request case_151 as of 2026-06-21 with budget $155."
+      }
+    ],
+    "rationale": "Ad 123 is ineligible for further funding as its return rate of 9% exceeds the 8% limit. Ad 124 is the only eligible creative meeting the secondary metric criteria, justifying the full $155 allocation to maximize net contribution."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "case_id": "case_559",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_121",
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_559",
+    "delivery_1262",
+    "delivery_1263",
+    "outcome-report_2648",
+    "outcome-report_2649",
+    "outcome-report_2650",
+    "outcome-report_2651",
+    "scope_622",
+    "secondary-report_1331",
+    "secondary-report_1332"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 2647,
+      "output_tokens": 214
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_559",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "spend_usd": 115.06,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 99
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_622"
+        },
+        "spend_usd": 115.06,
+        "qualifying_outcomes": 13,
+        "primary": {
+          "name": "net_value",
+          "value": 222.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 88
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_559",
+        "detail": "Request case_559 as of 2026-12-16 with budget $125."
+      }
+    ],
+    "rationale": "Ad 50 has pending outcomes and cannot be funded. Ad 51 has 13 confirmed outcomes and meets the secondary limit; we have allocated its full effective capacity of $62, leaving $63 unallocated."
+  }
+}

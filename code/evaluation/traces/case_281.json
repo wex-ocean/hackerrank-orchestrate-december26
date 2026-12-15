@@ -1,0 +1,158 @@
+{
+  "case_id": "case_281",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_100",
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "case_281",
+    "delivery_1028",
+    "delivery_1029",
+    "delivery_1030",
+    "outcome-report_2121",
+    "outcome-report_2122",
+    "outcome-report_2123",
+    "outcome-report_2125",
+    "outcome-report_2126",
+    "outcome-report_2127",
+    "outcome-report_2128",
+    "scope_469",
+    "scope_470",
+    "secondary-report_1097",
+    "secondary-report_1098",
+    "secondary-report_1099"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_135",
+      "media_path": "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_136",
+      "media_path": "media/cursor/demo-first-review-1533986461599660.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3529,
+      "output_tokens": 188
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_281",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "spend_usd": 440.28,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 512
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_469"
+        },
+        "spend_usd": 522.84,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 344
+        }
+      },
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_470"
+        },
+        "spend_usd": 220.16,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 27.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 236
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_281",
+        "detail": "Request case_281 as of 2026-10-06 with budget $125."
+      }
+    ],
+    "rationale": "Ad 136 is the only candidate with confirmed outcomes and meets the secondary metric limit. Ad 135 has zero confirmed outcomes and is ineligible for further funding. A follow-up creative test for ad_135 is proposed as the current cohort has a settled count of zero."
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "case_id": "case_541",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_541",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "case_541",
+    "delivery_711",
+    "delivery_712",
+    "delivery_713",
+    "delivery_714",
+    "outcome-report_1477",
+    "outcome-report_1478",
+    "outcome-report_1479",
+    "outcome-report_1480",
+    "outcome-report_1481",
+    "outcome-report_1482",
+    "outcome-report_1483",
+    "outcome-report_1484",
+    "scope_250",
+    "scope_251",
+    "scope_252",
+    "secondary-report_809",
+    "secondary-report_810",
+    "secondary-report_811",
+    "secondary-report_812"
+  ],
+  "candidate_count": 4,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_139",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_187",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5745,
+      "output_tokens": 372
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_541",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 276
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_250"
+        },
+        "spend_usd": 255.5,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 270
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_251"
+        },
+        "spend_usd": 362.05,
+        "qualifying_outcomes": 145,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 52,
+          "denominator": 460
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_252"
+        },
+        "spend_usd": 170.35,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 255
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Retain the original copy for ad_139 as the incumbent.",
+        "reason": "The A/B test (ab-test_541) results for the new line in ad_187 were inconclusive regarding the primary metric improvement when accounting for the unlinked roster of returning workspaces.",
+        "source_id": "ab-test_541"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_541",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "offer",
+          "CTA",
+          "media_asset"
+        ],
+        "finding": "The test results were inconclusive due to the inability to link workflow completion IDs to original subject keys for the retry invitation group.",
+        "decision_rule": "Primary metric improvement and secondary limit compliance."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_139",
+          "ad_187"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform"
+        ],
+        "decision_rule": "Conduct a controlled A/B test with linked subject keys to verify if the new opening line improves completion rates without exceeding the 12% failure rate limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_541",
+        "detail": "Inconclusive A/B test results for ad_139 vs ad_187."
+      }
+    ],
+    "rationale": "Given the inconclusive A/B test results, the budget is allocated to the incumbent ad_139, which maintains a stable cost per outcome of 6.55 USD and meets the secondary limit."
+  }
+}

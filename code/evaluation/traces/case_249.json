@@ -1,0 +1,318 @@
+{
+  "case_id": "case_249",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_249",
+    "ad-limit_771",
+    "ad-limit_772",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "case_249",
+    "delivery_1531",
+    "delivery_1532",
+    "delivery_1533",
+    "delivery_1534",
+    "delivery_1535",
+    "delivery_1536",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_3219",
+    "outcome-report_3221",
+    "outcome-report_3223",
+    "outcome-report_3224",
+    "outcome-report_3225",
+    "outcome-report_3226",
+    "outcome-report_3227",
+    "outcome-report_3228",
+    "outcome-report_3229",
+    "outcome-report_3230",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "outcome-report_5218",
+    "outcome-report_5219",
+    "scope_792",
+    "scope_793",
+    "scope_794",
+    "secondary-report_1600",
+    "secondary-report_1601",
+    "secondary-report_1602",
+    "secondary-report_1603",
+    "secondary-report_1604",
+    "secondary-report_1605",
+    "secondary-report_586",
+    "secondary-report_587",
+    "video-segment_507",
+    "video-segment_508",
+    "video-segment_509",
+    "video-segment_510",
+    "video-segment_511",
+    "video-segment_512"
+  ],
+  "candidate_count": 6,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_192",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_193",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4717,
+      "output_tokens": 557
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_249",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_192",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 21.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 312
+        }
+      },
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_792"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 38,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 535
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_793"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.58,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 462
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_793"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.05,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 84,
+          "denominator": 1043
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_794"
+        },
+        "spend_usd": 1121.04,
+        "qualifying_outcomes": 248,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_794"
+        },
+        "spend_usd": 1582.56,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.37,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 760
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_193",
+        "element": "video_segment",
+        "proposed_change": "Use the 00:03.2–00:07.1 segment for the opening shot.",
+        "reference": "00:03.2–00:07.1",
+        "reason": "Highest cta_clicks_per_100_starts (0.94) among segments.",
+        "source_id": "video-segment_511"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_249",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "video_segment",
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer"
+        ],
+        "finding": "Ad_193 (arm_02) outperformed ad_192 (arm_01) with a cost per outcome of 15.62 USD vs 21.19 USD.",
+        "decision_rule": "Primary metric improvement."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_193_current",
+          "ad_193_optimized"
+        ],
+        "varied": [
+          "opening_segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer"
+        ],
+        "decision_rule": "Improve cost per outcome below 15.62 USD."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_5219",
+        "detail": "Ad_193 confirmed outcomes."
+      },
+      {
+        "source_id": "secondary-report_1601",
+        "detail": "Ad_193 uninstall rate 6.54%."
+      }
+    ],
+    "rationale": "Ad_193 is the winner with a cost per outcome of 15.62 USD. I have allocated the full 130 USD budget to ad_193 and proposed an opening shot optimization based on segment performance."
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "case_id": "case_441",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_344",
+    "ad-limit_345",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "case_441",
+    "delivery_1722",
+    "delivery_1723",
+    "delivery_1724",
+    "outcome-report_3618",
+    "outcome-report_3619",
+    "outcome-report_3620",
+    "outcome-report_3621",
+    "outcome-report_3622",
+    "outcome-report_3623",
+    "outcome-report_3624",
+    "scope_921",
+    "scope_922",
+    "secondary-report_1791",
+    "secondary-report_1792",
+    "secondary-report_1793"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3731,
+      "output_tokens": 574
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_441",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_921"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_922"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_921"
+        },
+        "spend_usd": 206.07,
+        "qualifying_outcomes": 39,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 99
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_921"
+        },
+        "spend_usd": 206.07,
+        "qualifying_outcomes": 57,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 8,
+          "denominator": 137
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_922"
+        },
+        "spend_usd": 218.94,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 124
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_3621",
+        "detail": "Confirmed 57 outcomes for ad_47 in Northeast."
+      },
+      {
+        "source_id": "outcome-report_3623",
+        "detail": "Confirmed 30 outcomes for ad_47 in West Coast."
+      },
+      {
+        "source_id": "secondary-report_1792",
+        "detail": "Confirmed 5.84% failure rate for ad_47 in Northeast."
+      },
+      {
+        "source_id": "secondary-report_1793",
+        "detail": "Confirmed 4.84% failure rate for ad_47 in West Coast."
+      }
+    ],
+    "rationale": "Ad_47 outperformed ad_46 in the Northeast (3.62 USD vs 5.28 USD cost per outcome) and meets the secondary metric limit in both regions. We allocate the full 60 USD cap for Northeast and 35 USD cap for West Coast to ad_47."
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "case_id": "case_589",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_461",
+    "ad-limit_462",
+    "ad-limit_463",
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_589",
+    "delivery_1888",
+    "delivery_1889",
+    "outcome-report_3970",
+    "outcome-report_3971",
+    "outcome-report_3972",
+    "outcome-report_3973",
+    "scope_1037",
+    "scope_1038",
+    "secondary-report_1957",
+    "secondary-report_1958"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3973,
+      "output_tokens": 202
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_589",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1037"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1037"
+        },
+        "spend_usd": 1646.88,
+        "qualifying_outcomes": 352,
+        "primary": {
+          "name": "net_value",
+          "value": 7505.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 945
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1038"
+        },
+        "spend_usd": 1646.88,
+        "qualifying_outcomes": 256,
+        "primary": {
+          "name": "net_value",
+          "value": 5009.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 630
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_589",
+        "detail": "Request case_589 as of 2026-12-17 with budget $125."
+      }
+    ],
+    "rationale": "Ad 50 in the Northeast scope is prioritized due to its higher net value per dollar (4.5572) compared to Ad 51 in the Midwest (3.0416). Both ads meet the secondary metric limit of 8%. The full $125 budget is allocated to Ad 50 to maximize net contribution."
+  }
+}

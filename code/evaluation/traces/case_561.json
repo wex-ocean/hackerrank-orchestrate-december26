@@ -1,0 +1,166 @@
+{
+  "case_id": "case_561",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_561",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_561",
+    "delivery_614",
+    "delivery_615",
+    "delivery_616",
+    "outcome-report_1283",
+    "outcome-report_1284",
+    "outcome-report_1285",
+    "outcome-report_1286",
+    "outcome-report_1287",
+    "outcome-report_1288",
+    "scope_187",
+    "scope_188",
+    "secondary-report_706",
+    "secondary-report_707",
+    "secondary-report_709"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_166",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_67",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 2647,
+      "output_tokens": 214
+    }
+  ],
+  "guardrail_warnings": [
+    "Rejected (ad_166, scope_187) because secondary metric status=pending, meets_limit=None."
+  ],
+  "final_plan": {
+    "case_id": "case_561",
+    "allocations_json": [],
+    "unallocated_budget_usd": 145,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "spend_usd": 641.41,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.98,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_187"
+        },
+        "spend_usd": 641.41,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 672
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_188"
+        },
+        "spend_usd": 545.16,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 49,
+          "denominator": 749
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_561",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy_opening_line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "delivery_dates",
+          "media_asset",
+          "CTA"
+        ],
+        "finding": "Ad 166 (Arm B) achieved a lower cost per outcome ($3.98) compared to Ad 67 (Arm A, $6.54). Secondary metric for Ad 166 is pending, but it is the clear winner on primary performance."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_561",
+        "detail": "Request case_561 as of 2026-12-19 with budget $145."
+      }
+    ],
+    "rationale": "Ad 166 outperformed Ad 67 in the A/B test. We have allocated the full $145 budget to Ad 166 in Greater London. Secondary metrics for Ad 166 are pending, but it is the only viable candidate for the remaining budget."
+  }
+}

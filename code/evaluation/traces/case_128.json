@@ -1,0 +1,220 @@
+{
+  "case_id": "case_128",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_128",
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "case_128",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_532",
+    "delivery_533",
+    "delivery_534",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_1119",
+    "outcome-report_1120",
+    "outcome-report_1121",
+    "outcome-report_1122",
+    "outcome-report_1123",
+    "outcome-report_1124",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_133",
+    "scope_134",
+    "secondary-report_584",
+    "secondary-report_585",
+    "secondary-report_621",
+    "secondary-report_622",
+    "secondary-report_624"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_09",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_145",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4354,
+      "output_tokens": 422
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_128",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 637
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_133"
+        },
+        "spend_usd": 814.87,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_134"
+        },
+        "spend_usd": 692.65,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 189.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 868
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Add the opening line 'Check holiday pickup availability for this Apple Watch before you order.' to the existing ad copy of ad_09.",
+        "reason": "Ad_145 (the treatment) outperformed the control (ad_09) in cost per outcome ($5.29 vs $8.95), but its secondary metric is currently pending, preventing immediate funding.",
+        "source_id": "ab-test_128"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_128",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy_opening_line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery_dates",
+          "media_asset",
+          "offer",
+          "CTA",
+          "spend"
+        ],
+        "finding": "Arm B (ad_145) achieved a lower cost per outcome ($5.29) compared to Arm A (ad_09, $8.95). Arm A met the secondary limit (5.49% <= 6.0%), while Arm B's secondary metric is pending.",
+        "decision_rule": "Prioritize ad_145 once secondary metric confirms compliance; continue ad_09 in the interim."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_09",
+          "ad_145"
+        ],
+        "varied": [
+          "ad_copy_opening_line"
+        ],
+        "held_fixed": [
+          "media_asset",
+          "CTA"
+        ],
+        "decision_rule": "Improve primary outcome count while maintaining late_gift_fulfillment_rate <= 6.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_128",
+        "detail": "A/B test comparing ad_09 and ad_145 in Twin Cities."
+      },
+      {
+        "source_id": "secondary-report_621",
+        "detail": "Confirmed secondary metric for ad_09."
+      }
+    ],
+    "rationale": "Ad_09 is the only candidate with a confirmed secondary metric meeting the 6% limit. Ad_145 shows superior primary performance but has a pending secondary report settling on 2026-12-23, which is after the decision deadline. Therefore, we allocate the full $125 to ad_09."
+  }
+}

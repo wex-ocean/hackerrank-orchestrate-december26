@@ -1,0 +1,207 @@
+{
+  "case_id": "case_377",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "case_377",
+    "delivery_2215",
+    "delivery_2216",
+    "delivery_2217",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4654",
+    "outcome-report_4655",
+    "outcome-report_4656",
+    "outcome-report_4657",
+    "outcome-report_4658",
+    "outcome-report_4659",
+    "outcome-report_4660",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1266",
+    "scope_1267",
+    "secondary-report_2245",
+    "secondary-report_2246",
+    "secondary-report_2247",
+    "secondary-report_586",
+    "secondary-report_587"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_17",
+      "media_path": "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_13",
+      "media_path": "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5586,
+      "output_tokens": 591
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_377",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 256,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 780
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 320,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 598
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1267"
+        },
+        "spend_usd": 1666.08,
+        "qualifying_outcomes": 480,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 130,
+          "denominator": 1651
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "CTA",
+        "proposed_change": "Test 'Order Now' vs 'Install Now' to align with the Dunkin' peer engagement style.",
+        "reason": "Peer ad_17 shows high interaction volume; aligning CTA may improve funnel conversion.",
+        "source_id": "delivery_2218"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_13_install_now",
+          "ad_13_order_now"
+        ],
+        "varied": [
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "decision_rule": "Improvement in cost_per_outcome while maintaining seven_day_uninstall_rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_4655",
+        "detail": "Confirmed 320 outcomes for ad_13."
+      },
+      {
+        "source_id": "secondary-report_2245",
+        "detail": "Confirmed 6.52% uninstall rate for ad_13."
+      },
+      {
+        "source_id": "delivery_2218",
+        "detail": "Peer reference for engagement interaction."
+      }
+    ],
+    "rationale": "Ad 13 is the most efficient candidate with a cost per outcome of 4.42 USD, well within the secondary limit. I have allocated the full 130 USD budget to ad 13. The proposed creative test aims to improve engagement by testing a more direct CTA inspired by peer benchmarks."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "case_id": "case_626",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_758",
+    "ad-limit_760",
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "case_626",
+    "delivery_1304",
+    "delivery_1305",
+    "delivery_1306",
+    "outcome-report_2744",
+    "outcome-report_2746",
+    "outcome-report_2747",
+    "outcome-report_2748",
+    "outcome-report_2749",
+    "outcome-report_2750",
+    "scope_649",
+    "scope_650",
+    "secondary-report_1373",
+    "secondary-report_1374",
+    "secondary-report_1375"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": false,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3793,
+      "output_tokens": 632
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_626",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "net_value",
+          "value": 141.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 800
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "net_value",
+          "value": 185.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 664
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_650"
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 768
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_758",
+        "detail": "Provides finance terms for ad_81 with $11.60 contribution per order."
+      },
+      {
+        "source_id": "ad-limit_760",
+        "detail": "Provides finance terms for ad_82 with $6.75 contribution per order."
+      },
+      {
+        "source_id": "secondary-report_1373",
+        "detail": "Confirms substitution rate 8.0% for ad_81."
+      },
+      {
+        "source_id": "secondary-report_1374",
+        "detail": "Confirms substitution rate 7.23% for ad_82."
+      }
+    ],
+    "rationale": "For ad_81, projected outcomes are 26 (160 * 0.162822 = 26.05, rounded down). Net value is (26 * ($11.60 - $1.25)) - $160 = $109.10. For ad_82, projected outcomes are 34 (160 * 0.217096 = 34.73, rounded down). Net value is (34 * ($6.75 - $1.25)) - $160 = $27.00. Both meet the substitution limit of 10%. Ad_81 is selected as it yields the higher net value of $109.10 compared to $27.00 for ad_82."
+  }
+}

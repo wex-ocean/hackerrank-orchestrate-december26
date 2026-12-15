@@ -1,0 +1,160 @@
+{
+  "case_id": "case_143",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_498",
+    "ad-limit_499",
+    "ad-limit_500",
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "case_143",
+    "delivery_2381",
+    "delivery_2382",
+    "outcome-report_4997",
+    "outcome-report_4998",
+    "outcome-report_4999",
+    "outcome-report_5000",
+    "scope_1385",
+    "scope_1386",
+    "secondary-report_2392",
+    "secondary-report_2393"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_113",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_114",
+      "media_path": "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3579,
+      "output_tokens": 242
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_143",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "allocation_usd": 82
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "allocation_usd": 63
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_1385"
+        },
+        "spend_usd": 516.95,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 34,
+          "denominator": 442
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_1386"
+        },
+        "spend_usd": 516.95,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 470
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "workflow_check_placement",
+        "proposed_change": "Move the starter workflow verification check to the 00:02 mark, immediately following the initial problem statement, to ensure users verify the workflow before attempting to publish."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_113_original",
+          "ad_113_workflow_at_00:02"
+        ],
+        "varied": [
+          "workflow_check_timestamp"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "media_path"
+        ],
+        "decision_rule": "Improve cost per verified first published project while maintaining a post-publish verification failure rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_143",
+        "detail": "Request case_143 as of 2026-02-04 with budget $145."
+      }
+    ],
+    "rationale": "The current budget of $145 is fully allocated to the existing ad limits ($82 for ad 113, $63 for ad 114). A creative test is proposed to determine the optimal placement of the workflow check to improve conversion efficiency. Evidence is based on ad-limit_498 and ad-limit_499."
+  }
+}

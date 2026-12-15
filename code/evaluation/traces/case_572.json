@@ -1,0 +1,142 @@
+{
+  "case_id": "case_572",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_572",
+    "delivery_2315",
+    "delivery_2316",
+    "delivery_2317",
+    "outcome-report_4862",
+    "outcome-report_4863",
+    "outcome-report_4864",
+    "outcome-report_4865",
+    "outcome-report_4866",
+    "outcome-report_4867",
+    "scope_1337",
+    "scope_1338",
+    "secondary-report_2332",
+    "secondary-report_2333",
+    "secondary-report_2334"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3884,
+      "output_tokens": 384
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_572",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "spend_usd": 457.8,
+        "qualifying_outcomes": 54,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 306
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1337"
+        },
+        "spend_usd": 457.8,
+        "qualifying_outcomes": 54,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 378
+        }
+      },
+      {
+        "ad_variant_id": "ad_134",
+        "scope": {
+          "scope_id": "scope_1338"
+        },
+        "spend_usd": 557.58,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 852
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "secondary-report_2333",
+        "detail": "Ad 132 has a lower failure rate of 6.35% compared to 7.84% for ad 131."
+      }
+    ],
+    "rationale": "Ad 132 is selected for the Texas scope because it demonstrates a superior secondary metric (6.35% failure rate) compared to ad 131 (7.84%). Both ads meet the 10% limit, but ad 132 is more efficient for the sandbox publish objective."
+  }
+}

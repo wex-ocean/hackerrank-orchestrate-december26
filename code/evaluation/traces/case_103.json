@@ -1,0 +1,145 @@
+{
+  "case_id": "case_103",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_644",
+    "ad-limit_647",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "case_103",
+    "delivery_2008",
+    "delivery_2009",
+    "delivery_2010",
+    "outcome-report_4218",
+    "outcome-report_4219",
+    "outcome-report_4220",
+    "outcome-report_4221",
+    "outcome-report_4222",
+    "outcome-report_4223",
+    "scope_1115",
+    "scope_1116",
+    "secondary-report_2071",
+    "secondary-report_2072",
+    "secondary-report_2073"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4531,
+      "output_tokens": 197
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_103",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "allocation_usd": 108
+      }
+    ],
+    "unallocated_budget_usd": 22,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 62
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "spend_usd": 315.6,
+        "qualifying_outcomes": 24,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 106
+        }
+      },
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_1116"
+        },
+        "spend_usd": 340.74,
+        "qualifying_outcomes": 42,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 17,
+          "denominator": 98
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_103",
+        "detail": "Request case_103 as of 2026-01-15 with budget $130."
+      }
+    ],
+    "rationale": "Ad_55 is selected for the Northeast Ramp follow-up as it aligns with the required 'Request a demo' CTA and meets the 20% no-show limit (16.98%). Ad_54 is excluded as its CTA 'Learn More' does not meet the reserved destination requirement. The allocation is capped at the $108.00 limit defined in ad-limit_644."
+  }
+}

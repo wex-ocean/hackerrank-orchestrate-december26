@@ -1,0 +1,164 @@
+{
+  "case_id": "case_401",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_570",
+    "ad-limit_571",
+    "ad-limit_572",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "case_401",
+    "delivery_2428",
+    "delivery_2429",
+    "outcome-report_5091",
+    "outcome-report_5092",
+    "outcome-report_5093",
+    "outcome-report_5094",
+    "scope_1423",
+    "scope_1424",
+    "secondary-report_2439",
+    "secondary-report_2440"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_46",
+      "media_path": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_47",
+      "media_path": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3177,
+      "output_tokens": 463
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_401",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1423"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1424"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1423"
+        },
+        "spend_usd": 434.04,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 3.03,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 132
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1424"
+        },
+        "spend_usd": 434.04,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 380
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "element": "Visual",
+        "proposed_change": "Include a human element in the server room shot to explicitly show the target audience (infrastructure architects) interacting with the equipment.",
+        "reason": "The question asks if the sizing guide should show its audience more explicitly."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_47_current",
+          "ad_47_human_element"
+        ],
+        "varied": [
+          "visual_content"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "CTA",
+          "audience"
+        ],
+        "decision_rule": "Improve cost per outcome while maintaining failed guide delivery rate <= 8%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_570",
+        "detail": "Spend clearance for ad_46 is 70 USD."
+      },
+      {
+        "source_id": "ad-limit_571",
+        "detail": "Spend clearance for ad_47 is 50 USD."
+      }
+    ],
+    "rationale": "The total budget of 120 USD is allocated according to the current spend clearances: 70 USD for ad_46 and 50 USD for ad_47. A new A/B test is proposed to address the question of whether showing the audience more explicitly in the creative improves performance."
+  }
+}

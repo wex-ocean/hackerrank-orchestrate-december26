@@ -1,0 +1,166 @@
+{
+  "case_id": "case_465",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-04",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_586",
+    "ad-limit_587",
+    "ad-limit_588",
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "case_465",
+    "delivery_2438",
+    "delivery_2439",
+    "delivery_2440",
+    "outcome-report_5111",
+    "outcome-report_5112",
+    "outcome-report_5113",
+    "outcome-report_5114",
+    "outcome-report_5115",
+    "outcome-report_5116",
+    "scope_1431",
+    "scope_1432",
+    "secondary-report_2449",
+    "secondary-report_2450",
+    "secondary-report_2451"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_37",
+      "media_path": "media/apple/android-trade-in-1059952120380116.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_38",
+      "media_path": "media/apple/iphone-trade-in-1446205074020714.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4356,
+      "output_tokens": 198
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_465",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1431"
+        },
+        "allocation_usd": 57
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1432"
+        },
+        "allocation_usd": 88
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_154",
+        "scope": {
+          "scope_id": "scope_1431"
+        },
+        "spend_usd": 1336.8,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 13.4,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 117,
+          "denominator": 873
+        }
+      },
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1431"
+        },
+        "spend_usd": 1336.8,
+        "qualifying_outcomes": 190,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 640
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1432"
+        },
+        "spend_usd": 1336.8,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.59,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 1288
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_465",
+        "detail": "Request case_465 as of 2026-11-04 with budget $155."
+      }
+    ],
+    "rationale": "Allocations are capped by signed spend clearance (ad-limit_586 and ad-limit_587). Ad 154 is excluded due to failing the secondary metric limit (13.4% > 8.0%). A proposed comparison is not included as the test is awaiting approval and the current budget is constrained by signed limits."
+  }
+}

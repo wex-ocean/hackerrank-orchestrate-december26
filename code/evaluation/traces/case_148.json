@@ -1,0 +1,117 @@
+{
+  "case_id": "case_148",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-20",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_181",
+    "ad-limit_182",
+    "ad-limit_183",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "case_148",
+    "delivery_1412",
+    "delivery_1413",
+    "outcome-report_2972",
+    "outcome-report_2973",
+    "outcome-report_2974",
+    "outcome-report_2975",
+    "scope_721",
+    "scope_722",
+    "secondary-report_1481",
+    "secondary-report_1482"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 2720,
+      "output_tokens": 199
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_148",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_722"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_721"
+        },
+        "spend_usd": 496.85,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 324
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_722"
+        },
+        "spend_usd": 496.85,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 22,
+          "denominator": 384
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_148",
+        "detail": "Request case_148 as of 2026-08-20 with budget $120."
+      }
+    ],
+    "rationale": "Ad 46 in scope 721 has zero effective capacity due to local restrictions. Ad 47 in scope 722 is eligible and meets the secondary metric limit of 8% with a 5.73% failure rate, justifying the $60 allocation. No additional spend is available for the Northeast scope until the next release on 2026-08-24."
+  }
+}

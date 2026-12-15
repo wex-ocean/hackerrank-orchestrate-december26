@@ -1,0 +1,119 @@
+{
+  "case_id": "case_129",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-18",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_84",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "case_129",
+    "delivery_896",
+    "delivery_897",
+    "outcome-report_1817",
+    "outcome-report_1818",
+    "outcome-report_1819",
+    "outcome-report_1820",
+    "scope_383",
+    "secondary-report_965",
+    "secondary-report_966"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4354,
+      "output_tokens": 421
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_129",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 70,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "spend_usd": 108.27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 7,
+          "denominator": 120
+        }
+      },
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "spend_usd": 108.27,
+        "qualifying_outcomes": 11,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 103
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_84",
+        "detail": "Ad_25 is capped at $70.0."
+      },
+      {
+        "source_id": "outcome-report_1820",
+        "detail": "Ad_24 outcomes are pending."
+      }
+    ],
+    "rationale": "Ad_25 is the only candidate with confirmed outcomes and meets the secondary limit. It is capped at $70.0, which we fully allocate. Ad_24 has pending outcomes and cannot be funded per the requirement for 9 confirmed outcomes."
+  }
+}

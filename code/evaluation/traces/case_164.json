@@ -1,0 +1,150 @@
+{
+  "case_id": "case_164",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "case_164",
+    "delivery_923",
+    "delivery_924",
+    "delivery_925",
+    "outcome-report_1878",
+    "outcome-report_1880",
+    "outcome-report_1881",
+    "outcome-report_1883",
+    "outcome-report_1884",
+    "outcome-report_5212",
+    "scope_400",
+    "scope_401",
+    "secondary-report_992",
+    "secondary-report_993",
+    "secondary-report_994"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4582,
+      "output_tokens": 494
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_164",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 129
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_400"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 17,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 104
+        }
+      },
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_401"
+        },
+        "spend_usd": 111.83,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 93
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_5212",
+        "detail": "Confirmed kit requests for ad_01."
+      },
+      {
+        "source_id": "secondary-report_992",
+        "detail": "Eligibility rejection rate for ad_01 is 9.3%, meeting the 12% limit."
+      }
+    ],
+    "rationale": "Ad_01 is funded with the remaining $120 as it demonstrates a superior cost per outcome ($4.14) compared to ad_05 ($6.58) and maintains a compliant rejection rate of 9.3%. All data is grounded in the latest confirmed reports as of 2026-01-29."
+  }
+}

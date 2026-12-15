@@ -1,0 +1,212 @@
+{
+  "case_id": "case_533",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_606",
+    "ad-limit_607",
+    "ad-limit_608",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_533",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_2451",
+    "delivery_2452",
+    "delivery_2453",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "outcome-report_5137",
+    "outcome-report_5138",
+    "outcome-report_5139",
+    "outcome-report_5140",
+    "outcome-report_5141",
+    "outcome-report_5142",
+    "scope_1442",
+    "scope_1443",
+    "secondary-report_2462",
+    "secondary-report_2463",
+    "secondary-report_2464",
+    "secondary-report_590",
+    "secondary-report_591"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_41",
+      "media_path": "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_42",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4418,
+      "output_tokens": 449
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_533",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1443"
+        },
+        "allocation_usd": 90
+      }
+    ],
+    "unallocated_budget_usd": 10,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 242,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 330,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 15.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 105,
+          "denominator": 700
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1443"
+        },
+        "spend_usd": 1121.01,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 585
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "workflow_presentation",
+        "proposed_change": "Move the product demonstration of the Quick Share UI (currently 00:08–00:10) to the opening 00:00–00:02 segment to show the workflow earlier.",
+        "reference": "00:08–00:10",
+        "reason": "Testing if showing the workflow earlier increases qualified orders as requested.",
+        "source_id": "ad_42"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current_ad_42",
+          "proposed_workflow_edit_ad_42"
+        ],
+        "varied": [
+          "opening_scene_content"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "cta"
+        ],
+        "decision_rule": "Improve cost per retained Fold8 switcher order while maintaining eligible_fold8_return_rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_606",
+        "detail": "Limits ad_41 spend to 60.0 USD."
+      },
+      {
+        "source_id": "ad-limit_607",
+        "detail": "Limits ad_42 spend to 90.0 USD."
+      }
+    ],
+    "rationale": "Allocated 60 USD to ad_41 in California and 90 USD to ad_42 in Texas based on current signed spend clearance. Ad_45 was excluded due to failing the secondary metric limit (15.0% return rate > 10.0% limit). A creative test is proposed to move the workflow demonstration earlier in the video to address the draft creative question."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "case_id": "case_188",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_662",
+    "ad-limit_665",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "case_188",
+    "delivery_2065",
+    "delivery_2066",
+    "delivery_2067",
+    "outcome-report_4339",
+    "outcome-report_4340",
+    "outcome-report_4341",
+    "outcome-report_4342",
+    "outcome-report_4343",
+    "outcome-report_4344",
+    "scope_1156",
+    "scope_1157",
+    "secondary-report_2119",
+    "secondary-report_2120",
+    "secondary-report_2121"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4621,
+      "output_tokens": 470
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_188",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 400
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "spend_usd": 539.52,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 424
+        }
+      },
+      {
+        "ad_variant_id": "ad_153",
+        "scope": {
+          "scope_id": "scope_1157"
+        },
+        "spend_usd": 657.2,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 1112
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "element": "Visual",
+        "proposed_change": "Ensure the new still shows a real hand holding the dark-red case with the camera cutout clearly visible, as per the ad-limit_665 requirement.",
+        "reason": "The current ad_33 meets the secondary return rate limit of 8.0% (<= 10% limit) and is the only eligible ad for the Mumbai scope.",
+        "source_id": "ad-limit_665"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_665",
+        "detail": "Specifies the requirement for a single image showing a hand holding the dark-red case."
+      },
+      {
+        "source_id": "secondary-report_2119",
+        "detail": "Confirmed 8.0% return rate for ad_33."
+      }
+    ],
+    "rationale": "Ad_33 is the only eligible ad for scope_1156 and meets the secondary return rate limit of 8.0%. The full budget of 150.0 USD is allocated to this ad. Design must adhere to the ad-limit_665 constraint for any new still."
+  }
+}

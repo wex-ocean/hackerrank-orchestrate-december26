@@ -1,0 +1,157 @@
+{
+  "case_id": "case_366",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_106",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "case_366",
+    "delivery_1101",
+    "delivery_1102",
+    "delivery_1103",
+    "outcome-report_2288",
+    "outcome-report_2289",
+    "outcome-report_2290",
+    "outcome-report_2291",
+    "outcome-report_2293",
+    "outcome-report_2294",
+    "outcome-report_2295",
+    "scope_517",
+    "scope_518",
+    "secondary-report_1170",
+    "secondary-report_1171",
+    "secondary-report_1172"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_28",
+      "media_path": "media/att/bring-your-phone-still-1448495016928983.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_29",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3548,
+      "output_tokens": 194
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_366",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "spend_usd": 518.6,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 635
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_517"
+        },
+        "spend_usd": 615.8,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.26,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 530
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_518"
+        },
+        "spend_usd": 259.3,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 25.93,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 292
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_366",
+        "detail": "Request case_366 as of 2026-03-11 with budget $145."
+      }
+    ],
+    "rationale": "Ad 29 is the only eligible candidate with confirmed outcomes (10.26 USD cost per outcome). Ad 28 has pending outcomes and cannot be funded. A follow-up creative test for ad 28 is not recommended as the current cohort has not settled (settles 2026-03-16). The allocation is capped at 72 USD per ad-limit_106."
+  }
+}

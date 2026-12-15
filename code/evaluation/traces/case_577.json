@@ -1,0 +1,142 @@
+{
+  "case_id": "case_577",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_577",
+    "delivery_1275",
+    "delivery_1276",
+    "delivery_1277",
+    "outcome-report_2678",
+    "outcome-report_2679",
+    "outcome-report_2680",
+    "outcome-report_2681",
+    "outcome-report_2682",
+    "outcome-report_2683",
+    "scope_630",
+    "scope_631",
+    "secondary-report_1344",
+    "secondary-report_1345",
+    "secondary-report_1346"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3782,
+      "output_tokens": 314
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_577",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_630"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_630"
+        },
+        "spend_usd": 1191.36,
+        "qualifying_outcomes": 228,
+        "primary": {
+          "name": "net_value",
+          "value": 4736.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 9.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 81,
+          "denominator": 900
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_630"
+        },
+        "spend_usd": 1191.36,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "net_value",
+          "value": 3176.64,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 1200
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_631"
+        },
+        "spend_usd": 1489.2,
+        "qualifying_outcomes": 300,
+        "primary": {
+          "name": "net_value",
+          "value": 6310.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 900
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_577",
+        "detail": "Request case_577 as of 2026-12-20 with budget $125."
+      }
+    ],
+    "rationale": "Ad_50 is excluded because its late gift delivery rate of 9.0% exceeds the 8% limit. Ad_51 meets the limit at 6.0% and is the only eligible candidate for the Northeast region. We allocate the full 125.0 USD budget to ad_51."
+  }
+}

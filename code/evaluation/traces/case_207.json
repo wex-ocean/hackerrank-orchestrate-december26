@@ -1,0 +1,163 @@
+{
+  "case_id": "case_207",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_514",
+    "ad-limit_515",
+    "ad-limit_516",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_207",
+    "delivery_2393",
+    "delivery_2394",
+    "outcome-report_5021",
+    "outcome-report_5022",
+    "outcome-report_5023",
+    "outcome-report_5024",
+    "scope_1394",
+    "scope_1395",
+    "secondary-report_2404",
+    "secondary-report_2405"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_131",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_132",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3309,
+      "output_tokens": 445
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_207",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "spend_usd": 733.8,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 360
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "spend_usd": 733.8,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 432
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Reorder the ad copy to present the draft-to-publish workflow steps before the high-level benefit.",
+        "reason": "The draft question asks if reordering the workflow steps improves clarity for new users."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_132",
+          "ad_132_variant"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta",
+          "scope"
+        ],
+        "decision_rule": "Improve cost per verified first sandbox campaign published while maintaining first_sandbox_publish_failure_rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_514",
+        "detail": "Limits ad_131 spend to $70.00."
+      },
+      {
+        "source_id": "ad-limit_515",
+        "detail": "Limits ad_132 spend to $50.00."
+      }
+    ],
+    "rationale": "Allocated $70 to ad_131 and $50 to ad_132, exhausting the $120 budget. Both ads meet secondary metric limits. A creative test is proposed for ad_132 to evaluate the impact of reordering the draft-to-publish workflow steps."
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "case_id": "case_153",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_43",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "case_153",
+    "delivery_783",
+    "delivery_784",
+    "delivery_785",
+    "outcome-report_1565",
+    "outcome-report_1566",
+    "outcome-report_1567",
+    "outcome-report_1568",
+    "outcome-report_1569",
+    "outcome-report_1570",
+    "scope_309",
+    "scope_310",
+    "secondary-report_852",
+    "secondary-report_853",
+    "secondary-report_854"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3082,
+      "output_tokens": 366
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_153",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "allocation_usd": 73
+      }
+    ],
+    "unallocated_budget_usd": 43,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 52
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_309"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 23.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": false,
+          "numerator": 14,
+          "denominator": 60
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_310"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 50
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Add a specific cost-ownership example: 'See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them, like identifying which specific team owns a $500 AI subscription.'",
+        "reason": "Testing a concrete cost-ownership example to improve offer clarity as requested."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_54 (current)",
+          "ad_54 (with concrete cost-ownership example)"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta",
+          "scope"
+        ],
+        "decision_rule": "Improve cost per attended qualified demo while maintaining a qualified_demo_no_show_rate <= 20%.",
+        "estimated_cost_usd": 60,
+        "available_for_test_usd": 43,
+        "fits_budget": false
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_43",
+        "detail": "Limits ad_54 to 80 USD in scope_309."
+      },
+      {
+        "source_id": "secondary-report_854",
+        "detail": "ad_55 in scope_309 failed secondary metric limit (23.33% > 20%)."
+      }
+    ],
+    "rationale": "Allocated 80 USD to ad_54 (Northeast) and 73 USD to ad_55 (West Coast) based on eligibility and performance. ad_55 in Northeast was excluded due to failing the no-show rate limit. The proposed test requires 60 USD, which exceeds the 43 USD remaining budget."
+  }
+}

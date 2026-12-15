@@ -1,0 +1,205 @@
+{
+  "case_id": "case_528",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_528",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "case_528",
+    "delivery_651",
+    "delivery_652",
+    "delivery_653",
+    "outcome-report_1357",
+    "outcome-report_1358",
+    "outcome-report_1359",
+    "outcome-report_1360",
+    "outcome-report_1361",
+    "outcome-report_1362",
+    "scope_211",
+    "scope_212",
+    "secondary-report_745",
+    "secondary-report_746",
+    "secondary-report_747"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_174",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_97",
+      "media_path": "media/puma/app-early-access-1829335934289583.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4595,
+      "output_tokens": 415
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_528",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "spend_usd": 486.92,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 791
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "spend_usd": 486.92,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 665
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_212"
+        },
+        "spend_usd": 413.91,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 791
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_174",
+        "element": "Ad Copy",
+        "proposed_change": "Use the opening line: 'Check the PUMA app for products you can order during the drop.'",
+        "reason": "The A/B test (ab-test_528) confirmed that Ad 174 (Arm B) significantly outperformed the control (Ad 97) with a cost per outcome of $3.31 vs $5.80, while maintaining a secondary uninstall rate of 8.85% (below the 10% limit)."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_528",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "CTA",
+          "spend"
+        ],
+        "finding": "Ad 174 (Arm B) achieved a lower cost per outcome ($3.31) compared to Ad 97 (Arm A, $5.80) while both met the 10% uninstall rate limit.",
+        "decision_rule": "Primary metric improvement and secondary limit compliance."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_174"
+        ],
+        "varied": [
+          "opening line"
+        ],
+        "held_fixed": [
+          "media",
+          "CTA"
+        ],
+        "decision_rule": "Maintain cost per outcome below $3.50 and uninstall rate below 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_528",
+        "detail": "Confirmed superior performance of Ad 174 over Ad 97."
+      },
+      {
+        "source_id": "outcome-report_1360",
+        "detail": "Confirmed 147 outcomes for Ad 174."
+      }
+    ],
+    "rationale": "Ad 174 is the clear winner from the analyzed A/B test, delivering a cost per outcome of $3.31. I have allocated the full $130 budget to this variant in Colorado. The proposed creative edit is already the winning variant, and I have proposed a follow-up to monitor performance."
+  }
+}

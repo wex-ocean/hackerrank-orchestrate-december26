@@ -1,0 +1,192 @@
+{
+  "case_id": "case_415",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_415",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_415",
+    "delivery_611",
+    "delivery_612",
+    "delivery_613",
+    "outcome-report_1277",
+    "outcome-report_1278",
+    "outcome-report_1279",
+    "outcome-report_1280",
+    "outcome-report_1281",
+    "outcome-report_1282",
+    "scope_185",
+    "scope_186",
+    "secondary-report_703",
+    "secondary-report_704",
+    "secondary-report_705"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_166",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_67",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3583,
+      "output_tokens": 438
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_415",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "spend_usd": 584.94,
+        "qualifying_outcomes": 138,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 636
+        }
+      },
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "spend_usd": 584.94,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 576
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_186"
+        },
+        "spend_usd": 497.22,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 642
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_166",
+        "element": "ad_copy",
+        "proposed_change": "Keep the current opening line “Check participating retailers for the featured multipack before the holidays.” as it outperformed the control.",
+        "reason": "The treatment ad_166 achieved a lower cost per outcome (4.24 USD) compared to the control ad_67 (6.96 USD) while maintaining secondary metric compliance."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_415",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery_dates",
+          "media_asset",
+          "offer",
+          "CTA"
+        ],
+        "finding": "Treatment ad_166 (4.24 USD/outcome) outperformed control ad_67 (6.96 USD/outcome). Both met the 8% cancellation rate limit.",
+        "decision_rule": "Fund the winning treatment ad_166."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1280",
+        "detail": "Confirmed 138 outcomes for ad_166."
+      },
+      {
+        "source_id": "secondary-report_704",
+        "detail": "Confirmed 6.6% cancellation rate for ad_166."
+      },
+      {
+        "source_id": "ab-test_415",
+        "detail": "A/B test results comparing ad_166 and ad_67."
+      }
+    ],
+    "rationale": "Ad_166 is the clear winner with a cost per outcome of 4.24 USD versus 6.96 USD for the control. The team can apply the winning creative edit immediately as it is already live and performing well within the 8% cancellation limit. The full 145 USD budget is allocated to ad_166 in Greater London."
+  }
+}

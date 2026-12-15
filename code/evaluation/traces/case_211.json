@@ -1,0 +1,234 @@
+{
+  "case_id": "case_211",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "case_211",
+    "delivery_1490",
+    "delivery_1491",
+    "delivery_1492",
+    "delivery_1493",
+    "delivery_1494",
+    "delivery_1495",
+    "outcome-report_3134",
+    "outcome-report_3135",
+    "outcome-report_3136",
+    "outcome-report_3137",
+    "outcome-report_3138",
+    "outcome-report_3139",
+    "outcome-report_3140",
+    "outcome-report_3141",
+    "outcome-report_3142",
+    "outcome-report_3143",
+    "outcome-report_3144",
+    "outcome-report_3145",
+    "scope_769",
+    "scope_770",
+    "scope_771",
+    "secondary-report_1559",
+    "secondary-report_1560",
+    "secondary-report_1561",
+    "secondary-report_1562",
+    "secondary-report_1563",
+    "secondary-report_1564"
+  ],
+  "candidate_count": 6,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4775,
+      "output_tokens": 334
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_211",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_769"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 308,
+        "primary": {
+          "name": "net_value",
+          "value": 6437.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 3.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 728
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_769"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "net_value",
+          "value": 3525.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 714
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "net_value",
+          "value": 3161.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 6.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 120,
+          "denominator": 1992
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_770"
+        },
+        "spend_usd": 1570.38,
+        "qualifying_outcomes": 364,
+        "primary": {
+          "name": "net_value",
+          "value": 7893.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 924
+        }
+      },
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_771"
+        },
+        "spend_usd": 4187.54,
+        "qualifying_outcomes": 350,
+        "primary": {
+          "name": "net_value",
+          "value": 4912.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.62,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 910
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_771"
+        },
+        "spend_usd": 2966.18,
+        "qualifying_outcomes": 476,
+        "primary": {
+          "name": "net_value",
+          "value": 9409.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 602
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_3141",
+        "detail": "Confirmed 364 retained eligible playset orders for ad_51 in scope_770."
+      },
+      {
+        "source_id": "secondary-report_1562",
+        "detail": "Late gift delivery rate of 4.55% meets the 8% limit for ad_51 in scope_770."
+      }
+    ],
+    "rationale": "Ad_51 in scope_770 is the most efficient choice, delivering a net value per dollar of 5.0266 compared to 2.0133 for ad_50. All other scopes are ineligible. The full budget of 125.0 USD is allocated to ad_51."
+  }
+}

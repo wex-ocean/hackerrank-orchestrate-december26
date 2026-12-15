@@ -1,0 +1,167 @@
+{
+  "case_id": "case_595",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_595",
+    "delivery_2339",
+    "delivery_2340",
+    "delivery_2341",
+    "outcome-report_4911",
+    "outcome-report_4912",
+    "outcome-report_4913",
+    "outcome-report_4914",
+    "outcome-report_4915",
+    "outcome-report_4916",
+    "scope_1355",
+    "scope_1356",
+    "scope_1357",
+    "secondary-report_2353",
+    "secondary-report_2354",
+    "secondary-report_2355"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4498,
+      "output_tokens": 278
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_595",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1355"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 156
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1356"
+        },
+        "spend_usd": 249.36,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 150
+        }
+      },
+      {
+        "ad_variant_id": "ad_73",
+        "scope": {
+          "scope_id": "scope_1357"
+        },
+        "spend_usd": 288.9,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.38,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 378
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "Ad Copy",
+        "proposed_change": "Start ad copy with 'Panchvati, Nashik Parlour' to reduce location confusion."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Original Copy",
+          "Location-First Copy"
+        ],
+        "varied": [
+          "Headline/Opening"
+        ],
+        "held_fixed": [
+          "Media",
+          "CTA"
+        ],
+        "decision_rule": "Improve cost per purchase while maintaining invalid campaign code rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_595",
+        "detail": "Request case_595 as of 2026-05-21 with budget $150."
+      }
+    ],
+    "rationale": "Ad 71 is funded for the Nashik scope as it meets all eligibility and performance criteria. A creative edit is proposed to lead with the specific parlour name to address potential location errors, and a corresponding A/B test is proposed to validate this change."
+  }
+}

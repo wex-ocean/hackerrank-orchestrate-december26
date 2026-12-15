@@ -1,0 +1,181 @@
+{
+  "case_id": "case_486",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_486",
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "case_486",
+    "delivery_608",
+    "delivery_609",
+    "delivery_610",
+    "outcome-report_1271",
+    "outcome-report_1272",
+    "outcome-report_1273",
+    "outcome-report_1274",
+    "outcome-report_1275",
+    "outcome-report_1276",
+    "scope_183",
+    "scope_184",
+    "secondary-report_700",
+    "secondary-report_701",
+    "secondary-report_702"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_165",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_63",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3522,
+      "output_tokens": 367
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_486",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "spend_usd": 614.18,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 552
+        }
+      },
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "spend_usd": 614.18,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 410
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_184"
+        },
+        "spend_usd": 522.06,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 609
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Use the opening line 'Eligible adults can open the fantasy app to see the Battle Royale format.' and the 'Learn More' CTA across all eligible scopes.",
+        "reason": "The A/B test (ab-test_486) confirmed that this creative edit significantly improved performance, reducing cost per outcome from 6.75 USD to 3.25 USD."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_486",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy_opening_line",
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media_asset"
+        ],
+        "finding": "Arm B (ad_165) achieved a cost per outcome of 3.25 USD compared to 6.75 USD for Arm A (ad_63), with both meeting the secondary limit."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_486",
+        "detail": "Confirmed performance improvement from the creative edit in ad_165."
+      }
+    ],
+    "rationale": "The A/B test confirms that ad_165 is significantly more efficient than ad_63. We allocate the full 140 USD budget to ad_165 and recommend scaling this creative edit to other eligible scopes."
+  }
+}

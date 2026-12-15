@@ -1,0 +1,210 @@
+{
+  "case_id": "case_409",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_409",
+    "ad-limit_897",
+    "ad-limit_898",
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "case_409",
+    "delivery_2238",
+    "delivery_2239",
+    "delivery_2240",
+    "outcome-report_4702",
+    "outcome-report_4704",
+    "outcome-report_4706",
+    "outcome-report_4707",
+    "outcome-report_5260",
+    "outcome-report_5261",
+    "scope_1281",
+    "scope_1282",
+    "secondary-report_2266",
+    "secondary-report_2267",
+    "secondary-report_2268"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_212",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_213",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5005,
+      "output_tokens": 570
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_409",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 357
+        }
+      },
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 49,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 476
+        }
+      },
+      {
+        "ad_variant_id": "ad_02",
+        "scope": {
+          "scope_id": "scope_1282"
+        },
+        "spend_usd": 301.59,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.1,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 297
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Add 'Anchoring furniture keeps homes safer' to the opening of the ad copy.",
+        "reason": "The current comparison shows ad_213 (with the safety headline) significantly outperforms ad_212 in cost per outcome (14.07 USD vs 19.15 USD) while maintaining a lower rejection rate (8.82% vs 9.8%).",
+        "source_id": "ab-test_409"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_409",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery_dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "Ad_213 (with safety headline) achieved a cost per outcome of 14.07 USD compared to 19.15 USD for ad_212, with both meeting the 12% rejection rate limit.",
+        "decision_rule": "Primary metric improvement and secondary limit compliance."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_213_control",
+          "ad_213_new_visual"
+        ],
+        "varied": [
+          "media_asset"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "audience",
+          "placement"
+        ],
+        "decision_rule": "Improve cost per outcome below 14.07 USD while keeping rejection rate <= 12%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_409",
+        "detail": "Comparison of ad_213 and ad_212 performance."
+      },
+      {
+        "source_id": "outcome-report_5260",
+        "detail": "Confirmed outcomes for ad_213."
+      }
+    ],
+    "rationale": "Ad_213 is the clear winner with a cost per outcome of 14.07 USD and a rejection rate of 8.82%, both meeting campaign requirements. I have allocated the full 120 USD budget to ad_213. A follow-up test is proposed to iterate on the visual asset while keeping the successful copy fixed."
+  }
+}

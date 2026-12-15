@@ -1,0 +1,239 @@
+{
+  "case_id": "case_536",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-23",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_536",
+    "ad-limit_849",
+    "ad-limit_850",
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "case_536",
+    "delivery_2057",
+    "delivery_2159",
+    "delivery_2309",
+    "delivery_2310",
+    "delivery_2311",
+    "delivery_742",
+    "delivery_743",
+    "delivery_744",
+    "delivery_745",
+    "outcome-report_1085",
+    "outcome-report_1086",
+    "outcome-report_1087",
+    "outcome-report_1088",
+    "outcome-report_1089",
+    "outcome-report_1090",
+    "outcome-report_1091",
+    "outcome-report_1092",
+    "outcome-report_4322",
+    "outcome-report_4323",
+    "outcome-report_4535",
+    "outcome-report_4536",
+    "outcome-report_4850",
+    "outcome-report_4852",
+    "outcome-report_4854",
+    "outcome-report_4855",
+    "outcome-report_5244",
+    "outcome-report_5245",
+    "scope_1333",
+    "scope_1334",
+    "secondary-report_2326",
+    "secondary-report_2327",
+    "secondary-report_2328",
+    "secondary-report_604",
+    "secondary-report_605",
+    "secondary-report_606",
+    "secondary-report_607",
+    "video-segment_585",
+    "video-segment_586",
+    "video-segment_587",
+    "video-segment_588",
+    "video-segment_589",
+    "video-segment_590"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_204",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_205",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4417,
+      "output_tokens": 448
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_536",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_204",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 34,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 275
+        }
+      },
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1333"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 46,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 220
+        }
+      },
+      {
+        "ad_variant_id": "ad_178",
+        "scope": {
+          "scope_id": "scope_1334"
+        },
+        "spend_usd": 342.36,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 380
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "element": "cta_button",
+        "proposed_change": "Change CTA from 'Sign Up' to 'Learn More' to match the higher-performing segment's CTA style.",
+        "reason": "The current ad_205 outperforms ad_204, and testing CTA consistency may further improve conversion."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_536",
+        "arms": [
+          "ad_204",
+          "ad_205"
+        ],
+        "varied": [
+          "presentation",
+          "cta"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "finding": "Ad_205 (7.87 USD CPA) outperformed ad_204 (10.65 USD CPA). Ad_205 segment 00:22.5–00:24.4 had 0.5 CTA clicks per 100 starts."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_205_current",
+          "ad_205_cta_edit"
+        ],
+        "varied": [
+          "cta"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "decision_rule": "Improve cost per completed test checkout while maintaining live_mode_misrouting_rate <= 2.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "video-segment_586",
+        "detail": "Highest performing segment for ad_204."
+      },
+      {
+        "source_id": "video-segment_589",
+        "detail": "Highest performing segment for ad_205."
+      }
+    ],
+    "rationale": "Allocated 140 USD to ad_205, which demonstrated superior performance (7.87 USD CPA) compared to ad_204 (10.65 USD CPA). A follow-up A/B test is proposed to isolate the CTA effect on the winning creative."
+  }
+}

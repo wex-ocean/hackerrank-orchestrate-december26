@@ -1,0 +1,119 @@
+{
+  "case_id": "case_567",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-05",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_443",
+    "ad-limit_444",
+    "ad-limit_445",
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "case_567",
+    "delivery_1873",
+    "delivery_1874",
+    "outcome-report_3937",
+    "outcome-report_3938",
+    "outcome-report_3939",
+    "outcome-report_3940",
+    "scope_1025",
+    "scope_1026",
+    "secondary-report_1942",
+    "secondary-report_1943"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 2992,
+      "output_tokens": 231
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_567",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1025"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_1025"
+        },
+        "spend_usd": 1049.22,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 36,
+          "denominator": 783
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_1026"
+        },
+        "spend_usd": 1049.22,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 855
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_567",
+        "detail": "Request case_567 as of 2026-11-05 with budget $155."
+      }
+    ],
+    "rationale": "Ad 37 is the only eligible candidate for the California scope with an approved ad limit of 155 USD. It maintains a compliant invalid estimate rate of 4.6%, well below the 8% limit."
+  }
+}

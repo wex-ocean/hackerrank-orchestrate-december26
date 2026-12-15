@@ -1,0 +1,194 @@
+{
+  "case_id": "case_639",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_639",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_639",
+    "delivery_2472",
+    "delivery_2473",
+    "delivery_2474",
+    "delivery_2475",
+    "outcome-report_5179",
+    "outcome-report_5180",
+    "outcome-report_5181",
+    "outcome-report_5182",
+    "outcome-report_5183",
+    "outcome-report_5184",
+    "outcome-report_5185",
+    "outcome-report_5186",
+    "scope_1455",
+    "scope_1456",
+    "scope_1457",
+    "secondary-report_2483",
+    "secondary-report_2484",
+    "secondary-report_2485",
+    "secondary-report_2486"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_188",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_71",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 6608,
+      "output_tokens": 556
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_639",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 9,
+          "denominator": 107
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 10,
+          "denominator": 109
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1456"
+        },
+        "spend_usd": 98.27,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 11,
+          "denominator": 124
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "element": "ad_copy",
+        "proposed_change": "Maintain Marathi copy as it significantly outperformed English copy in the Nashik test.",
+        "reason": "The Marathi treatment (ad_188) achieved a cost per outcome of 4.28 USD compared to 7.23 USD for the English control (ad_71)."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_639",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy_language"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery_dates",
+          "media_asset",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "finding": "The Marathi treatment (ad_188) yielded 27 outcomes at 4.28 USD/outcome, while the English control (ad_71) yielded 16 outcomes at 7.23 USD/outcome. Both met the secondary limit of <=10% invalid campaign code rate."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_639",
+        "detail": "Confirms Marathi copy performance superiority."
+      },
+      {
+        "source_id": "secondary-report_2484",
+        "detail": "Confirms secondary metric compliance for ad_188."
+      }
+    ],
+    "rationale": "The Marathi ad (ad_188) is the clear winner, reducing cost per outcome from 7.23 USD to 4.28 USD. The storefront image is locked for production, so no changes are permitted to the visual asset. The full budget of 150 USD is allocated to ad_188."
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "case_id": "case_122",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_67",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "case_122",
+    "delivery_740",
+    "delivery_741",
+    "delivery_807",
+    "delivery_808",
+    "delivery_809",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_1613",
+    "outcome-report_1614",
+    "outcome-report_1615",
+    "outcome-report_1616",
+    "outcome-report_1617",
+    "outcome-report_1618",
+    "scope_325",
+    "scope_326",
+    "secondary-report_602",
+    "secondary-report_603",
+    "secondary-report_876",
+    "secondary-report_877",
+    "secondary-report_878"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4327,
+      "output_tokens": 586
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_122",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "allocation_usd": 68
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_326"
+        },
+        "allocation_usd": 71
+      }
+    ],
+    "unallocated_budget_usd": 37,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 28,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 56
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_325"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 48
+        }
+      },
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_326"
+        },
+        "spend_usd": 106.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 45
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "Product Crop",
+        "proposed_change": "Increase the product crop size of the tiramisu drink in the polaroid frame to emphasize the creamy cap and cocoa dusting.",
+        "reason": "Testing whether a larger product crop improves order placement for the next pickup flight."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current product crop",
+          "Larger product crop"
+        ],
+        "varied": [
+          "Product crop size"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement",
+          "Offer",
+          "Copy"
+        ],
+        "decision_rule": "Improvement in cost per fulfilled featured-drink order while maintaining a paid_pickup_cancellation_rate <= 8.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1613",
+        "detail": "Confirmed 21 outcomes for ad_102 in Los Angeles."
+      },
+      {
+        "source_id": "secondary-report_876",
+        "detail": "Confirmed 4.17% cancellation rate for ad_102, meeting the 8% limit."
+      },
+      {
+        "source_id": "outcome-report_1615",
+        "detail": "Confirmed 15 outcomes for ad_101 in Orange County."
+      },
+      {
+        "source_id": "secondary-report_877",
+        "detail": "Confirmed 6.67% cancellation rate for ad_101, meeting the 8% limit."
+      },
+      {
+        "source_id": "ad-limit_67",
+        "detail": "Effective cap of 68.0 USD for ad_102."
+      }
+    ],
+    "rationale": "Allocated budget to rollout placements in Los Angeles and Orange County based on confirmed performance and eligibility. Ad_101 in Los Angeles was excluded due to failing the secondary metric limit (10.71% > 8.0%). The remaining 37 USD is reserved for the proposed product crop test."
+  }
+}

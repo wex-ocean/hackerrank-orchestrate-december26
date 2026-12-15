@@ -1,0 +1,197 @@
+{
+  "case_id": "case_205",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_510",
+    "ad-limit_511",
+    "ad-limit_512",
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "case_205",
+    "delivery_2390",
+    "delivery_2391",
+    "delivery_2392",
+    "outcome-report_5015",
+    "outcome-report_5016",
+    "outcome-report_5017",
+    "outcome-report_5018",
+    "outcome-report_5019",
+    "outcome-report_5020",
+    "scope_1392",
+    "scope_1393",
+    "secondary-report_2401",
+    "secondary-report_2402",
+    "secondary-report_2403"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_63",
+      "media_path": "media/draftkings/battle-royale-app-1697032385453118.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_64",
+      "media_path": "media/draftkings/football-season-app-1321092556798997.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3309,
+      "output_tokens": 445
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_205",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1392"
+        },
+        "allocation_usd": 85
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1393"
+        },
+        "allocation_usd": 55
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_1392"
+        },
+        "spend_usd": 860.97,
+        "qualifying_outcomes": 363,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 9.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": false,
+          "numerator": 45,
+          "denominator": 470
+        }
+      },
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1392"
+        },
+        "spend_usd": 860.97,
+        "qualifying_outcomes": 275,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 642
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1393"
+        },
+        "spend_usd": 860.97,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 565
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Explain the first session more plainly by detailing the step-by-step process of exploring the Battle Royale format upon app open.",
+        "reason": "The current ad copy is abstract; a clearer explanation of the first session is hypothesized to improve verified opens."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_63",
+          "ad_63_variant"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta",
+          "scope"
+        ],
+        "decision_rule": "Improve cost per eligible first app open while maintaining install_eligibility_rejection_rate <= 5.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_510",
+        "detail": "Limits ad_63 spend to $85.00."
+      },
+      {
+        "source_id": "ad-limit_511",
+        "detail": "Limits ad_64 spend to $80.00."
+      },
+      {
+        "source_id": "secondary-report_2403",
+        "detail": "ad_164 failed secondary metric limit (9.57% > 5.0%)."
+      }
+    ],
+    "rationale": "Allocated $85 to ad_63 and $55 to ad_64 based on current spend clearance and eligibility. ad_164 is excluded due to failing the secondary metric limit (9.57%). The proposed creative comparison addresses the draft question and should be tested to determine if clearer copy improves conversion efficiency."
+  }
+}

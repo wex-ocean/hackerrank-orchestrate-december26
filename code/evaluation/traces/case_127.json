@@ -1,0 +1,209 @@
+{
+  "case_id": "case_127",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_127",
+    "ad-limit_795",
+    "ad-limit_796",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "case_127",
+    "delivery_2018",
+    "delivery_2019",
+    "delivery_2020",
+    "outcome-report_4239",
+    "outcome-report_4241",
+    "outcome-report_4243",
+    "outcome-report_4244",
+    "outcome-report_5226",
+    "outcome-report_5227",
+    "scope_1122",
+    "scope_1123",
+    "secondary-report_2080",
+    "secondary-report_2081",
+    "secondary-report_2082",
+    "video-segment_531",
+    "video-segment_532",
+    "video-segment_533",
+    "video-segment_534",
+    "video-segment_535",
+    "video-segment_536"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_196",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_197",
+      "media_path": "media/att/bring-your-phone-video-1001434886017838.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4326,
+      "output_tokens": 586
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_127",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_196",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 31.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 25,
+          "denominator": 340
+        }
+      },
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "spend_usd": 599.76,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 23.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 372
+        }
+      },
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_1123"
+        },
+        "spend_usd": 633.06,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 574
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_197",
+        "element": "CTA",
+        "proposed_change": "Test 'Shop Now' vs 'Learn More' in a controlled A/B test.",
+        "reason": "Ad_197 performed better with 'Shop Now'."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_127",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "CTA"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement"
+        ],
+        "finding": "Ad_197 (Arm 02) with 'Shop Now' outperformed Ad_196 (Arm 01) with 'Learn More' (23.07 USD vs 31.57 USD cost per outcome)."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current ad_197",
+          "New CTA variant"
+        ],
+        "varied": [
+          "CTA"
+        ],
+        "held_fixed": [
+          "Audience",
+          "Placement"
+        ],
+        "decision_rule": "Improvement in cost per outcome while maintaining a number_transfer_failure_rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_127",
+        "detail": "Ad_197 is the winning variant."
+      },
+      {
+        "source_id": "outcome-report_5227",
+        "detail": "Confirmed 26 outcomes for ad_197."
+      }
+    ],
+    "rationale": "Ad_197 is the winning variant from the analyzed test and is funded for the full 145 USD budget. A follow-up test is proposed to further optimize the CTA."
+  }
+}

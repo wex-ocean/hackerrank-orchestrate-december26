@@ -1,0 +1,144 @@
+{
+  "case_id": "case_191",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-15",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_201",
+    "ad-limit_202",
+    "ad-limit_203",
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "case_191",
+    "delivery_1472",
+    "delivery_1473",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_3096",
+    "outcome-report_3097",
+    "outcome-report_3098",
+    "outcome-report_3099",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "scope_756",
+    "scope_757",
+    "secondary-report_1541",
+    "secondary-report_1542",
+    "secondary-report_608",
+    "secondary-report_610"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4620,
+      "output_tokens": 469
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_191",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_757"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 75,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_756"
+        },
+        "spend_usd": 971.3,
+        "qualifying_outcomes": 231,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 64,
+          "denominator": 864
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_757"
+        },
+        "spend_usd": 971.3,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 21,
+          "denominator": 441
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_201",
+        "detail": "Ad_117 has 0.0 USD remaining capacity."
+      },
+      {
+        "source_id": "ad-limit_203",
+        "detail": "Ad_118 has 75.0 USD approved capacity."
+      }
+    ],
+    "rationale": "Ad_117 is ineligible for further spend due to a 0.0 USD cap. Ad_118 is eligible with a 75.0 USD cap, which is fully allocated. The remaining 75.0 USD of the 150.0 USD budget is unallocated as no other eligible capacity exists."
+  }
+}

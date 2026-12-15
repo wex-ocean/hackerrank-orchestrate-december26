@@ -1,0 +1,185 @@
+{
+  "case_id": "case_233",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_31",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "case_233",
+    "delivery_771",
+    "delivery_772",
+    "delivery_773",
+    "outcome-report_1541",
+    "outcome-report_1542",
+    "outcome-report_1543",
+    "outcome-report_1544",
+    "outcome-report_1545",
+    "outcome-report_1546",
+    "scope_301",
+    "scope_302",
+    "secondary-report_840",
+    "secondary-report_841",
+    "secondary-report_842"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4001,
+      "output_tokens": 563
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_233",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "allocation_usd": 96
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_302"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 44,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 53
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 8,
+          "denominator": 61
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_302"
+        },
+        "spend_usd": 93.0,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 4,
+          "denominator": 51
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "element": "offer_clarity",
+        "proposed_change": "Simplify the 'four-line' requirement messaging to highlight the benefit for smaller households.",
+        "reason": "Interest from households with fewer than four lines suggests a need for clearer eligibility communication.",
+        "source_id": "ad_29"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current_ad_29",
+          "simplified_ad_29"
+        ],
+        "varied": [
+          "messaging"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement"
+        ],
+        "estimated_cost_usd": 44,
+        "available_for_test_usd": 44,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1541",
+        "detail": "Confirmed 26 outcomes for ad_28."
+      },
+      {
+        "source_id": "secondary-report_840",
+        "detail": "Transfer failure rate 7.55% meets limit."
+      }
+    ],
+    "rationale": "Ad_28 is funded to its $96 cap in Dallas–Fort Worth, and ad_29 is funded to its $75 cap in Houston. Ad_29 in Dallas–Fort Worth is excluded due to a 13.11% transfer failure rate, exceeding the 10% limit. The remaining $44 is reserved for a creative test on ad_29 to address interest from smaller households."
+  }
+}

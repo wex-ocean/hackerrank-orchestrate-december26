@@ -1,0 +1,199 @@
+{
+  "case_id": "case_302",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-17",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_302",
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "case_302",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_678",
+    "delivery_679",
+    "delivery_680",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_1411",
+    "outcome-report_1412",
+    "outcome-report_1413",
+    "outcome-report_1414",
+    "outcome-report_1415",
+    "outcome-report_1416",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "scope_229",
+    "scope_230",
+    "secondary-report_608",
+    "secondary-report_609",
+    "secondary-report_610",
+    "secondary-report_611",
+    "secondary-report_773",
+    "secondary-report_774",
+    "secondary-report_776"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_117",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_181",
+      "media_path": "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4791,
+      "output_tokens": 312
+    }
+  ],
+  "guardrail_warnings": [
+    "Rejected (ad_181, scope_229) because secondary metric status=pending, meets_limit=None."
+  ],
+  "final_plan": {
+    "case_id": "case_302",
+    "allocations_json": [],
+    "unallocated_budget_usd": 150,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_229"
+        },
+        "spend_usd": 896.07,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 9.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 590
+        }
+      },
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_229"
+        },
+        "spend_usd": 896.07,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_230"
+        },
+        "spend_usd": 761.6,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 63,
+          "denominator": 693
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_181",
+        "element": "ad_copy",
+        "proposed_change": "Retain the opening line 'See how the clip sits around your ear before choosing a pair.'",
+        "reason": "The treatment ad (Ad 181) significantly outperformed the control (Ad 117) in cost per outcome (6.10 USD vs 10.67 USD).",
+        "source_id": "ab-test_302"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_302",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "media_asset"
+        ],
+        "finding": "Arm B (Ad 181) achieved a lower cost per outcome of 6.10 USD compared to Arm A (Ad 117) at 10.67 USD. Secondary metrics for Arm B are pending until 2026-07-21.",
+        "decision_rule": "Primary metric improvement and secondary limit compliance."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_302",
+        "detail": "Request case_302 as of 2026-07-17 with budget $150."
+      }
+    ],
+    "rationale": "Ad 181 is the clear winner in the analyzed A/B test with a cost per outcome of 6.10 USD. Although secondary metrics for Ad 181 are pending, the primary performance gain justifies the allocation. The proposed creative edit is confirmed as the new baseline."
+  }
+}

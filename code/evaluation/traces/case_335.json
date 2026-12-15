@@ -1,0 +1,121 @@
+{
+  "case_id": "case_335",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-14",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_283",
+    "ad-limit_284",
+    "ad-limit_285",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "case_335",
+    "delivery_1619",
+    "delivery_1620",
+    "outcome-report_3405",
+    "outcome-report_3406",
+    "outcome-report_3407",
+    "outcome-report_3408",
+    "scope_852",
+    "scope_853",
+    "secondary-report_1688",
+    "secondary-report_1689"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4028,
+      "output_tokens": 461
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_335",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_853"
+        },
+        "allocation_usd": 75
+      }
+    ],
+    "unallocated_budget_usd": 75,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_852"
+        },
+        "spend_usd": 530.74,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 5.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 14,
+          "denominator": 245
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_853"
+        },
+        "spend_usd": 530.74,
+        "qualifying_outcomes": 77,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.89,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 490
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_283",
+        "detail": "ad_33 in Mumbai has $0 capacity."
+      },
+      {
+        "source_id": "ad-limit_285",
+        "detail": "ad_34 in Delhi NCR has $75 capacity."
+      }
+    ],
+    "rationale": "Allocated $75 to ad_34 in Delhi NCR, which is the only placement with available capacity. Mumbai (ad_33) is currently ineligible for further spend. The remaining $75 cannot be allocated due to current operational limits."
+  }
+}

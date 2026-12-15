@@ -1,0 +1,195 @@
+{
+  "case_id": "case_404",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_578",
+    "ad-limit_579",
+    "ad-limit_580",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "case_404",
+    "delivery_2433",
+    "delivery_2434",
+    "delivery_2435",
+    "outcome-report_5101",
+    "outcome-report_5102",
+    "outcome-report_5103",
+    "outcome-report_5104",
+    "outcome-report_5105",
+    "outcome-report_5106",
+    "scope_1427",
+    "scope_1428",
+    "secondary-report_2444",
+    "secondary-report_2445",
+    "secondary-report_2446"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_67",
+      "media_path": "media/red-bull/festive-plans-1-1141689365129194.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_68",
+      "media_path": "media/red-bull/festive-plans-2-4732549503647523.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3075,
+      "output_tokens": 422
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_404",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1427"
+        },
+        "allocation_usd": 87
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1428"
+        },
+        "allocation_usd": 58
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1427"
+        },
+        "spend_usd": 1137.92,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 5.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 600
+        }
+      },
+      {
+        "ad_variant_id": "ad_70",
+        "scope": {
+          "scope_id": "scope_1427"
+        },
+        "spend_usd": 1137.92,
+        "qualifying_outcomes": 232,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 13.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": false,
+          "numerator": 120,
+          "denominator": 920
+        }
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1428"
+        },
+        "spend_usd": 1137.92,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "stock_related_cancellation_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 656
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "video_opening",
+        "proposed_change": "Move retailer availability check to the start of the video before the festive montage.",
+        "reason": "Testing if early availability confirmation improves conversion for festive shoppers."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current_festive_montage_first",
+          "retailer_availability_first"
+        ],
+        "varied": [
+          "opening_sequence"
+        ],
+        "held_fixed": [
+          "cta",
+          "product_display"
+        ],
+        "decision_rule": "Improve cost per fulfilled order while maintaining stock_related_cancellation_rate <= 8.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_578",
+        "detail": "Limits ad_67 spend to 87.0 USD."
+      },
+      {
+        "source_id": "ad-limit_579",
+        "detail": "Limits ad_68 spend to 83.0 USD."
+      },
+      {
+        "source_id": "secondary-report_2446",
+        "detail": "ad_70 excluded due to 13.04% cancellation rate exceeding 8.0% limit."
+      }
+    ],
+    "rationale": "Allocated 87 USD to ad_67 and 58 USD to ad_68 to exhaust the 145 USD budget. Ad_70 is excluded for failing the secondary metric limit. The proposed creative test is recommended to address the client's question."
+  }
+}

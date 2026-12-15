@@ -1,0 +1,214 @@
+{
+  "case_id": "case_275",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "case_275",
+    "delivery_2211",
+    "delivery_719",
+    "delivery_720",
+    "delivery_721",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_1493",
+    "outcome-report_1494",
+    "outcome-report_1495",
+    "outcome-report_1496",
+    "outcome-report_1497",
+    "outcome-report_1498",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_257",
+    "scope_258",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595",
+    "secondary-report_816",
+    "secondary-report_817",
+    "secondary-report_818"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_77",
+      "media_path": "media/ford-pro-uk/ranger-72-hour-test-drive-1346224535237521.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_78",
+      "media_path": "media/ford-pro-uk/e-transit-custom-grant-1446723580690528.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_76",
+      "media_path": "media/renault/kangoo-electric-test-drive-958576530566999.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4644,
+      "output_tokens": 262
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_275",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 25,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "spend_usd": 120.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 33.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": false,
+          "numerator": 6,
+          "denominator": 18
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_257"
+        },
+        "spend_usd": 120.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 13.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 22
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_258"
+        },
+        "spend_usd": 115.0,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 1,
+          "denominator": 26
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "image",
+        "proposed_change": "Show the Kangoo E-Tech parked in a busy urban loading zone with a clear view of the cargo space, similar to the Ford E-Transit Custom ad, to emphasize utility for small fleets.",
+        "reason": "Borrowing the 'utility-in-action' visual style from Ford Pro UK helps demonstrate the van's practical fit for small business owners, which is currently missing from the static Renault creative.",
+        "source_id": "ad_78"
+      },
+      {
+        "ad_variant_id": null,
+        "element": "copy",
+        "proposed_change": "Add a clear incentive or grant mention, such as 'Eligible for local business grants' to align with the successful Ford Pro UK messaging.",
+        "reason": "Ford Pro UK's ad 78 successfully uses grant incentives to drive engagement; adding this to Renault's copy could improve conversion.",
+        "source_id": "ad_78"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Current Ad 76",
+          "New Creative (Utility-focused)"
+        ],
+        "varied": [
+          "Visual composition",
+          "Incentive messaging"
+        ],
+        "held_fixed": [
+          "Targeting",
+          "Budget",
+          "CTA"
+        ],
+        "decision_rule": "Improve cost per attended test drive while maintaining a dealer no-show rate below 18%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_275",
+        "detail": "Request case_275 as of 2026-04-26 with budget $155."
+      }
+    ],
+    "rationale": "Ad 76 is the only eligible ad in scope 257 that meets the secondary metric limit of 18% no-show rate. Ad 75 fails the secondary metric limit. I recommend testing a new creative that emphasizes utility and grant incentives, inspired by Ford Pro UK's successful ad 78, to improve test drive attendance."
+  }
+}

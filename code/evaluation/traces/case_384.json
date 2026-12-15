@@ -1,0 +1,195 @@
+{
+  "case_id": "case_384",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "case_384",
+    "delivery_1977",
+    "delivery_2222",
+    "delivery_2223",
+    "delivery_2224",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4669",
+    "outcome-report_4670",
+    "outcome-report_4671",
+    "outcome-report_4672",
+    "outcome-report_4673",
+    "outcome-report_4674",
+    "outcome-report_4675",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1271",
+    "scope_1272",
+    "secondary-report_2251",
+    "secondary-report_2252",
+    "secondary-report_2253",
+    "secondary-report_600",
+    "secondary-report_601"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_95",
+      "media_path": "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_92",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5241,
+      "output_tokens": 320
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_384",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "spend_usd": 1061.7,
+        "qualifying_outcomes": 225,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1271"
+        },
+        "spend_usd": 1061.7,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 748
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_1272"
+        },
+        "spend_usd": 1250.55,
+        "qualifying_outcomes": 375,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 98,
+          "denominator": 1225
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "element": "ad_copy",
+        "proposed_change": "Incorporate 'Up to 40% off select styles' to align with peer engagement benchmarks.",
+        "reference": "delivery_2225",
+        "reason": "Peer ad 95 (New Balance) uses this incentive to drive engagement; adapting this to Nike may improve interaction rates."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_92",
+          "ad_92_variant"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path"
+        ],
+        "decision_rule": "Improve engagement rate while maintaining return rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_384",
+        "detail": "Request case_384 as of 2026-09-27 with budget $125."
+      }
+    ],
+    "rationale": "Ad 92 is the top performer for retained orders in California. The full $125 budget is allocated to ad 92. A creative test is proposed to incorporate the incentive structure observed in peer ad 95."
+  }
+}

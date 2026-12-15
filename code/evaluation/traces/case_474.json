@@ -1,0 +1,189 @@
+{
+  "case_id": "case_474",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_474",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "case_474",
+    "delivery_681",
+    "delivery_682",
+    "delivery_683",
+    "outcome-report_1417",
+    "outcome-report_1418",
+    "outcome-report_1419",
+    "outcome-report_1420",
+    "outcome-report_1421",
+    "outcome-report_1422",
+    "scope_231",
+    "scope_232",
+    "secondary-report_777",
+    "secondary-report_778",
+    "secondary-report_779"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_123",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_182",
+      "media_path": "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4956,
+      "output_tokens": 429
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_474",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "spend_usd": 642.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "net_value",
+          "value": 3725.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 6.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 605
+        }
+      },
+      {
+        "ad_variant_id": "ad_182",
+        "scope": {
+          "scope_id": "scope_231"
+        },
+        "spend_usd": 642.32,
+        "qualifying_outcomes": 176,
+        "primary": {
+          "name": "net_value",
+          "value": 6749.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 56,
+          "denominator": 744
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_232"
+        },
+        "spend_usd": 546.0,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "net_value",
+          "value": 8526.0,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 664
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Keep the opening line: “Check availability for the Coastal Collection open earbuds first.”",
+        "reason": "Ad 182 outperformed the control (Ad 123) in cost per outcome ($3.65 vs $6.18) while maintaining a return rate of 7.53%, which is within the 8% limit.",
+        "source_id": "ab-test_474"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_474",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy_opening_line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "delivery_dates",
+          "media_asset",
+          "offer",
+          "CTA",
+          "spend"
+        ],
+        "finding": "Ad 182 (Treatment) achieved 176 outcomes at $3.65/outcome, outperforming Ad 123 (Control) which achieved 104 outcomes at $6.18/outcome. Both met the return rate limit.",
+        "decision_rule": "Primary metric improvement (cost per outcome) and secondary limit compliance."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_474",
+        "detail": "A/B test results comparing Ad 123 and Ad 182 in New York."
+      },
+      {
+        "source_id": "secondary-report_778",
+        "detail": "Confirmed return rate for Ad 182 at 7.53%."
+      }
+    ],
+    "rationale": "Ad 182 is the clear winner with a significantly lower cost per outcome of $3.65 compared to $6.18 for the control. The return rate of 7.53% is within the 8% limit. The full $155 budget is allocated to Ad 182."
+  }
+}

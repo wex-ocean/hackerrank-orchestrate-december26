@@ -1,0 +1,245 @@
+{
+  "case_id": "case_192",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-16",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_192",
+    "ad-limit_825",
+    "ad-limit_826",
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "case_192",
+    "delivery_2014",
+    "delivery_2072",
+    "delivery_2073",
+    "delivery_2074",
+    "delivery_2203",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4353",
+    "outcome-report_4355",
+    "outcome-report_4357",
+    "outcome-report_4358",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "outcome-report_5236",
+    "outcome-report_5237",
+    "scope_1161",
+    "scope_1162",
+    "secondary-report_2125",
+    "secondary-report_2126",
+    "secondary-report_2127",
+    "secondary-report_608",
+    "secondary-report_609",
+    "secondary-report_610",
+    "secondary-report_611",
+    "video-segment_561",
+    "video-segment_562",
+    "video-segment_563",
+    "video-segment_564",
+    "video-segment_565",
+    "video-segment_566"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_200",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_201",
+      "media_path": "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5410,
+      "output_tokens": 565
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_192",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 51,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_1162"
+        },
+        "spend_usd": 512.52,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 48,
+          "denominator": 678
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_201",
+        "element": "opening_shot",
+        "proposed_change": "Start the video with the 00:01.7–00:03.2 segment showing the sisters preparing in the hotel room, as it achieved the highest engagement (0.77 clicks per 100 starts) among the top-performing ad.",
+        "reference": "00:01.7–00:03.2",
+        "reason": "This segment outperformed the current opening (0.36 clicks per 100 starts) in the winning variant.",
+        "source_id": "video-segment_565"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_192",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery_dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "Ad 201 (Arm 01) achieved a lower cost per outcome of 9.94 USD compared to 13.45 USD for Ad 200 (Arm 02), with both meeting the return rate limit.",
+        "decision_rule": "Primary metric improvement and secondary limit compliance."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current_opening",
+          "proposed_opening"
+        ],
+        "varied": [
+          "opening_segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "decision_rule": "Improve cost per outcome while maintaining return rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_5237",
+        "detail": "Confirmed 69 outcomes for ad_201."
+      },
+      {
+        "source_id": "secondary-report_2126",
+        "detail": "Return rate 6.35% meets limit."
+      },
+      {
+        "source_id": "video-segment_565",
+        "detail": "Highest engagement segment for ad_201."
+      }
+    ],
+    "rationale": "Ad 201 is the clear winner with a cost per outcome of 9.94 USD and a return rate of 6.35%. I have allocated the full 150 USD budget to this variant. A follow-up test is proposed to optimize the opening shot using the highest-performing segment identified in the video report."
+  }
+}

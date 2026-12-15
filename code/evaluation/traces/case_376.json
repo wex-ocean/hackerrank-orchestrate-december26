@@ -1,0 +1,248 @@
+{
+  "case_id": "case_376",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-23",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_376",
+    "ad-limit_843",
+    "ad-limit_844",
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "case_376",
+    "delivery_2057",
+    "delivery_2159",
+    "delivery_2212",
+    "delivery_2213",
+    "delivery_2214",
+    "delivery_742",
+    "delivery_743",
+    "delivery_744",
+    "delivery_745",
+    "outcome-report_1085",
+    "outcome-report_1086",
+    "outcome-report_1087",
+    "outcome-report_1088",
+    "outcome-report_1089",
+    "outcome-report_1090",
+    "outcome-report_1091",
+    "outcome-report_1092",
+    "outcome-report_4322",
+    "outcome-report_4323",
+    "outcome-report_4535",
+    "outcome-report_4536",
+    "outcome-report_4648",
+    "outcome-report_4650",
+    "outcome-report_4652",
+    "outcome-report_4653",
+    "outcome-report_5242",
+    "outcome-report_5243",
+    "scope_1263",
+    "scope_1264",
+    "secondary-report_2242",
+    "secondary-report_2243",
+    "secondary-report_2244",
+    "secondary-report_604",
+    "secondary-report_605",
+    "secondary-report_606",
+    "secondary-report_607",
+    "video-segment_579",
+    "video-segment_580",
+    "video-segment_581",
+    "video-segment_582",
+    "video-segment_583",
+    "video-segment_584"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_204",
+      "media_path": "media/stripe/get-paid-without-code-956203527035969.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_205",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5586,
+      "output_tokens": 591
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_376",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_204",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 34,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 275
+        }
+      },
+      {
+        "ad_variant_id": "ad_205",
+        "scope": {
+          "scope_id": "scope_1263"
+        },
+        "spend_usd": 362.2,
+        "qualifying_outcomes": 46,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 220
+        }
+      },
+      {
+        "ad_variant_id": "ad_178",
+        "scope": {
+          "scope_id": "scope_1264"
+        },
+        "spend_usd": 419.7,
+        "qualifying_outcomes": 90,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 475
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_205",
+        "element": "Opening shot",
+        "proposed_change": "Replace current opening with the segment 00:24.4–00:25.8 showing the mobile phone and website mockups.",
+        "reference": "00:24.4–00:25.8",
+        "reason": "Highest cta_clicks_per_100_starts (0.52) among segments in ad_205.",
+        "source_id": "video-segment_584"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_376",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "presentation",
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "delivery_dates",
+          "offer",
+          "destination"
+        ],
+        "finding": "Ad 205 (Sign Up) outperformed Ad 204 (Learn More) with a cost per outcome of 7.87 USD vs 10.65 USD.",
+        "decision_rule": "Primary metric improvement and secondary limit compliance."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_205_original",
+          "ad_205_new_opening"
+        ],
+        "varied": [
+          "opening_shot"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "CTA"
+        ],
+        "decision_rule": "Improvement in cost_per_outcome while maintaining live_mode_misrouting_rate <= 2.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_5242",
+        "detail": "Confirmed 46 outcomes for ad_205."
+      },
+      {
+        "source_id": "secondary-report_2242",
+        "detail": "Confirmed 0.0% misrouting rate for ad_205."
+      },
+      {
+        "source_id": "video-segment_584",
+        "detail": "Highest performing segment for ad_205."
+      }
+    ],
+    "rationale": "Ad 205 is the top performer with a cost per outcome of 7.87 USD and meets the secondary limit. I have allocated the full 140 USD budget to ad_205. A follow-up test is proposed to optimize the opening shot using the highest-performing segment identified in the video report."
+  }
+}

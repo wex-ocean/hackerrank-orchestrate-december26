@@ -1,0 +1,213 @@
+{
+  "case_id": "case_300",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-25",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_107",
+    "ad_108",
+    "ad_109",
+    "ad_110",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "case_300",
+    "delivery_2057",
+    "delivery_2156",
+    "delivery_2157",
+    "delivery_2158",
+    "delivery_2159",
+    "delivery_742",
+    "delivery_743",
+    "delivery_744",
+    "delivery_745",
+    "outcome-report_1085",
+    "outcome-report_1086",
+    "outcome-report_1087",
+    "outcome-report_1088",
+    "outcome-report_1089",
+    "outcome-report_1090",
+    "outcome-report_1091",
+    "outcome-report_1092",
+    "outcome-report_4322",
+    "outcome-report_4323",
+    "outcome-report_4528",
+    "outcome-report_4529",
+    "outcome-report_4530",
+    "outcome-report_4531",
+    "outcome-report_4532",
+    "outcome-report_4533",
+    "outcome-report_4534",
+    "outcome-report_4535",
+    "outcome-report_4536",
+    "scope_1223",
+    "scope_1224",
+    "secondary-report_2197",
+    "secondary-report_2198",
+    "secondary-report_2199",
+    "secondary-report_604",
+    "secondary-report_605",
+    "secondary-report_606",
+    "secondary-report_607"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_109",
+      "media_path": "media/square/stored-card-invoice-workflow-1035355455972728.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_110",
+      "media_path": "media/square/merchant-payment-setup-1430259711995845.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_107",
+      "media_path": "media/stripe/share-a-payment-link-1683921193299585.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4791,
+      "output_tokens": 312
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_300",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1223"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1223"
+        },
+        "spend_usd": 470.28,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 210
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1223"
+        },
+        "spend_usd": 470.28,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 276
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1224"
+        },
+        "spend_usd": 553.92,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2,
+          "meets_limit": true,
+          "numerator": 0,
+          "denominator": 579
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Incorporate a clear, step-by-step visual guide for the test-mode checkout process, similar to the peer ad's focus on 'getting paid faster' and 'storing cards on file' to reduce friction.",
+        "reason": "Peer ad 109 demonstrates that focusing on the benefit of the workflow (getting paid faster) drives engagement, which can be adapted to emphasize the ease of the Stripe test-mode checkout.",
+        "source_id": "delivery_2159"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control (Ad 107)",
+          "Treatment (Ad 107 with workflow-focused copy)"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "scope",
+          "media_asset",
+          "cta"
+        ],
+        "decision_rule": "Improve cost per outcome while maintaining a live_mode_misrouting_rate <= 2.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_300",
+        "detail": "Request case_300 as of 2026-10-25 with budget $140."
+      }
+    ],
+    "rationale": "Ad 107 is the most efficient eligible ad with a cost per outcome of 4.35 USD and a 0% misrouting rate. Ad 108 is less efficient at 5.60 USD. A creative test is proposed to improve performance by adopting a benefit-driven copy approach inspired by peer ad 110's successful engagement metrics."
+  }
+}

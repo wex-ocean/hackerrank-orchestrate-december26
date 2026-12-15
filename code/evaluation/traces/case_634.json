@@ -1,0 +1,120 @@
+{
+  "case_id": "case_634",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-04",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_129",
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "case_634",
+    "delivery_1310",
+    "delivery_1311",
+    "outcome-report_2757",
+    "outcome-report_2758",
+    "outcome-report_2759",
+    "outcome-report_2761",
+    "scope_653",
+    "secondary-report_1379",
+    "secondary-report_1380"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3604,
+      "output_tokens": 480
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_634",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_653"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_653"
+        },
+        "spend_usd": 94.36,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 6,
+          "denominator": 97
+        }
+      },
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_653"
+        },
+        "spend_usd": 94.36,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8,
+          "meets_limit": true,
+          "numerator": 5,
+          "denominator": 91
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_2761",
+        "detail": "ad_37 has 19 confirmed outcomes, meeting the 8-outcome threshold."
+      },
+      {
+        "source_id": "secondary-report_1379",
+        "detail": "ad_37 meets the 8% invalid estimate rate limit."
+      }
+    ],
+    "rationale": "Allocated 155 USD to ad_37. ad_37 is the proven option with 19 confirmed outcomes, exceeding the 8-outcome requirement for funding. ad_38 is not funded as it has only 10 outcomes and a higher cost per outcome."
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "case_id": "case_495",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_590",
+    "ad-limit_591",
+    "ad-limit_592",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_495",
+    "delivery_2441",
+    "delivery_2442",
+    "outcome-report_5117",
+    "outcome-report_5118",
+    "outcome-report_5119",
+    "outcome-report_5120",
+    "scope_1433",
+    "scope_1434",
+    "secondary-report_2452",
+    "secondary-report_2453"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_131",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_132",
+      "media_path": "media/linkedin/views-without-conversions-1132163459198338.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3474,
+      "output_tokens": 238
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_495",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1433"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1434"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1433"
+        },
+        "spend_usd": 546.0,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 240
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1434"
+        },
+        "spend_usd": 546.0,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 6.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 20,
+          "denominator": 288
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "creative_flow",
+        "proposed_change": "Move the high-level benefit (e.g., 'Cut the bull$pend') to appear before the draft-to-publish instructional step."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current_flow",
+          "benefit_first_flow"
+        ],
+        "varied": [
+          "creative_flow"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "cta",
+          "audience"
+        ],
+        "decision_rule": "Improve cost_per_outcome while maintaining first_sandbox_publish_failure_rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_495",
+        "detail": "Request case_495 as of 2026-08-25 with budget $120."
+      }
+    ],
+    "rationale": "The $120 budget is fully allocated to ad_131 ($70) and ad_132 ($50) based on current effective caps. I propose an A/B test to determine if placing the high-level benefit before the instructional step improves conversion, as requested."
+  }
+}

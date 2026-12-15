@@ -1,0 +1,212 @@
+{
+  "case_id": "case_435",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_435",
+    "ad-limit_945",
+    "ad-limit_946",
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "case_435",
+    "delivery_2249",
+    "delivery_2250",
+    "delivery_2251",
+    "outcome-report_4726",
+    "outcome-report_4728",
+    "outcome-report_4730",
+    "outcome-report_4731",
+    "outcome-report_5276",
+    "outcome-report_5277",
+    "scope_1289",
+    "scope_1290",
+    "secondary-report_2275",
+    "secondary-report_2276",
+    "secondary-report_2277",
+    "video-segment_621",
+    "video-segment_622",
+    "video-segment_623",
+    "video-segment_624",
+    "video-segment_625",
+    "video-segment_626"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_220",
+      "media_path": "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_221",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3905,
+      "output_tokens": 389
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_435",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 32,
+          "denominator": 432
+        }
+      },
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 82,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 376
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_1290"
+        },
+        "spend_usd": 520.26,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 774
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "video_segment",
+        "proposed_change": "Use the segment 00:08.9–00:10.5 for the primary CTA as it shows the highest efficiency.",
+        "reference": "00:08.9–00:10.5",
+        "reason": "Highest cta_clicks_per_100_starts of 0.98.",
+        "source_id": "video-segment_626"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_435",
+        "arms": [
+          "ad_221",
+          "ad_220"
+        ],
+        "varied": [
+          "video_content"
+        ],
+        "held_fixed": [
+          "scope_1289",
+          "offer",
+          "cta"
+        ],
+        "finding": "Ad_220 outperformed ad_221 with a cost per outcome of 6.04 USD vs 8.10 USD."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_220_current",
+          "ad_220_new_variation"
+        ],
+        "varied": [
+          "video_segment_order"
+        ],
+        "held_fixed": [
+          "scope_1289",
+          "offer",
+          "cta"
+        ],
+        "decision_rule": "Improve cost per fulfilled first grocery order while maintaining substitution_rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "video-segment_626",
+        "detail": "Highest performing segment for ad_220."
+      },
+      {
+        "source_id": "ab-test_435",
+        "detail": "Analyzed comparison between ad_220 and ad_221."
+      }
+    ],
+    "rationale": "Ad_220 is the winning creative from the analyzed A/B test and is allocated the full 160.0 USD budget. A follow-up test is proposed to further optimize the video segment order."
+  }
+}

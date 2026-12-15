@@ -1,0 +1,151 @@
+{
+  "case_id": "case_308",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_734",
+    "ad-limit_736",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_308",
+    "delivery_1048",
+    "delivery_1049",
+    "delivery_1050",
+    "outcome-report_2167",
+    "outcome-report_2169",
+    "outcome-report_2170",
+    "outcome-report_2171",
+    "outcome-report_2172",
+    "outcome-report_2173",
+    "scope_482",
+    "scope_483",
+    "secondary-report_1117",
+    "secondary-report_1118",
+    "secondary-report_1119"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 2739,
+      "output_tokens": 232
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_308",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "allocation_usd": 55
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 70.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 16,
+          "denominator": 202
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_482"
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 98.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 426
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_483"
+        },
+        "spend_usd": 617.33,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 175.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 336
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_308",
+        "detail": "Request case_308 as of 2026-08-27 with budget $120."
+      }
+    ],
+    "rationale": "Both ad_131 and ad_132 meet the secondary failure rate limit of 10%. Ad_132 is allocated its full signed block of $55, and the remaining $65 of the $120 budget is allocated to ad_131, which has a signed capacity of $112. All allocations are within the signed limits and eligible scope constraints as of 2026-08-27."
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "case_id": "case_555",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_120",
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "case_555",
+    "delivery_1257",
+    "delivery_1258",
+    "outcome-report_2636",
+    "outcome-report_2637",
+    "outcome-report_2638",
+    "outcome-report_2639",
+    "scope_619",
+    "secondary-report_1326",
+    "secondary-report_1327"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 2647,
+      "output_tokens": 215
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_555",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 70,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "spend_usd": 110.92,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 3,
+          "denominator": 130
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_619"
+        },
+        "spend_usd": 110.92,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5,
+          "meets_limit": true,
+          "numerator": 2,
+          "denominator": 100
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_555",
+        "detail": "Request case_555 as of 2026-09-15 with budget $140."
+      }
+    ],
+    "rationale": "Ad 64 is the only candidate with confirmed outcomes (12) and meets the secondary metric limit. Ad 63 has pending outcomes and cannot be funded. The remaining $70 is unallocated as the effective cap for Ad 64 is $70."
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "case_id": "case_326",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "case_326",
+    "delivery_2181",
+    "delivery_2182",
+    "delivery_2183",
+    "outcome-report_4581",
+    "outcome-report_4582",
+    "outcome-report_4583",
+    "outcome-report_4584",
+    "outcome-report_4585",
+    "outcome-report_4586",
+    "scope_1240",
+    "scope_1241",
+    "secondary-report_2218",
+    "secondary-report_2219",
+    "secondary-report_2220"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4535,
+      "output_tokens": 381
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_326",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 18,
+          "denominator": 186
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1240"
+        },
+        "spend_usd": 216.54,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 183
+        }
+      },
+      {
+        "ad_variant_id": "ad_59",
+        "scope": {
+          "scope_id": "scope_1241"
+        },
+        "spend_usd": 228.54,
+        "qualifying_outcomes": 63,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 33,
+          "denominator": 324
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "element": "ad_copy",
+        "proposed_change": "Keep the current ad copy including the scheduling checklist as it demonstrates superior performance in the two-channel publication failure rate (8.2%) compared to ad_58 (9.68%).",
+        "reason": "Ad 61 meets the secondary metric limit and provides the required checklist for placement approval."
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "secondary-report_2219",
+        "detail": "Ad 61 achieved a 8.2% failure rate, meeting the 12% limit."
+      },
+      {
+        "source_id": "secondary-report_2218",
+        "detail": "Ad 58 achieved a 9.68% failure rate."
+      }
+    ],
+    "rationale": "Ad 61 is the optimal choice for scope_1240 as it maintains a lower failure rate (8.2%) than ad_58 (9.68%) while meeting all eligibility criteria. The full budget of 135 USD is allocated to ad_61 to maximize confirmed outcomes."
+  }
+}

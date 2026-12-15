@@ -1,0 +1,207 @@
+{
+  "case_id": "case_305",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_305",
+    "ad-limit_891",
+    "ad-limit_892",
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "case_305",
+    "delivery_2166",
+    "delivery_2167",
+    "delivery_2168",
+    "outcome-report_4549",
+    "outcome-report_4551",
+    "outcome-report_4553",
+    "outcome-report_4554",
+    "outcome-report_5258",
+    "outcome-report_5259",
+    "scope_1229",
+    "scope_1230",
+    "secondary-report_2206",
+    "secondary-report_2207",
+    "secondary-report_2208"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_212",
+      "media_path": "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_213",
+      "media_path": "media/ikea/free-kit-family-context-1336231831609815.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3648,
+      "output_tokens": 442
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_305",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 19.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 357
+        }
+      },
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 49,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 476
+        }
+      },
+      {
+        "ad_variant_id": "ad_02",
+        "scope": {
+          "scope_id": "scope_1230"
+        },
+        "spend_usd": 818.65,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.1,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 693
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "visual",
+        "proposed_change": "Use the family context image (ad_213) instead of the tipping dresser hazard image (ad_212).",
+        "reason": "Ad_213 achieved a lower cost per outcome ($14.07 vs $19.15) and lower rejection rate (8.82% vs 9.8%).",
+        "source_id": "ab-test_305"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_305",
+        "arms": [
+          "ad_213",
+          "ad_212"
+        ],
+        "varied": [
+          "visual_content"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer"
+        ],
+        "finding": "Ad_213 (family context) outperformed ad_212 (hazard visual) with $14.07 CPA vs $19.15 CPA.",
+        "decision_rule": "Primary metric improvement and secondary limit compliance."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_213",
+          "new_variant"
+        ],
+        "varied": [
+          "cta_text"
+        ],
+        "held_fixed": [
+          "visual",
+          "audience"
+        ],
+        "decision_rule": "Improve CPA below $14.07 while keeping rejection rate <= 12%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_305",
+        "detail": "Analyzed performance of ad_213 vs ad_212."
+      },
+      {
+        "source_id": "outcome-report_5258",
+        "detail": "Confirms 49 outcomes for ad_213."
+      }
+    ],
+    "rationale": "Ad_213 is funded at $120 as it is the clear winner from the analyzed A/B test. The family context visual is more effective than the hazard visual. A follow-up test on CTA text is proposed to further optimize the $14.07 CPA."
+  }
+}

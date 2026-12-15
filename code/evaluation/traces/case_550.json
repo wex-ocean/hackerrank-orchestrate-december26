@@ -1,0 +1,209 @@
+{
+  "case_id": "case_550",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_550",
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "case_550",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_529",
+    "delivery_530",
+    "delivery_531",
+    "delivery_722",
+    "delivery_723",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_1113",
+    "outcome-report_1114",
+    "outcome-report_1115",
+    "outcome-report_1116",
+    "outcome-report_1117",
+    "outcome-report_1118",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_131",
+    "scope_132",
+    "secondary-report_584",
+    "secondary-report_585",
+    "secondary-report_618",
+    "secondary-report_619",
+    "secondary-report_620"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_09",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_145",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3397,
+      "output_tokens": 399
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_550",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 637
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 42,
+          "denominator": 784
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_132"
+        },
+        "spend_usd": 735.0,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 189.0,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6,
+          "meets_limit": true,
+          "numerator": 39,
+          "denominator": 806
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_145",
+        "element": "ad_copy",
+        "proposed_change": "Retain the opening line 'Check holiday pickup availability for this Apple Watch before you order.' as it significantly improved performance compared to the control.",
+        "reason": "The treatment (ad_145) achieved a cost per outcome of 5.61 USD compared to 9.50 USD for the control (ad_09), while maintaining a late gift fulfillment rate of 5.36% (below the 6% limit)."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_550",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line of ad copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "body copy",
+          "CTA",
+          "total spend"
+        ],
+        "finding": "The treatment (ad_145) outperformed the control (ad_09) with a cost per outcome of 5.61 USD vs 9.50 USD. Both met the secondary limit of <6% late gift fulfillment rate."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1116",
+        "detail": "Confirmed 154 outcomes for ad_145."
+      },
+      {
+        "source_id": "secondary-report_619",
+        "detail": "Confirmed 5.36% late gift fulfillment rate for ad_145."
+      },
+      {
+        "source_id": "ab-test_550",
+        "detail": "A/B test analysis showing superior performance of ad_145."
+      }
+    ],
+    "rationale": "Ad_145 is the clear winner for the Twin Cities scope, delivering outcomes at 5.61 USD per unit compared to 9.50 USD for the control. The creative edit is effective and compliant with the 6% late fulfillment limit. The full 125 USD budget is allocated to ad_145."
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "case_id": "case_515",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_598",
+    "ad-limit_599",
+    "ad-limit_600",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_515",
+    "delivery_2445",
+    "delivery_2446",
+    "outcome-report_5125",
+    "outcome-report_5126",
+    "outcome-report_5127",
+    "outcome-report_5128",
+    "scope_1437",
+    "scope_1438",
+    "secondary-report_2456",
+    "secondary-report_2457"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_72",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_71",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3587,
+      "output_tokens": 318
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_515",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1437"
+        },
+        "allocation_usd": 85
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1438"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1437"
+        },
+        "spend_usd": 531.88,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 24,
+          "denominator": 300
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1438"
+        },
+        "spend_usd": 531.88,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 12,
+          "denominator": 132
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Include the parlour name at the start of the ad copy to reduce location errors.",
+        "reason": "Addresses the client's draft creative question regarding location errors."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_72",
+          "ad_71"
+        ],
+        "varied": [
+          "ad_copy_content"
+        ],
+        "held_fixed": [
+          "platform",
+          "channel",
+          "objective"
+        ],
+        "decision_rule": "Improvement in primary cost_per_outcome metric while maintaining invalid_campaign_code_rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_598",
+        "detail": "Effective cap for ad_72 is $85.0."
+      },
+      {
+        "source_id": "ad-limit_599",
+        "detail": "Effective cap for ad_71 is $65.0."
+      }
+    ],
+    "rationale": "The total budget of $150 is fully allocated to ad_72 ($85) and ad_71 ($65) based on current effective caps. A proposed A/B test is included to address the client's question about location errors by testing copy variations."
+  }
+}

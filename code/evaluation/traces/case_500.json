@@ -1,0 +1,166 @@
+{
+  "case_id": "case_500",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_594",
+    "ad-limit_595",
+    "ad-limit_596",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "case_500",
+    "delivery_2443",
+    "delivery_2444",
+    "outcome-report_5121",
+    "outcome-report_5122",
+    "outcome-report_5123",
+    "outcome-report_5124",
+    "scope_1435",
+    "scope_1436",
+    "secondary-report_2454",
+    "secondary-report_2455"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_139",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_140",
+      "media_path": "media/github/one-patch-every-repo-1029248403561261.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3935,
+      "output_tokens": 454
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_500",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1435"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1436"
+        },
+        "allocation_usd": 55
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1435"
+        },
+        "spend_usd": 875.84,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 70,
+          "denominator": 765
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1436"
+        },
+        "spend_usd": 875.84,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 392
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "verification cue",
+        "proposed_change": "Add a visual verification checkmark overlay upon successful workflow completion to reinforce the practice run result.",
+        "reason": "The client requested a test to see if a verification cue improves completed practice runs."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_139 (control)",
+          "ad_139 (with verification cue)"
+        ],
+        "varied": [
+          "verification cue"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "ad copy"
+        ],
+        "decision_rule": "Improvement in first_verified_assigned_workflow_after_install while maintaining workflow_verification_failure_rate <= 12.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_594",
+        "detail": "Effective cap for ad_139 is $75.00."
+      },
+      {
+        "source_id": "ad-limit_595",
+        "detail": "Effective cap for ad_140 is $55.00."
+      }
+    ],
+    "rationale": "The total budget of $130 is fully allocated to ad_139 ($75) and ad_140 ($55) based on their respective effective caps. A new A/B test is proposed to evaluate the impact of a verification cue on workflow completion rates, as requested by the client."
+  }
+}

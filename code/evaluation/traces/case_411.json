@@ -1,0 +1,227 @@
+{
+  "case_id": "case_411",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-20",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_411",
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "case_411",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_637",
+    "delivery_638",
+    "delivery_639",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_1329",
+    "outcome-report_1330",
+    "outcome-report_1331",
+    "outcome-report_1332",
+    "outcome-report_1333",
+    "outcome-report_1334",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "scope_202",
+    "scope_203",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599",
+    "secondary-report_731",
+    "secondary-report_732",
+    "secondary-report_733"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_171",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_85",
+      "media_path": "media/flipkart/apparel-first-order-2747340085716616.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5005,
+      "output_tokens": 570
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_411",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_171",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.81,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 726
+        }
+      },
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_202"
+        },
+        "spend_usd": 640.8,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.63,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 660
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_203"
+        },
+        "spend_usd": 544.62,
+        "qualifying_outcomes": 198,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 9.28,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 54,
+          "denominator": 582
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Prepend 'Check delivery for your PIN code before browsing the first-order offer.' to all creative.",
+        "reason": "The A/B test confirmed this specific copy edit reduced cost per outcome from 7.63 USD to 3.81 USD.",
+        "source_id": "ab-test_411"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_411",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_asset",
+          "audience",
+          "placement"
+        ],
+        "finding": "The treatment (ad_171) with the added opening line achieved a 3.81 USD cost per outcome, significantly outperforming the control (ad_85) at 7.63 USD.",
+        "decision_rule": "Primary metric improvement."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_171_control",
+          "ad_171_new_cta"
+        ],
+        "varied": [
+          "cta"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "media_asset"
+        ],
+        "decision_rule": "Improve cost per outcome below 3.81 USD while keeping delivery failure rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_411",
+        "detail": "Performance data for ad_171 vs ad_85."
+      }
+    ],
+    "rationale": "Ad_171 is the high-performing variant, delivering a cost per outcome of 3.81 USD. The budget of 120 USD is fully allocated to this variant. Peer benchmarks from Meesho show higher cancellation rates, reinforcing the need to stick with the proven Flipkart creative."
+  }
+}

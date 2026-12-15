@@ -1,0 +1,163 @@
+{
+  "case_id": "case_333",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ad-limit_550",
+    "ad-limit_551",
+    "ad-limit_552",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_333",
+    "delivery_2418",
+    "delivery_2419",
+    "outcome-report_5071",
+    "outcome-report_5072",
+    "outcome-report_5073",
+    "outcome-report_5074",
+    "scope_1413",
+    "scope_1414",
+    "secondary-report_2429",
+    "secondary-report_2430"
+  ],
+  "candidate_count": 2,
+  "ab_test_count": 0,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_72",
+      "media_path": "media/amul/parbhani-parlour-1705825387657865.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_71",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4029,
+      "output_tokens": 461
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_333",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1413"
+        },
+        "allocation_usd": 85
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1414"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1413"
+        },
+        "spend_usd": 677.65,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 375
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1414"
+        },
+        "spend_usd": 677.65,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 15,
+          "denominator": 165
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "Parlour Name Placement",
+        "proposed_change": "Move the parlour name to the top-most headline position in the ad creative.",
+        "reason": "Testing if showing the correct parlour name first reduces location errors as per the draft creative question."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_71 (Control)",
+          "ad_71_modified (Parlour Name First)"
+        ],
+        "varied": [
+          "Text hierarchy"
+        ],
+        "held_fixed": [
+          "Image",
+          "CTA"
+        ],
+        "decision_rule": "Reduction in invalid campaign code rate <= 10% and improvement in cost per purchase."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ad-limit_550",
+        "detail": "Effective cap for ad_72 is $85."
+      },
+      {
+        "source_id": "ad-limit_551",
+        "detail": "Effective cap for ad_71 is $65."
+      }
+    ],
+    "rationale": "Allocated $85 to ad_72 and $65 to ad_71, matching the effective caps. The total $150 budget is fully utilized. A test is proposed for ad_71 to evaluate if prioritizing the parlour name reduces location-related errors."
+  }
+}

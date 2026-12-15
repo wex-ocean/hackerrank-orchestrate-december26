@@ -1,0 +1,186 @@
+{
+  "case_id": "case_355",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-14",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_355",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "case_355",
+    "delivery_707",
+    "delivery_708",
+    "delivery_709",
+    "delivery_710",
+    "outcome-report_1469",
+    "outcome-report_1470",
+    "outcome-report_1471",
+    "outcome-report_1472",
+    "outcome-report_1473",
+    "outcome-report_1474",
+    "outcome-report_1475",
+    "outcome-report_1476",
+    "scope_248",
+    "scope_249",
+    "secondary-report_805",
+    "secondary-report_806",
+    "secondary-report_807",
+    "secondary-report_808"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_139",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_187",
+      "media_path": "media/github/automate-release-notes-1123269653856922.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4365,
+      "output_tokens": 356
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_355",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 276
+        }
+      },
+      {
+        "ad_variant_id": "ad_187",
+        "scope": {
+          "scope_id": "scope_248"
+        },
+        "spend_usd": 425.85,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 10.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 55,
+          "denominator": 525
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_249"
+        },
+        "spend_usd": 243.96,
+        "qualifying_outcomes": 87,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 11.3,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12,
+          "meets_limit": true,
+          "numerator": 26,
+          "denominator": 230
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_355",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "offer",
+          "CTA",
+          "media",
+          "market",
+          "channel",
+          "delivery_dates"
+        ],
+        "finding": "Ad 187 (arm_02) outperformed ad 139 (arm_01) with a cost per outcome of 3.55 USD vs 6.55 USD, while maintaining a lower verification failure rate (10.48% vs 10.87%).",
+        "decision_rule": "Primary metric improvement and secondary limit compliance."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1472",
+        "detail": "Confirmed 90 outcomes for ad 187."
+      },
+      {
+        "source_id": "secondary-report_807",
+        "detail": "Confirmed 9.8% failure rate for ad 187."
+      }
+    ],
+    "rationale": "Ad 187 is the clear winner for the Northeast cohort, achieving a significantly lower cost per outcome of 3.55 USD compared to 6.55 USD for ad 139. Both ads meet the 12% verification failure rate limit. As the experiment is conclusive, no further design changes are required."
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "case_id": "case_457",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_457",
+    "ad-limit_705",
+    "ad-limit_706",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "case_457",
+    "delivery_617",
+    "delivery_618",
+    "delivery_619",
+    "delivery_620",
+    "outcome-report_1289",
+    "outcome-report_1290",
+    "outcome-report_1291",
+    "outcome-report_1292",
+    "outcome-report_1293",
+    "outcome-report_1294",
+    "outcome-report_1295",
+    "outcome-report_1296",
+    "scope_189",
+    "scope_190",
+    "secondary-report_710",
+    "secondary-report_711",
+    "secondary-report_712",
+    "secondary-report_713"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_167",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_71",
+      "media_path": "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5278,
+      "output_tokens": 675
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_457",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 81,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 27,
+          "denominator": 321
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "spend_usd": 352.23,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 30,
+          "denominator": 327
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_190"
+        },
+        "spend_usd": 382.76,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 44,
+          "denominator": 496
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_167",
+        "element": "ad_copy",
+        "proposed_change": "Retain the caption 'Visit the Panchvati parlour in Nashik for this campaign.'",
+        "reason": "Ad ad_167 achieved a cost per outcome of 4.35 USD compared to 7.34 USD for ad_71."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_457",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media",
+          "cta",
+          "audience",
+          "placement"
+        ],
+        "finding": "Ad ad_167 outperformed ad_71 with a cost per outcome of 4.35 USD vs 7.34 USD."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_167_control",
+          "ad_167_test"
+        ],
+        "varied": [
+          "storefront_image_crop"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "cta",
+          "audience"
+        ],
+        "decision_rule": "Improve cost per outcome below 4.00 USD while keeping invalid code rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1292",
+        "detail": "Confirmed 81 outcomes for ad_167."
+      },
+      {
+        "source_id": "secondary-report_711",
+        "detail": "Confirmed invalid code rate of 8.41% for ad_167."
+      }
+    ],
+    "rationale": "Ad ad_167 is the most efficient variant with a cost per outcome of 4.35 USD. The full budget of 150.0 USD is allocated to this variant. A follow-up test on image cropping is proposed."
+  }
+}

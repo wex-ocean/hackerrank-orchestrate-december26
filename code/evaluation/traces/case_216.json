@@ -1,0 +1,234 @@
+{
+  "case_id": "case_216",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_216",
+    "ad-limit_783",
+    "ad-limit_784",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "case_216",
+    "delivery_2064",
+    "delivery_2083",
+    "delivery_2084",
+    "delivery_2085",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4376",
+    "outcome-report_4378",
+    "outcome-report_4380",
+    "outcome-report_4381",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "outcome-report_5222",
+    "outcome-report_5223",
+    "scope_1169",
+    "scope_1170",
+    "secondary-report_2134",
+    "secondary-report_2135",
+    "secondary-report_2136",
+    "secondary-report_590",
+    "secondary-report_591",
+    "video-segment_519",
+    "video-segment_520",
+    "video-segment_521",
+    "video-segment_522",
+    "video-segment_523",
+    "video-segment_524"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 6,
+  "media_inspections": [
+    {
+      "ad_id": "ad_194",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_195",
+      "media_path": "media/samsung/fold8-quick-share-2640137879781161.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4535,
+      "output_tokens": 549
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_216",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_194",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 40,
+          "denominator": 536
+        }
+      },
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1169"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 427
+        }
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_1170"
+        },
+        "spend_usd": 898.47,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 72,
+          "denominator": 927
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "element": "opening_shot",
+        "proposed_change": "Use the 00:01.7–00:03.7 segment featuring the cast-led introduction to the Quick Share feature.",
+        "reference": "00:01.7–00:03.7",
+        "reason": "This segment achieved the highest engagement (0.83 cta_clicks_per_100_starts) among the top-performing ad variants.",
+        "source_id": "video-segment_523"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_216",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "video_opening_segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination"
+        ],
+        "finding": "Ad 195 (arm_02) outperformed Ad 194 (arm_01) with a cost per outcome of 8.34 USD vs 11.24 USD, while maintaining a lower return rate of 6.56% vs 7.46%.",
+        "decision_rule": "Prioritize the higher-performing opening segment identified in the analysis."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "current_opening",
+          "optimized_opening"
+        ],
+        "varied": [
+          "opening_segment"
+        ],
+        "held_fixed": [
+          "ad_copy",
+          "cta",
+          "audience",
+          "placement"
+        ],
+        "decision_rule": "Improve cost per outcome while keeping eligible_fold8_return_rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_5222",
+        "detail": "Confirmed 93 outcomes for ad_195."
+      },
+      {
+        "source_id": "secondary-report_2134",
+        "detail": "Confirmed 6.56% return rate for ad_195."
+      },
+      {
+        "source_id": "video-segment_523",
+        "detail": "Highest engagement segment for ad_195."
+      }
+    ],
+    "rationale": "Ad 195 is the clear winner with a cost per outcome of 8.34 USD and a return rate of 6.56%, both meeting the campaign criteria. The full 160 USD budget is allocated to this variant. A follow-up test is proposed to isolate the impact of the optimized opening segment on conversion efficiency."
+  }
+}

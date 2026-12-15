@@ -1,0 +1,213 @@
+{
+  "case_id": "case_58",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_58",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "case_58",
+    "delivery_697",
+    "delivery_698",
+    "delivery_699",
+    "delivery_700",
+    "outcome-report_1449",
+    "outcome-report_1450",
+    "outcome-report_1451",
+    "outcome-report_1452",
+    "outcome-report_1453",
+    "outcome-report_1454",
+    "outcome-report_1455",
+    "outcome-report_1456",
+    "outcome-report_5213",
+    "outcome-report_5215",
+    "scope_241",
+    "scope_242",
+    "scope_243",
+    "secondary-report_795",
+    "secondary-report_796",
+    "secondary-report_797",
+    "secondary-report_798"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_131",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_184",
+      "media_path": "media/linkedin/designed-to-work-1117316390974202.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3150,
+      "output_tokens": 403
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_58",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 315
+        }
+      },
+      {
+        "ad_variant_id": "ad_184",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "spend_usd": 615.9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 570
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_242"
+        },
+        "spend_usd": 523.5,
+        "qualifying_outcomes": 135,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 8.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 35,
+          "denominator": 410
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Create a draft in the sandbox, then publish your first test campaign. New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+        "reason": "The incumbent ad_131 is confirmed and meets limits, while ad_184 is pending outcome settlement until 2026-09-01. The proposed edit for ad_184 is to align with the successful incumbent's structure while adding the requested instructional clarity."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_58",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "offer",
+          "CTA",
+          "media",
+          "market",
+          "channel",
+          "delivery_dates"
+        ],
+        "finding": "Incumbent ad_131 (arm_01) has confirmed outcomes (55) and meets secondary limits (8.89%). Treatment ad_184 (arm_02) has pending outcomes until 2026-09-01 and meets secondary limits (8.77%).",
+        "decision_rule": "Wait for outcome settlement on 2026-09-01 before finalizing the comparison."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_131",
+          "ad_184"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media",
+          "CTA"
+        ],
+        "decision_rule": "Improve cost per outcome while maintaining first_sandbox_publish_failure_rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1450",
+        "detail": "Confirmed outcomes for ad_131."
+      },
+      {
+        "source_id": "secondary-report_795",
+        "detail": "Confirmed secondary metric for ad_131."
+      },
+      {
+        "source_id": "outcome-report_5213",
+        "detail": "Pending outcomes for ad_184."
+      }
+    ],
+    "rationale": "Ad_131 is the only candidate with confirmed outcomes as of 2026-08-28. Ad_184 outcomes are pending until 2026-09-01, so it cannot be funded. The full $120 budget is allocated to ad_131."
+  }
+}

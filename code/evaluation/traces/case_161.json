@@ -1,0 +1,220 @@
+{
+  "case_id": "case_161",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-26",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_161",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "case_161",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_647",
+    "delivery_648",
+    "delivery_649",
+    "delivery_650",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_1349",
+    "outcome-report_1350",
+    "outcome-report_1351",
+    "outcome-report_1352",
+    "outcome-report_1353",
+    "outcome-report_1355",
+    "outcome-report_1356",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "outcome-report_5217",
+    "scope_208",
+    "scope_209",
+    "scope_210",
+    "secondary-report_2500",
+    "secondary-report_600",
+    "secondary-report_601",
+    "secondary-report_741",
+    "secondary-report_742",
+    "secondary-report_744"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_173",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_92",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4583,
+      "output_tokens": 495
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_161",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 113,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.65,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 10.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": false,
+          "numerator": 57,
+          "denominator": 545
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 50,
+          "denominator": 535
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_209"
+        },
+        "spend_usd": 543.0,
+        "qualifying_outcomes": 145,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 45,
+          "denominator": 475
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "ad_copy",
+        "proposed_change": "Add 'Check available Air Monarch IV sizes before ordering' to the incumbent ad_92.",
+        "reason": "The test (ab-test_161) showed that adding this size-check language significantly improved the primary metric (cost per outcome) from $9.83 to $5.65, despite the return rate increase.",
+        "source_id": "ab-test_161"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_161",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path",
+          "cta"
+        ],
+        "finding": "The treatment (arm_02) improved cost per outcome to $5.65 but failed the secondary return rate limit (10.46% > 10.0%). The control (arm_01) met the limit (9.35%).",
+        "decision_rule": "Maintain control until return risk is mitigated."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_92_modified"
+        ],
+        "varied": [
+          "ad_copy"
+        ],
+        "held_fixed": [
+          "media_path"
+        ],
+        "decision_rule": "Test if adding size-check language while refining targeting reduces return rate below 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_161",
+        "detail": "Comparison of ad_92 and ad_173 performance."
+      },
+      {
+        "source_id": "secondary-report_2500",
+        "detail": "Return rate for treatment arm exceeded the 10% limit."
+      }
+    ],
+    "rationale": "Ad_92 is funded as it is the only variant meeting the 10% return rate limit. While the treatment (ad_173) improved cost per outcome, it failed the secondary metric limit. The proposed follow-up test aims to combine the treatment's copy benefits with stricter targeting to lower return risk."
+  }
+}

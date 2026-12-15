@@ -1,0 +1,220 @@
+{
+  "case_id": "case_78",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_78",
+    "ad-limit_927",
+    "ad-limit_928",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "case_78",
+    "delivery_1977",
+    "delivery_1992",
+    "delivery_1993",
+    "delivery_1994",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4185",
+    "outcome-report_4187",
+    "outcome-report_4189",
+    "outcome-report_4190",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "outcome-report_5270",
+    "outcome-report_5271",
+    "scope_1104",
+    "scope_1105",
+    "secondary-report_2056",
+    "secondary-report_2057",
+    "secondary-report_2058",
+    "secondary-report_600",
+    "secondary-report_601"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_218",
+      "media_path": "media/nike/air-monarch-work-3422506447952881.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_219",
+      "media_path": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 5012,
+      "output_tokens": 526
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_78",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 69,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.51,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 23,
+          "denominator": 322
+        }
+      },
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 28,
+          "denominator": 399
+        }
+      },
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_1105"
+        },
+        "spend_usd": 546.98,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 864
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "element": "ad_copy",
+        "proposed_change": "See available sizes for the Nike Air Monarch IV before ordering.",
+        "reason": "Ad 219 outperformed Ad 218 in cost per outcome (5.57 USD vs 7.51 USD) while maintaining the required white SKU presentation."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_78",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "media_asset"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer"
+        ],
+        "finding": "Ad 219 (5.57 USD) outperformed Ad 218 (7.51 USD) in cost per retained order.",
+        "decision_rule": "Primary metric improvement."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "ad_219_variant_a",
+          "ad_219_variant_b"
+        ],
+        "varied": [
+          "cta_text"
+        ],
+        "held_fixed": [
+          "media_asset",
+          "audience",
+          "placement"
+        ],
+        "decision_rule": "Improve cost per retained order while keeping return rate <= 10%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_5270",
+        "detail": "Ad 219 achieved 93 retained orders."
+      },
+      {
+        "source_id": "secondary-report_2056",
+        "detail": "Ad 219 meets the 10% return rate limit with 7.02%."
+      }
+    ],
+    "rationale": "Ad 219 is selected as the winner of the analyzed A/B test, achieving a cost per retained order of 5.57 USD compared to 7.51 USD for Ad 218. It meets the secondary metric limit of 10% return rate (7.02%). The full budget of 125 USD is allocated to Ad 219."
+  }
+}

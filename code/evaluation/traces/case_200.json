@@ -1,0 +1,180 @@
+{
+  "case_id": "case_200",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_200",
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "case_200",
+    "delivery_634",
+    "delivery_635",
+    "delivery_636",
+    "outcome-report_1323",
+    "outcome-report_1324",
+    "outcome-report_1325",
+    "outcome-report_1326",
+    "outcome-report_1327",
+    "outcome-report_1328",
+    "scope_200",
+    "scope_201",
+    "secondary-report_727",
+    "secondary-report_728",
+    "secondary-report_730"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_170",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_81",
+      "media_path": "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 3934,
+      "output_tokens": 398
+    }
+  ],
+  "guardrail_warnings": [
+    "Rejected (ad_170, scope_200) because secondary metric status=pending, meets_limit=None."
+  ],
+  "final_plan": {
+    "case_id": "case_200",
+    "allocations_json": [],
+    "unallocated_budget_usd": 160,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_170",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "spend_usd": 790.32,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.99,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "pending",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_200"
+        },
+        "spend_usd": 790.32,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 60,
+          "denominator": 678
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_201"
+        },
+        "spend_usd": 671.82,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10,
+          "meets_limit": true,
+          "numerator": 66,
+          "denominator": 720
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_170",
+        "element": "Ad Copy",
+        "proposed_change": "Retain the opening line 'Check grocery delivery for your ZIP code before building a basket.' as it significantly improved performance.",
+        "reason": "The treatment ad (ad_170) achieved a cost per outcome of $5.99 compared to $10.13 for the control (ad_81)."
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_200",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening_line"
+        ],
+        "held_fixed": [
+          "audience",
+          "platform",
+          "placement",
+          "media_asset",
+          "offer",
+          "CTA"
+        ],
+        "finding": "Treatment ad_170 (arm_02) achieved a $5.99 cost per outcome, outperforming control ad_81 (arm_01) at $10.13."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "ab-test_200",
+        "detail": "A/B test results showing superior performance for ad_170."
+      },
+      {
+        "source_id": "outcome-report_1326",
+        "detail": "Confirmed 132 outcomes for ad_170."
+      }
+    ],
+    "rationale": "The A/B test (ab-test_200) confirms that the treatment ad (ad_170) is significantly more efficient than the control. The team should apply this creative edit immediately. The full $160 budget is allocated to ad_170."
+  }
+}

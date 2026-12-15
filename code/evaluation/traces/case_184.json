@@ -1,0 +1,217 @@
+{
+  "case_id": "case_184",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "mode": "llm",
+  "retrieved_source_ids": [
+    "ab-test_184",
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_77",
+    "ad_78",
+    "ad_79",
+    "ad_80",
+    "case_184",
+    "delivery_2211",
+    "delivery_628",
+    "delivery_629",
+    "delivery_630",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733",
+    "outcome-report_1061",
+    "outcome-report_1062",
+    "outcome-report_1063",
+    "outcome-report_1064",
+    "outcome-report_1065",
+    "outcome-report_1066",
+    "outcome-report_1067",
+    "outcome-report_1068",
+    "outcome-report_1311",
+    "outcome-report_1312",
+    "outcome-report_1313",
+    "outcome-report_1314",
+    "outcome-report_1315",
+    "outcome-report_1316",
+    "outcome-report_4646",
+    "outcome-report_4647",
+    "scope_196",
+    "scope_197",
+    "secondary-report_592",
+    "secondary-report_593",
+    "secondary-report_594",
+    "secondary-report_595",
+    "secondary-report_721",
+    "secondary-report_722",
+    "secondary-report_723"
+  ],
+  "candidate_count": 3,
+  "ab_test_count": 1,
+  "video_segment_count": 0,
+  "media_inspections": [
+    {
+      "ad_id": "ad_169",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cached": true
+    },
+    {
+      "ad_id": "ad_75",
+      "media_path": "media/renault/discover-kangoo-28046608111677272.jpg",
+      "cached": true
+    }
+  ],
+  "llm_calls": [
+    {
+      "attempt": 1,
+      "batched": true,
+      "batch_size": 5,
+      "model": "gemini-3.1-flash-lite",
+      "input_tokens": 4621,
+      "output_tokens": 470
+    }
+  ],
+  "guardrail_warnings": [],
+  "final_plan": {
+    "case_id": "case_184",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "spend_usd": 734.34,
+        "qualifying_outcomes": 156,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.71,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 105,
+          "denominator": 605
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_196"
+        },
+        "spend_usd": 734.34,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 80,
+          "denominator": 480
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_197"
+        },
+        "spend_usd": 624.24,
+        "qualifying_outcomes": 186,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18,
+          "meets_limit": true,
+          "numerator": 121,
+          "denominator": 704
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_169",
+        "element": "Ad Copy",
+        "proposed_change": "Maintain the opening line 'Ask a participating dealer to book a Kangoo E-Tech electric test drive.' and the 'See Details' CTA, as this combination achieved a significantly lower cost per outcome (4.71 USD) compared to the control (10.20 USD).",
+        "reason": "The treatment ad (ad_169) outperformed the control (ad_75) in the ab-test_184, reducing cost per outcome by over 50% while maintaining a dealer no-show rate of 17.36%, which meets the 18% limit.",
+        "source_id": "ab-test_184"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_184",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "opening line",
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience eligibility",
+          "platform",
+          "placement",
+          "delivery dates",
+          "media asset",
+          "offer",
+          "original body copy",
+          "total arm spend"
+        ],
+        "finding": "The treatment (arm_02) achieved a cost per outcome of 4.71 USD vs 10.20 USD for the control (arm_01). Both arms met the secondary limit of <= 18% no-show rate.",
+        "decision_rule": "Primary metric improvement and secondary limit compliance."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "outcome-report_1314",
+        "detail": "Confirmed 156 outcomes for ad_169."
+      },
+      {
+        "source_id": "secondary-report_722",
+        "detail": "Confirmed 17.36% no-show rate for ad_169."
+      },
+      {
+        "source_id": "ab-test_184",
+        "detail": "Treatment ad_169 outperformed control ad_75."
+      }
+    ],
+    "rationale": "Ad_169 is the highest-performing eligible creative for scope_196, achieving a cost per outcome of 4.71 USD. The budget of 155.0 USD is fully allocated to this ad. The account team's creative edit in ad_169 is validated by ab-test_184, which showed superior efficiency compared to the control."
+  }
+}
